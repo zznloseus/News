@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T10:03:16.469Z",
+  "generated_at": "2026-11-28T18:46:08.514Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1836,7 +1836,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-17T12:59:36.974Z"
+      "checked_at": "2026-11-28T18:46:08.514Z"
     },
     "39388bb554f81d817b8e537d3a1c9dd668765ecc1a8b9eb496c65b12c5fe1b54": {
       "title": "公共互联网网络安全威胁监测与处置办法",
@@ -1852,7 +1852,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-17T12:59:36.974Z"
+      "checked_at": "2026-11-28T18:46:08.514Z"
     },
     "186a5bd3b71c5d4ee1768e5999e3809de59a25a5aa2a4d58a1fc8f84839abbad": {
       "title": "智能体规范应用与创新发展实施意见",
@@ -1884,7 +1884,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-17T21:42:07.390Z"
+      "checked_at": "2026-11-28T18:46:08.514Z"
     },
     "5219d1e5b3b241c7d76ac29edc9c21370a7c2d58a746f1f2aa86e1cb6eae2b9c": {
       "title": "工业和信息化领域数据安全管理办法（试行）",
@@ -1906,7 +1906,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-17T21:42:07.390Z"
+      "checked_at": "2026-11-28T18:46:08.514Z"
     },
     "7e39cb17c296c2371e6ed4eac386e342373f9988de8e9f75c19cccf7d6e57f8c": {
       "title": "非经营性互联网信息服务备案管理办法",
