@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T08:31:48.081Z",
+  "generated_at": "2026-11-29T17:35:34.146Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -460,9 +460,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "21736526f5fc17ef0220848936f00cb9d761728f32b8ce4f2e703a98379908f0",
-      "checked_at": "2026-10-30T01:54:10.964Z"
+      "checked_at": "2026-11-29T17:35:34.146Z"
     },
     "bde6d58f87b0c97ac16c4a16038103270869795b8573a5a257a724b2c9f37c1e": {
       "title": "关于增强消费品供需适配性进一步促进消费的实施方案",
@@ -492,9 +492,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "95fbcbd584b93f1e73b8ec2a77e44cce4a9b2e2713971d610acaa71fa6673b03",
-      "checked_at": "2026-10-30T01:54:10.964Z"
+      "checked_at": "2026-11-29T17:35:34.146Z"
     },
     "cee4c2e6298fb5a6d5fa2d75d3fc6a1347ec44f95b2e2d67633d58c6707a8824": {
       "title": "中华人民共和国预算法实施条例",
@@ -508,9 +508,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "b01589b2f751bde009da9cf5dbea9fd57aa9102b1732c8d46aa352ccb2b4ec80",
-      "checked_at": "2026-10-30T01:54:10.964Z"
+      "checked_at": "2026-11-29T17:35:34.146Z"
     },
     "d2a13b5c374c94bf04442f014eafc39493f3c85bdfe9867330833e86f4b4d14f": {
       "title": "国家地理标志产品保护示范区建设管理办法（试行）",
@@ -636,9 +636,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "b410951ca418a111408f7c50f3db96b3d24494fb48f664b92d0bd2ebeab7eb1d",
-      "checked_at": "2026-10-30T02:06:14.270Z"
+      "checked_at": "2026-11-29T17:35:34.146Z"
     },
     "5845f9d21f446d6d304acce96d528d694fcf23763163e03203b1c365c5791cb5": {
       "title": "国务院关于修改〈消耗臭氧层物质管理条例〉的决定",
