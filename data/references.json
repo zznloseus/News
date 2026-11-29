@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T18:46:08.514Z",
+  "generated_at": "2026-11-29T00:21:52.029Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1922,7 +1922,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-17T21:42:07.390Z"
+      "checked_at": "2026-11-29T00:21:52.029Z"
     },
     "831a0aabbef807cf48f413803c6babe96a0ba0a23ee4e6c121307ccb056e4df4": {
       "title": "电信和互联网用户个人信息保护规定",
@@ -1938,7 +1938,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-17T21:42:07.390Z"
+      "checked_at": "2026-11-29T00:21:52.029Z"
     },
     "b1635f19ed3acc6d11ca043b0aaa7536436fcf3d24ed4e19c25d8db95c0f4815": {
       "title": "生成式人工智能服务管理暂行办法",
@@ -2457,6 +2457,38 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-11-27T18:00:54.580Z"
+    },
+    "13a5109fb1f5d0a17756bddbe48cd67c0e209955393a5254f698c59674e395f9": {
+      "title": "关于扎实做好 2026 — 2030 年全国统计法治宣传教育工作的实施意见",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "b95b973b30bf9a6ef31cffb16061c1b2f9dd27eff6221d8317da35990038ec91",
+          "version_id": "b95b973b30bf9a6ef31cffb16061c1b2f9dd27eff6221d8317da35990038ec91:95daf3a8f60f9925d3c3606511e4098dbf3aa7ef327726b3b2ea2744521661e5",
+          "source_url": "https://www.stats.gov.cn/xw/tjxw/tjdt/202610/t20261015_1965508.html",
+          "excerpt": "为深入学习贯彻习近平法治思想，认真贯彻执行《中华人民共和国法治宣传教育法》和《中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（ 2026 — 2030 年）》，近日，国家统计局印发《关于扎实做好 2026 — 2030 年全国统计法治宣传教育工作的实施意见》（以下简称《实施意见》），对未来五年全国统计法治宣传教育工作作出全面部署。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-11-29T00:21:52.029Z"
+    },
+    "747b136b87f907fab8604e083ac18ce692530a6751ccfca1e672ba2411a6b225": {
+      "title": "中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（ 2026 — 2030 年）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "b95b973b30bf9a6ef31cffb16061c1b2f9dd27eff6221d8317da35990038ec91",
+          "version_id": "b95b973b30bf9a6ef31cffb16061c1b2f9dd27eff6221d8317da35990038ec91:95daf3a8f60f9925d3c3606511e4098dbf3aa7ef327726b3b2ea2744521661e5",
+          "source_url": "https://www.stats.gov.cn/xw/tjxw/tjdt/202610/t20261015_1965508.html",
+          "excerpt": "为深入学习贯彻习近平法治思想，认真贯彻执行《中华人民共和国法治宣传教育法》和《中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（ 2026 — 2030 年）》，近日，国家统计局印发《关于扎实做好 2026 — 2030 年全国统计法治宣传教育工作的实施意见》（以下简称《实施意见》），对未来五年全国统计法治宣传教育工作作出全面部署。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-11-29T00:21:52.029Z"
     }
   }
 }
