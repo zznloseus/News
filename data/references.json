@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T17:35:34.146Z",
+  "generated_at": "2026-11-29T23:54:03.744Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -649,12 +649,18 @@
           "version_id": "01057afe65376ea3c10bead843ab18f23779f85a732f0edebed2219c9e07295e:498a6289cbb22cbd550e6ebfb061312e759ae5c8696124b7ef9635de92cfd4b4",
           "source_url": "https://www.mee.gov.cn/zcwj/gwywj/202610/t20261010_1175970.shtml",
           "excerpt": "(2010年4月8日中华人民共和国国务院令第573号公布 根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第一次修订 根据2023年12月29日《国务院关于修改〈消耗臭氧层物质管理条例〉的决定》第二次修订 根据2026年8月8日《国务院关于修改和废止部分行政法规的决定》第三次修订)"
+        },
+        {
+          "article_id": "af1ccef85d8dfca08058c3c232593fe7ccb34648d67df81c8c2a0a3f8137307c",
+          "version_id": "af1ccef85d8dfca08058c3c232593fe7ccb34648d67df81c8c2a0a3f8137307c:63e43d3af8060150c59a8fca043dfdfd16b165cba486437d664862db93a41c52",
+          "source_url": "https://www.gov.cn/zhengce/content/202401/content_6924477.htm",
+          "excerpt": "（2010年4月8日中华人民共和国国务院令第573号公布 根据2018年3月19日《国务院关于修改和废止部分行政法规的决定》第一次修订 根据2023年12月29日《国务院关于修改〈消耗臭氧层物质管理条例〉的决定》第二次修订）"
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "af1ccef85d8dfca08058c3c232593fe7ccb34648d67df81c8c2a0a3f8137307c",
-      "checked_at": "2026-10-30T02:06:14.270Z"
+      "checked_at": "2026-11-29T23:54:03.744Z"
     },
     "905336cde0b3b8c1b305fc424b9e739de1ef10408ac390bee5bae15b5fc93458": {
       "title": "中华人民共和国国民经济和社会发展第十五个五年规划纲要",
@@ -1960,7 +1966,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-18T03:31:49.356Z"
+      "checked_at": "2026-11-29T23:54:03.744Z"
     },
     "c9f4524e68c7459bbf4cf37679c7a0a9ce3ea50b1d7196daf90e87460ab1f6e9": {
       "title": "网络数据安全管理条例",
@@ -1998,7 +2004,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-18T03:31:49.356Z"
+      "checked_at": "2026-11-29T23:54:03.744Z"
     },
     "e146d3cd631610d99586619a07e09c6091023525730163bd90368174faa10ce6": {
       "title": "通信网络安全防护管理办法",
@@ -2206,7 +2212,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-18T03:31:49.356Z"
+      "checked_at": "2026-11-29T23:54:03.744Z"
     },
     "dab20febd636066e8acef361d58323e77b0b5f425389a257f8924d76c96bcb05": {
       "title": "江苏省湿地保护条例",
