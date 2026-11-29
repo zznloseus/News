@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:21:52.029Z",
+  "generated_at": "2026-11-29T08:31:48.081Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -75,12 +75,18 @@
           "version_id": "377227423be7e3603ba6a4c095caad5303012b8d1dff3d5078a79acda928d90c:33322d2adbd221825a3d823ee42509c54f145501fd6b773ba4945ed646c93fe4",
           "source_url": "https://www.nmg.gov.cn/ztzl/yhyshj/zcwj/zzqzcx/202604/t20260408_2886011.html",
           "excerpt": "为深入贯彻《国务院关于深入实施“人工智能+”行动的意见》（国发〔2025〕11号）精神，加速形成新质生产力，赋能自治区经济社会高质量发展，结合自治区实际，制定本方案。"
+        },
+        {
+          "article_id": "c93dc16aff656848c37adb8a1e4ae0f7d3efc7ad46f2b57581d0650adf49b43b",
+          "version_id": "c93dc16aff656848c37adb8a1e4ae0f7d3efc7ad46f2b57581d0650adf49b43b:2568c37630ff649af2c9e8cd5545c0407a65ed28258c02decdcc857c4036f74e",
+          "source_url": "https://www.fujian.gov.cn/zwgk/zxwj/szfbgtwj/202611/t20261112_7248400.htm",
+          "excerpt": "为深入贯彻党中央、国务院关于推动人工智能发展的决策部署，全面落实《国务院关于深入实施“人工智能+”行动的意见》（国发〔2025〕11号）的部署要求，推动人工智能与各行业领域广泛深度融合，全面赋能经济社会高质量发展，结合我省实际，制定本行动方案。"
         }
       ],
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "512f30d13ef81eace7febbe185635e70f2030e5d44f77dc83cf523422192d261",
-      "checked_at": "2026-10-30T01:53:18.985Z"
+      "checked_at": "2026-11-29T08:31:48.081Z"
     },
     "44f5bd12410451fcf03b6b88028aa0820fa87b1316015a7903a6506b5c97c1af": {
       "title": "关于专业技术人员资格考试实行考后资格审查的通知",
@@ -202,9 +208,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "c5c4e82ac2fe1f66de68e5d950dbe11a64eb31a21d2a72bc1a83076feb139161",
-      "checked_at": "2026-10-30T01:53:18.985Z"
+      "checked_at": "2026-11-29T08:31:48.081Z"
     },
     "2c09582e70cfa68e0a0f3e3cee989100bb34794ff4dc1595100d9c44522ee43d": {
       "title": "关于印发〈通信专业技术人员职业水平评价暂行规定〉〈通信专业技术人员初级、中级职业水平考试实施办法〉的通知",
@@ -298,9 +304,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "01057afe65376ea3c10bead843ab18f23779f85a732f0edebed2219c9e07295e",
-      "checked_at": "2026-10-30T01:54:10.964Z"
+      "checked_at": "2026-11-29T08:31:48.081Z"
     },
     "6f54b63c511e02895cfe2801aca297574a9595f5db9fca5834286497b382af9e": {
       "title": "国家水上交通安全监管和救助系统布局规划（2025－2035年）",
@@ -406,9 +412,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "95de7144287606682985687e4a56654b864c491f1d67619a7706ab7356a958ff",
-      "checked_at": "2026-10-30T01:54:10.964Z"
+      "checked_at": "2026-11-29T08:31:48.081Z"
     },
     "aa5012c65ad9e0e76ebd9bb13e82664637e20237de6d45c55b1f44bb03ec0a21": {
       "title": "工业和信息化部 财政部 国家发展改革委关于开展氢能综合应用试点工作的通知",

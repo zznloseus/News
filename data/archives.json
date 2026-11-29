@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T00:21:51.642Z",
+  "generated_at": "2026-11-29T08:31:47.703Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -842,7 +842,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-28T01:25:17.617Z",
+        "captured_at": "2026-11-29T08:31:39.297Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -1845,7 +1845,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-28T01:25:17.619Z",
+        "captured_at": "2026-11-29T08:31:39.303Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -2532,7 +2532,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-28T01:25:17.626Z",
+        "captured_at": "2026-11-29T08:31:39.317Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -3177,7 +3177,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-28T01:25:17.611Z",
+        "captured_at": "2026-11-29T08:31:39.290Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -3421,7 +3421,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-28T01:25:17.622Z",
+        "captured_at": "2026-11-29T08:31:39.312Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
@@ -5675,10 +5675,10 @@
         }
       ],
       "latest_version_id": "95fbcbd584b93f1e73b8ec2a77e44cce4a9b2e2713971d610acaa71fa6673b03:ce4f85b4bda54a075d6acb8ab46ec03e1cd317cb321bd963df760a9bd6a17fc3",
-      "latest_captured_at": "2026-10-30T01:54:10.964Z",
+      "latest_captured_at": "2026-11-29T08:31:40.423Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-10-30T01:54:10.964Z",
+        "captured_at": "2026-11-29T08:31:40.423Z",
         "status": "text",
         "message": "已提取正文文字；不含图片和附件"
       },
@@ -5954,10 +5954,10 @@
         }
       ],
       "latest_version_id": "f6adc0e6d967e1754b3d944b2dfb7706349b9922952c6140654d0eb6a9ac8445:fbec0c1d7016103e42037d2a6be3ef04d1ac695ae16a13b68f4294ea95083983",
-      "latest_captured_at": "2026-10-30T02:01:30.543Z",
+      "latest_captured_at": "2026-11-29T08:31:39.618Z",
       "latest_status": "partial",
       "last_attempt": {
-        "captured_at": "2026-10-30T02:01:30.543Z",
+        "captured_at": "2026-11-29T08:31:39.618Z",
         "status": "partial",
         "message": "正文部分留存；可能含分页、附件或截断"
       },
@@ -6048,10 +6048,10 @@
         }
       ],
       "latest_version_id": "bcabff5b052084513ab1306b2c16f2c6582adfeeee6a0e5ef688819e1b248dbf:d4a2db6a1f070caa10cd805299457e17420674fed5ff758f1372899dfeef4cba",
-      "latest_captured_at": "2026-10-30T02:01:32.565Z",
+      "latest_captured_at": "2026-11-29T08:31:39.983Z",
       "latest_status": "partial",
       "last_attempt": {
-        "captured_at": "2026-10-30T02:01:32.565Z",
+        "captured_at": "2026-11-29T08:31:39.983Z",
         "status": "partial",
         "message": "正文部分留存；可能含分页、附件或截断"
       },
@@ -7149,9 +7149,9 @@
       "latest_captured_at": "2026-10-30T02:32:41.521Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-10-30T02:32:41.521Z",
-        "status": "text",
-        "message": "已提取正文文字；不含图片和附件"
+        "captured_at": "2026-11-29T08:31:39.283Z",
+        "status": "unavailable",
+        "message": "HTTP 404"
       },
       "reference_links": []
     },
@@ -19518,6 +19518,75 @@
         "captured_at": "2026-11-29T00:21:51.642Z",
         "status": "text",
         "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "758f4f202b94f11f1839a58c381dde956abf101d6967637e6ccf8cc9261fdc0c": {
+      "article_id": "758f4f202b94f11f1839a58c381dde956abf101d6967637e6ccf8cc9261fdc0c",
+      "source_id": "jilin",
+      "source_url": "https://xxgk.jl.gov.cn/szf/gkml/202610/t20261013_9728975.html",
+      "versions": [
+        {
+          "id": "758f4f202b94f11f1839a58c381dde956abf101d6967637e6ccf8cc9261fdc0c:f5b9313aae63a87505bbf2b77c21edbc315c99aeafa3a6b04b519e7b06320686",
+          "content_hash": "f5b9313aae63a87505bbf2b77c21edbc315c99aeafa3a6b04b519e7b06320686",
+          "captured_at": "2026-11-29T08:31:47.444Z",
+          "status": "partial",
+          "text": "吉林省人民政府办公厅关于印发\n\n《吉林省新型基础设施建设\n\n“十五五”规划》的通知\n\n吉政办发〔2026〕17号\n\n各市（州）人民政府，长白山管委会，各县（市）人民政府，省政府各厅委办、各直属机构：\n\n《吉林省新型基础设施建设“十五五”规划》已经省政府同意，现印发给你们，请认真贯彻落实。\n\n吉林省人民政府办公厅\n\n2026年10月8日\n\n（此件公开发布）\n\n《吉林省新型基础设施建设“十五五”规划》正文",
+          "paragraphs": [
+            "吉林省人民政府办公厅关于印发",
+            "《吉林省新型基础设施建设",
+            "“十五五”规划》的通知",
+            "吉政办发〔2026〕17号",
+            "各市（州）人民政府，长白山管委会，各县（市）人民政府，省政府各厅委办、各直属机构：",
+            "《吉林省新型基础设施建设“十五五”规划》已经省政府同意，现印发给你们，请认真贯彻落实。",
+            "吉林省人民政府办公厅",
+            "2026年10月8日",
+            "（此件公开发布）",
+            "《吉林省新型基础设施建设“十五五”规划》正文"
+          ],
+          "issuer": "吉林省人民政府办公厅",
+          "region": null,
+          "title": "吉林省人民政府办公厅关于印发《吉林省新型基础设施建设“十五五”规划》的通知",
+          "document_no": "吉政办发〔2026〕17号"
+        }
+      ],
+      "latest_version_id": "758f4f202b94f11f1839a58c381dde956abf101d6967637e6ccf8cc9261fdc0c:f5b9313aae63a87505bbf2b77c21edbc315c99aeafa3a6b04b519e7b06320686",
+      "latest_captured_at": "2026-11-29T08:31:47.444Z",
+      "latest_status": "partial",
+      "last_attempt": {
+        "captured_at": "2026-11-29T08:31:47.444Z",
+        "status": "partial",
+        "message": "正文部分留存；可能含分页、附件或截断"
+      },
+      "reference_links": []
+    },
+    "9a28c54b27261f05b0f3d61178025634f654204befcb4c40d57fa3e2573e6dba": {
+      "article_id": "9a28c54b27261f05b0f3d61178025634f654204befcb4c40d57fa3e2573e6dba",
+      "source_id": "jilin",
+      "source_url": "http://xxgk.jl.gov.cn/zcbm/fgw_97992/xxgkmlqy/202605/t20260518_9615313.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-11-29T08:31:47.699Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：fetch failed"
+      },
+      "reference_links": []
+    },
+    "9f696cf4ed900b42efe3f246c0ee771715a28728b0752043c5302f49faab5db6": {
+      "article_id": "9f696cf4ed900b42efe3f246c0ee771715a28728b0752043c5302f49faab5db6",
+      "source_id": "jilin",
+      "source_url": "http://xxgk.jl.gov.cn/szf/gkml/202608/t20260825_9687698.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-11-29T08:31:47.703Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     }
