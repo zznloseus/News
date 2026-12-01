@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T21:03:52.329Z",
+  "generated_at": "2026-12-01T10:34:30.136Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -1271,9 +1271,9 @@
       "latest_captured_at": "2026-10-29T10:39:22.982Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-11-29T23:53:49.629Z",
+        "captured_at": "2026-12-01T10:34:27.770Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：HTTP 403"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -5987,7 +5987,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T17:35:23.242Z",
+        "captured_at": "2026-12-01T10:34:25.537Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
@@ -6002,7 +6002,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T17:35:24.230Z",
+        "captured_at": "2026-12-01T10:34:26.398Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6017,7 +6017,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T17:35:24.719Z",
+        "captured_at": "2026-12-01T10:34:27.766Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6184,7 +6184,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T17:35:26.026Z",
+        "captured_at": "2026-12-01T10:34:27.987Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6282,7 +6282,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T00:21:48.100Z",
+        "captured_at": "2026-12-01T10:34:29.842Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -11114,9 +11114,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T00:21:47.270Z",
+        "captured_at": "2026-12-01T10:34:29.531Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -13720,7 +13720,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-28T18:46:05.277Z",
+        "captured_at": "2026-12-01T10:34:28.708Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -13780,7 +13780,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T00:21:48.409Z",
+        "captured_at": "2026-12-01T10:34:30.126Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -19835,6 +19835,51 @@
       "latest_status": null,
       "last_attempt": {
         "captured_at": "2026-11-30T21:03:52.329Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：HTTP 403"
+      },
+      "reference_links": []
+    },
+    "3ace50f0accd75247080e62d22d261d90d17d753c5164c504e01952e53db2dce": {
+      "article_id": "3ace50f0accd75247080e62d22d261d90d17d753c5164c504e01952e53db2dce",
+      "source_id": "henan",
+      "source_url": "https://www.henan.gov.cn/2026/07-16/3376284.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-01T10:34:30.130Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：HTTP 403"
+      },
+      "reference_links": []
+    },
+    "70acfbe46aed38063b1d25d814b05b39df762c678e85a98134a476ab0b1a23be": {
+      "article_id": "70acfbe46aed38063b1d25d814b05b39df762c678e85a98134a476ab0b1a23be",
+      "source_id": "henan",
+      "source_url": "https://www.henan.gov.cn/2026/09-12/3418729.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-01T10:34:30.132Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：HTTP 403"
+      },
+      "reference_links": []
+    },
+    "7f015ffe344b58139219501d9000d5a6790fa5a396666e5fd885ad36c58cf92f": {
+      "article_id": "7f015ffe344b58139219501d9000d5a6790fa5a396666e5fd885ad36c58cf92f",
+      "source_id": "henan",
+      "source_url": "https://www.henan.gov.cn/2025/12-19/3276186.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-01T10:34:30.136Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
