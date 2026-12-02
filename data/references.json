@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T10:34:30.477Z",
+  "generated_at": "2026-12-02T08:39:01.139Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -826,7 +826,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-19T12:44:21.855Z"
+      "checked_at": "2026-12-02T08:39:01.139Z"
     },
     "a62493370b97a3a8020a842a2e1ccfd4eca8e207da75e4329b05dcd3bc55f7dc": {
       "title": "2026年黑龙江省智能家居（家庭网关、千兆全光组网设备和路由器）购新补贴实施细则",
@@ -1360,7 +1360,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-19T03:03:54.796Z"
+      "checked_at": "2026-12-02T08:39:01.139Z"
     },
     "893a5c17bda7561b58cb86220dbbfd7193c3ec6111c78e3156cf60c93450e3eb": {
       "title": "关于组织建立信息通信业“走出去”企业信息库的通知",
@@ -2256,7 +2256,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-19T12:44:21.855Z"
+      "checked_at": "2026-12-02T08:39:01.139Z"
     },
     "412b39c88f976a539946850b9a3a8d2e89c048bbc37c39afbe6dcbe0b7b65ed3": {
       "title": "美丽中国建设“十五五”规划",
@@ -2272,7 +2272,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-19T12:44:21.855Z"
+      "checked_at": "2026-12-02T08:39:01.139Z"
     },
     "f809ed480b75e9fd6f3fa9cc74e2fe3af9c91181aebea144084bde48d2e675b1": {
       "title": "落实水资源刚性约束制度考核办法",
