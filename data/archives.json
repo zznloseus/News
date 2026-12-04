@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-03T11:09:51.749Z",
+  "generated_at": "2026-12-04T07:41:37.003Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -1271,9 +1271,9 @@
       "latest_captured_at": "2026-10-29T10:39:22.982Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-01T10:34:27.770Z",
+        "captured_at": "2026-12-04T07:41:35.462Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：HTTP 403"
       },
       "reference_links": []
     },
@@ -5972,7 +5972,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-02T08:39:00.856Z",
+        "captured_at": "2026-12-04T07:41:32.493Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -5987,7 +5987,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-01T10:34:25.537Z",
+        "captured_at": "2026-12-04T07:41:32.498Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
@@ -6002,7 +6002,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-01T10:34:26.398Z",
+        "captured_at": "2026-12-04T07:41:35.247Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6017,7 +6017,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-01T10:34:27.766Z",
+        "captured_at": "2026-12-04T07:41:35.459Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6184,7 +6184,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-01T10:34:27.987Z",
+        "captured_at": "2026-12-04T07:41:35.685Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -19972,6 +19972,160 @@
         "captured_at": "2026-12-03T11:09:51.749Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "155a3612df912c64b11fc4ff0d592e7f56c731d8f80d161fda6ae1565a8cb514": {
+      "article_id": "155a3612df912c64b11fc4ff0d592e7f56c731d8f80d161fda6ae1565a8cb514",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202611/t20261127_4959866.html",
+      "versions": [
+        {
+          "id": "155a3612df912c64b11fc4ff0d592e7f56c731d8f80d161fda6ae1565a8cb514:e8ba2d3c6091039677ffe4ba75691185a1a93aeb94e5dec26022dd2e883bff7c",
+          "content_hash": "e8ba2d3c6091039677ffe4ba75691185a1a93aeb94e5dec26022dd2e883bff7c",
+          "captured_at": "2026-12-04T07:41:36.376Z",
+          "status": "text",
+          "text": "为贯彻落实《商事调解条例》《商事调解组织管理办法》关于商事调解组织设立、变更、注销和执业管理、监督管理的工作要求，北京市司法局结合本市实际，研究起草了《北京市商事调解组织管理实施细则（试行）（征求意见稿）》，现向社会公开征求意见，欢迎社会各界提出意见建议。\n\n公开征集意见时间为：\n\n2026年11月27日至2026年12月11日。\n\n意见反馈渠道如下：\n\n1.电子邮箱：rmcyhcjfz@sfj.beijing.gov.cn\n\n2.通讯地址：北京市通州区运河东大街57号院北京市司法局人民参与和促进法治处（请在信封上注明“意见征集”字样，邮编101149）\n\n3.电话：010-55579157 010-55578837\n\n4.传真：010-55578900\n\n5.登录北京市人民政府网站（https://www.beijing.gov.cn），在“政民互动”版块下的“政策性文件意见征集”专栏中提出意见。\n\n北京市司法局\n\n2026年11月27日",
+          "paragraphs": [
+            "为贯彻落实《商事调解条例》《商事调解组织管理办法》关于商事调解组织设立、变更、注销和执业管理、监督管理的工作要求，北京市司法局结合本市实际，研究起草了《北京市商事调解组织管理实施细则（试行）（征求意见稿）》，现向社会公开征求意见，欢迎社会各界提出意见建议。",
+            "公开征集意见时间为：",
+            "2026年11月27日至2026年12月11日。",
+            "意见反馈渠道如下：",
+            "1.电子邮箱：rmcyhcjfz@sfj.beijing.gov.cn",
+            "2.通讯地址：北京市通州区运河东大街57号院北京市司法局人民参与和促进法治处（请在信封上注明“意见征集”字样，邮编101149）",
+            "3.电话：010-55579157 010-55578837",
+            "4.传真：010-55578900",
+            "5.登录北京市人民政府网站（https://www.beijing.gov.cn），在“政民互动”版块下的“政策性文件意见征集”专栏中提出意见。",
+            "北京市司法局",
+            "2026年11月27日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "155a3612df912c64b11fc4ff0d592e7f56c731d8f80d161fda6ae1565a8cb514:e8ba2d3c6091039677ffe4ba75691185a1a93aeb94e5dec26022dd2e883bff7c",
+      "latest_captured_at": "2026-12-04T07:41:36.376Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-04T07:41:36.376Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "6ea6e7ee4c8173654255d3e983bf74f8e6b11f4213bfc5d3f1d8b3a94884bcd0": {
+      "article_id": "6ea6e7ee4c8173654255d3e983bf74f8e6b11f4213bfc5d3f1d8b3a94884bcd0",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/hudong/gfxwjzj/zjxx/202611/t20261118_4951200.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-04T07:41:36.719Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "9c9294f0c5948f53e782efc2c172cc1d7010ce74197e22e7831d0f5cb3b1cd1e": {
+      "article_id": "9c9294f0c5948f53e782efc2c172cc1d7010ce74197e22e7831d0f5cb3b1cd1e",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261202_4962430.html",
+      "versions": [
+        {
+          "id": "9c9294f0c5948f53e782efc2c172cc1d7010ce74197e22e7831d0f5cb3b1cd1e:1b1032ac1b5e11f2c007f173eb5dee4943ca6bd623a1863c355b94461f126b24",
+          "content_hash": "1b1032ac1b5e11f2c007f173eb5dee4943ca6bd623a1863c355b94461f126b24",
+          "captured_at": "2026-12-04T07:41:36.994Z",
+          "status": "text",
+          "text": "京科资发〔2026〕177号\n\n各有关单位：\n\n根据中国工程院《关于发布国家重点研发计划“工程科学与复杂系统”重点专项2026年度项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求：\n\n一、申报要求\n\n请有关单位严格按照中国工程院《关于发布国家重点研发计划“工程科学与复杂系统”重点专项2026年度项目申报指南的通知》要求进行项目申报。\n\n二、填报要求\n\n请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。\n\n网上填报申报书的受理时间为：2026年12月1日8:00至2027年1月8日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。\n\n三、联系方式\n\n基础理论方法与共性技术\n\n联系人：涂老师 联系电话：010-55571260\n\n面向极端环境的工程科学\n\n联系人：骆老师 联系电话：010-62341509-6056\n\n面向安全韧性的工程科学\n\n联系人：倪老师 联系电话：010-88827188\n\n面向绿色低碳的工程科学\n\n联系人：马老师 联系电话：010-66150566-6036\n\n面向智能系统的工程科学\n\n联系人：郭老师 联系电话：010-55577799\n\n面向城市系统的工程科学\n\n联系人：张老师 联系电话：010-88827187\n\n面向生命健康的工程科学\n\n联系人：刘老师 联系电话：010-55577794\n\n北京市科学技术委员会、中关村科技园区管理委员会\n\n2026年12月1日",
+          "paragraphs": [
+            "京科资发〔2026〕177号",
+            "各有关单位：",
+            "根据中国工程院《关于发布国家重点研发计划“工程科学与复杂系统”重点专项2026年度项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求：",
+            "一、申报要求",
+            "请有关单位严格按照中国工程院《关于发布国家重点研发计划“工程科学与复杂系统”重点专项2026年度项目申报指南的通知》要求进行项目申报。",
+            "二、填报要求",
+            "请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。",
+            "网上填报申报书的受理时间为：2026年12月1日8:00至2027年1月8日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。",
+            "三、联系方式",
+            "基础理论方法与共性技术",
+            "联系人：涂老师 联系电话：010-55571260",
+            "面向极端环境的工程科学",
+            "联系人：骆老师 联系电话：010-62341509-6056",
+            "面向安全韧性的工程科学",
+            "联系人：倪老师 联系电话：010-88827188",
+            "面向绿色低碳的工程科学",
+            "联系人：马老师 联系电话：010-66150566-6036",
+            "面向智能系统的工程科学",
+            "联系人：郭老师 联系电话：010-55577799",
+            "面向城市系统的工程科学",
+            "联系人：张老师 联系电话：010-88827187",
+            "面向生命健康的工程科学",
+            "联系人：刘老师 联系电话：010-55577794",
+            "北京市科学技术委员会、中关村科技园区管理委员会",
+            "2026年12月1日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": "京科资发〔2026〕177号"
+        }
+      ],
+      "latest_version_id": "9c9294f0c5948f53e782efc2c172cc1d7010ce74197e22e7831d0f5cb3b1cd1e:1b1032ac1b5e11f2c007f173eb5dee4943ca6bd623a1863c355b94461f126b24",
+      "latest_captured_at": "2026-12-04T07:41:36.994Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-04T07:41:36.994Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "fa109b437e49f06aaee41dce93fed4920998598a99919d3519b0eb2b9c42dcb1": {
+      "article_id": "fa109b437e49f06aaee41dce93fed4920998598a99919d3519b0eb2b9c42dcb1",
+      "source_id": "henan",
+      "source_url": "https://www.henan.gov.cn/2026/04-20/3344234.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-04T07:41:36.997Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：HTTP 403"
+      },
+      "reference_links": []
+    },
+    "5d91f887e91dc9717f26054830af510ebd8421f72dd25c5cd81bb9c8507a0868": {
+      "article_id": "5d91f887e91dc9717f26054830af510ebd8421f72dd25c5cd81bb9c8507a0868",
+      "source_id": "hunan",
+      "source_url": "https://www.hunan.gov.cn/hnszf/xxgk/zfgz/202512/t20251226_33880788.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-04T07:41:37.000Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：fetch failed"
+      },
+      "reference_links": []
+    },
+    "74bf0263f1907764e175b709e7af859d256f6bb1cdc235eb910ea84bd64990d7": {
+      "article_id": "74bf0263f1907764e175b709e7af859d256f6bb1cdc235eb910ea84bd64990d7",
+      "source_id": "hunan",
+      "source_url": "https://www.hunan.gov.cn/hnszf/xxgk/tzgg/swszf/202609/t20260915_34064648.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-04T07:41:37.003Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     }
