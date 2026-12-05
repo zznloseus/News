@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:44:33.191Z",
+  "generated_at": "2026-12-05T07:05:01.666Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1046,7 +1046,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-20T19:52:34.281Z"
+      "checked_at": "2026-12-05T07:05:01.666Z"
     },
     "f55030d0dcab765faab4b8b22389ceee5dbd6e8a21c4e145761f76b16996d298": {
       "title": "黑龙江省关于消费品以旧换新地方自主品类实施补贴政策工作的通知",
@@ -2080,7 +2080,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-20T19:52:34.281Z"
+      "checked_at": "2026-12-05T07:05:01.666Z"
     },
     "a82c3e1621e71ad8ecb7a48a6348ebe01223a808f6e31a1904805c04a9b7a80f": {
       "title": "会计改革与发展“十五五”规划",
@@ -2304,7 +2304,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-20T19:52:34.281Z"
+      "checked_at": "2026-12-05T07:05:01.666Z"
     },
     "306ce5d7c133dfa6e5efd8f9451c8b161fee0f7c5bab2c3e4a275e7aba6f9fe4": {
       "title": "关于发布“三峡水运新通道数智增效”重点专项2026年度公开竞争项目申报指南的通知",
@@ -2561,6 +2561,22 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-04T07:41:37.282Z"
+    },
+    "3ea93605f1dc3979d939e0dd8984a72264dd54f3313053ab665215c16a039097": {
+      "title": "关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "18358f089938153d43a1f6b67c212fe140e7887eaecde6721a9b82001123cb67",
+          "version_id": "18358f089938153d43a1f6b67c212fe140e7887eaecde6721a9b82001123cb67:557e4ea956cb50bcb5b582268684fe4a585a4af44a5127f81dadaf64e0c2da8f",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967597.html",
+          "excerpt": "请有关单位严格按照新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》（https://service.most.gov.cn/kjjh_tztg_all/20261127/5946.html）要求进行项目申报。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-05T07:05:01.666Z"
     }
   }
 }

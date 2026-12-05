@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:44:22.290Z",
+  "generated_at": "2026-12-05T07:05:01.271Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -1160,7 +1160,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-30T07:32:48.955Z",
+        "captured_at": "2026-12-05T07:05:00.963Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -5117,7 +5117,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-30T07:32:48.959Z",
+        "captured_at": "2026-12-05T07:05:00.966Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7224,7 +7224,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T23:54:02.461Z",
+        "captured_at": "2026-12-05T07:04:58.336Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -7239,7 +7239,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T23:54:03.422Z",
+        "captured_at": "2026-12-05T07:04:59.351Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -7254,7 +7254,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-29T23:54:03.426Z",
+        "captured_at": "2026-12-05T07:04:59.355Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7269,7 +7269,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-30T07:32:47.108Z",
+        "captured_at": "2026-12-05T07:04:59.672Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -10223,7 +10223,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-30T07:32:49.269Z",
+        "captured_at": "2026-12-05T07:05:01.261Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -17933,7 +17933,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-11-30T07:32:48.668Z",
+        "captured_at": "2026-12-05T07:05:00.672Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -20229,6 +20229,93 @@
       "latest_status": null,
       "last_attempt": {
         "captured_at": "2026-12-04T23:44:22.290Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "18358f089938153d43a1f6b67c212fe140e7887eaecde6721a9b82001123cb67": {
+      "article_id": "18358f089938153d43a1f6b67c212fe140e7887eaecde6721a9b82001123cb67",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261204_4967597.html",
+      "versions": [
+        {
+          "id": "18358f089938153d43a1f6b67c212fe140e7887eaecde6721a9b82001123cb67:557e4ea956cb50bcb5b582268684fe4a585a4af44a5127f81dadaf64e0c2da8f",
+          "content_hash": "557e4ea956cb50bcb5b582268684fe4a585a4af44a5127f81dadaf64e0c2da8f",
+          "captured_at": "2026-12-05T07:04:56.963Z",
+          "status": "text",
+          "text": "各有关单位：\n\n根据新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》要求，为做好该专项的组织推荐工作，现提出如下要求：\n\n一、申报要求\n\n请有关单位严格按照新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》（https://service.most.gov.cn/kjjh_tztg_all/20261127/5946.html）要求进行项目申报。\n\n二、填报要求\n\n请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。\n\n网上填报申报材料的受理时间为2026年12月4日10:00至2026年12月27日12:00。\n\n三、联系方式\n\n联系人：狄老师，马老师\n\n电话：010-55577746；010-55577812\n\n特此通知。\n\n北京市科学技术委员会、中关村科技园区管理委员会\n\n2026年12月4日",
+          "paragraphs": [
+            "各有关单位：",
+            "根据新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》要求，为做好该专项的组织推荐工作，现提出如下要求：",
+            "一、申报要求",
+            "请有关单位严格按照新一代人工智能国家科技重大专项专项办公室《关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知》（https://service.most.gov.cn/kjjh_tztg_all/20261127/5946.html）要求进行项目申报。",
+            "二、填报要求",
+            "请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。",
+            "网上填报申报材料的受理时间为2026年12月4日10:00至2026年12月27日12:00。",
+            "三、联系方式",
+            "联系人：狄老师，马老师",
+            "电话：010-55577746；010-55577812",
+            "特此通知。",
+            "北京市科学技术委员会、中关村科技园区管理委员会",
+            "2026年12月4日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "18358f089938153d43a1f6b67c212fe140e7887eaecde6721a9b82001123cb67:557e4ea956cb50bcb5b582268684fe4a585a4af44a5127f81dadaf64e0c2da8f",
+      "latest_captured_at": "2026-12-05T07:04:56.963Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-05T07:04:56.963Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "b37be678fd72ab41a636f42b95c67952deb2f3878505a1b6e26395db5cb5efd6": {
+      "article_id": "b37be678fd72ab41a636f42b95c67952deb2f3878505a1b6e26395db5cb5efd6",
+      "source_id": "hunan",
+      "source_url": "https://www.hunan.gov.cn/hnszf/xxgk/zfgz/202601/t20260104_33886083.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-05T07:05:01.265Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "b3bf872a2aacbc1107d980047c4a9732cf5194f31814739ce8ccd88cb74c36e5": {
+      "article_id": "b3bf872a2aacbc1107d980047c4a9732cf5194f31814739ce8ccd88cb74c36e5",
+      "source_id": "hunan",
+      "source_url": "https://www.hunan.gov.cn/hnszf/xxgk/wjk/szfwj/202610/t20261022_34086280.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-05T07:05:01.268Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "b83642d1fdd9e3ec2b4b5a31fcd5b662a382dbb97953164d8a070ecfa0296f13": {
+      "article_id": "b83642d1fdd9e3ec2b4b5a31fcd5b662a382dbb97953164d8a070ecfa0296f13",
+      "source_id": "hunan",
+      "source_url": "https://www.hunan.gov.cn/hnszf/xxgk/tzgg/swszf/202609/t20260915_34064651.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-05T07:05:01.271Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
