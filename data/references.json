@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T07:05:01.666Z",
+  "generated_at": "2026-12-05T16:57:55.236Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -16,7 +16,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T01:17:05.731Z"
+      "checked_at": "2026-12-05T16:57:55.236Z"
     },
     "14c44edf6408840d004d05cbb1ece76212453ee990ad52791c7c06d3c53c66b2": {
       "title": "党政机关厉行节约反对浪费条例",
@@ -1062,7 +1062,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-20T19:52:34.281Z"
+      "checked_at": "2026-12-05T16:57:55.236Z"
     },
     "fc08f2a4b2013f0b87405323c2282ef614bcde8b3ea93293889217ba8df0acd3": {
       "title": "江苏省国民经济和社会发展第十五个五年规划纲要",
@@ -2096,7 +2096,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T01:17:05.731Z"
+      "checked_at": "2026-12-05T16:57:55.236Z"
     },
     "ee152322083fa504df2187102e2ba361e4e3ff0600bea2ff54afd743952f9359": {
       "title": "云南省中医药条例",
@@ -2112,7 +2112,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T01:17:05.731Z"
+      "checked_at": "2026-12-05T16:57:55.236Z"
     },
     "f11177a95c6ae70fd265e92449c638a39b56ea5a2ebc4694430d31f7cd69850b": {
       "title": "云南省国民健康“十五五”规划",
