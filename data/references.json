@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T16:57:55.236Z",
+  "generated_at": "2026-12-05T23:02:44.685Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -32,7 +32,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T09:30:04.171Z"
+      "checked_at": "2026-12-05T23:02:44.685Z"
     },
     "21eda5921b379674f6f664ba5910237a3de309afc9ff44a5f5d78b27a8b18bd0": {
       "title": "内蒙古自治区人民政府关于印发<内蒙古自治区国民经济和社会发展第十五个五年规划纲要>的通知",
@@ -48,7 +48,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T09:30:04.171Z"
+      "checked_at": "2026-12-05T23:02:44.685Z"
     },
     "23640c4e8d13014b8970cdfc0cf46ee1ba1ef1ff0146883e7d5489996b850a15": {
       "title": "关于资格考试工作中有关问题的通知",
@@ -64,7 +64,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T09:30:04.171Z"
+      "checked_at": "2026-12-05T23:02:44.685Z"
     },
     "3a4a61df4cb05d00e611de6d8596ebf5da6e4f85eb8ea9d8715abfe1d5ca7ae7": {
       "title": "国务院关于深入实施“人工智能+”行动的意见",
@@ -2128,7 +2128,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T01:17:05.731Z"
+      "checked_at": "2026-12-05T23:02:44.685Z"
     },
     "8eb98c1d077df095bde553238a1e3da184c6e58203df389865b08eed0d194b02": {
       "title": "云南教育强省建设规划纲要（2024—2035年）",
