@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-05T23:02:44.685Z",
+  "generated_at": "2026-12-06T06:54:33.580Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -102,7 +102,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T17:16:39.127Z"
+      "checked_at": "2026-12-06T06:54:33.580Z"
     },
     "47b8520694857e27777cb885b842d3dd17c408b8bf6d8d1a34353baa90937054": {
       "title": "2027年度消耗臭氧层物质配额总量设定与分配方案",
@@ -118,7 +118,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T17:16:39.127Z"
+      "checked_at": "2026-12-06T06:54:33.580Z"
     },
     "4fba9e9faf214a6ce2c9f36879a65e3bf1cbc24e02ff417d1be89307296c8562": {
       "title": "国家知识产权局关于组织开展2026年国家地理标志保护示范区创建申报推荐工作的通知",
@@ -1087,6 +1087,12 @@
           "excerpt": "为加强和改进地方志工作，持续推动新时代全省地方志事业高质量发展，充分发挥地方志工作在谱写“强富美高”新江苏现代化建设新篇章中的重要作用，按照国务院《地方志工作条例》、《江苏省地方志工作条例》规定，根据《江苏省国民经济和社会发展第十五个五年规划纲要》，结合江苏实际，制定本规划。"
         },
         {
+          "article_id": "dd466954b524db9dacc7f312b48816796dfb9d855b5625b85aa49d0b76b00212",
+          "version_id": "dd466954b524db9dacc7f312b48816796dfb9d855b5625b85aa49d0b76b00212:68582d9763d0cf5d24b397ba381c134f5dce9626defbd8f893d98ef3839861da",
+          "source_url": "http://www.jiangsu.gov.cn/art/2026/9/20/art_46144_11832332.html",
+          "excerpt": "的关键时期。为扎实推进乡村全面振兴，加快农业农村现代化步伐，接续推进高水平农业强省建设，根据《乡村全面振兴规划（2024－2027年）》《加快建设农业强国规划（2024－2035年）》《加快农业农村现代化“十五五”规划》《江苏省国民经济和社会发展第十五个五年规划纲要》，编制本规划。"
+        },
+        {
           "article_id": "e63526809c33297f9eeb0457027f8a333af7f739e37f66a656f364241dd48ec9",
           "version_id": "e63526809c33297f9eeb0457027f8a333af7f739e37f66a656f364241dd48ec9:0193c03eadeacdf5e211f8675e401cb67840fdc3dab4690623954e4736efa5ec",
           "source_url": "http://www.jiangsu.gov.cn/art/2026/11/18/art_46144_11861540.html",
@@ -1108,7 +1114,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T09:30:04.171Z"
+      "checked_at": "2026-12-06T06:54:33.580Z"
     },
     "32c9d9dc7179de7d79432c76d83ff4cf3e94349c739a89638b5b7d75bc8a1933": {
       "title": "公共企事业单位信息公开规定制定办法",
@@ -1130,7 +1136,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T17:16:39.127Z"
+      "checked_at": "2026-12-06T06:54:33.580Z"
     },
     "5e946b5c6772689db1df07b6a13eeb88133311446bea6d8add23faaf1ad5ee14": {
       "title": "供电企业信息公开实施办法",
