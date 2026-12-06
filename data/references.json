@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T06:54:33.580Z",
+  "generated_at": "2026-12-06T16:16:17.350Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -134,7 +134,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T17:16:39.127Z"
+      "checked_at": "2026-12-06T16:16:17.350Z"
     },
     "5378db0a58c7773e6cb8260081825f688464fe2b7867b85ef7bffa31ed5b1026": {
       "title": "加快构建工业和信息化领域碳排放双控工作体系实施方案（2026—2030年）",
@@ -150,7 +150,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T22:58:35.327Z"
+      "checked_at": "2026-12-06T16:16:17.350Z"
     },
     "5a081601a8d02f9eb711a5180572e5ee0a2857785391b77aac4cdfe635aaf1f0": {
       "title": "关于更高水平更高质量做好节能降碳工作的意见",
@@ -172,7 +172,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T22:58:35.327Z"
+      "checked_at": "2026-12-06T16:16:17.350Z"
     },
     "622d749358e331a395605bdb56ae90259c566c9041f12fd871df5c431effa53a": {
       "title": "专业技术人员资格考试违纪违规行为处理规定",
@@ -226,7 +226,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-21T22:58:35.327Z"
+      "checked_at": "2026-12-06T16:16:17.350Z"
     },
     "3b92823406964ee8431fb1d196332146314b0f52d42db4defa672c945ca03f88": {
       "title": "关于全国通信专业技术人员职业水平考试收费标准及有关问题的通知",
