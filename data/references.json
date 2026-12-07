@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T23:10:05.057Z",
+  "generated_at": "2026-12-07T07:27:42.015Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -185,6 +185,12 @@
           "excerpt": "2. 凡提交虚假材料 （假身份证件、无效学历、假资历证件、假专业材料等 ） 参加资格复审的，根据《专业技术人员资格考试违纪违规行为处理规定》给予相应处理。"
         },
         {
+          "article_id": "60ea793f543482c4a160e756076c6d868ff8afc60fa5ad2d4f5356ef378c10d5",
+          "version_id": "60ea793f543482c4a160e756076c6d868ff8afc60fa5ad2d4f5356ef378c10d5:b2b2f6c5040d50cb7b30bb56047e96c0fcf8f30d23b668989072235e35a23541",
+          "source_url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202606/t20260622_1963987.html",
+          "excerpt": "二、考试工作人员要严格遵守考试工作纪律，认真执行考试回避制度。对违反考试纪律的，按照《专业技术人员资格考试违纪违规行为处理规定》（中华人民共和国人力资源和社会保障部令 第 31 号）严肃处理。"
+        },
+        {
           "article_id": "c5c4e82ac2fe1f66de68e5d950dbe11a64eb31a21d2a72bc1a83076feb139161",
           "version_id": "c5c4e82ac2fe1f66de68e5d950dbe11a64eb31a21d2a72bc1a83076feb139161:3b103abb793ecb2e72b1c9a08806b1b87212969688eefddd767a10f40872af9b",
           "source_url": "https://hunca.miit.gov.cn/zwgk/rcrs/art/2026/art_4e8e7cad5e2744e88645c18e6344ce91.html",
@@ -194,7 +200,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T11:06:57.110Z"
+      "checked_at": "2026-12-07T07:27:42.015Z"
     },
     "65fe25e5ea55b5aa795dcf9bfc427a17691863fc9a48a063b081443f4379554e": {
       "title": "关于开展 202 6 年湖南省通信专业技术人员初级和中级职业水平考试的通知",
@@ -258,7 +264,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T11:06:57.110Z"
+      "checked_at": "2026-12-07T07:27:42.015Z"
     },
     "668c2a3cff3a424a15860b869f17144427ef346c2e9dd4c3d15e37706d9b8035": {
       "title": "省政府关于印发江苏省深化零基预算改革方案的通知",
@@ -1222,7 +1228,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T11:06:57.110Z"
+      "checked_at": "2026-12-07T07:27:42.015Z"
     },
     "21815b957faad18f39284cf10fa8000e671376503aef8bc056be1efc42f0c65d": {
       "title": "电网调度管理条例",
@@ -2150,7 +2156,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T02:59:38.117Z"
+      "checked_at": "2026-12-07T07:27:42.015Z"
     },
     "0df48d56180ab9ce30e36a2dc5598876606a5d101a3c3e58b86e328c91659b45": {
       "title": "文化和旅游发展“十五五”规划",
