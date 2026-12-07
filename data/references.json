@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T07:27:42.015Z",
+  "generated_at": "2026-12-07T21:38:31.093Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -280,7 +280,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T11:06:57.110Z"
+      "checked_at": "2026-12-07T21:38:31.093Z"
     },
     "669dc40f21c4810d99c2aa27e64cf0510b9c1f745b67481a9fb875d07c834d80": {
       "title": "关于印发 专业技术人员职业资格考试报名证明事项告知承诺制工作规程 > 的通知",
@@ -1244,7 +1244,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T19:20:04.449Z"
+      "checked_at": "2026-12-07T21:38:31.093Z"
     },
     "91ccb16be2703553e2e7db5d7e25d05acf852e0f8b51dc368630d3cd84623fb8": {
       "title": "中共中央办公厅国务院办公厅关于健全社会信用体系的意见",
@@ -1610,7 +1610,7 @@
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "3ec80a66eb04c7d92555d3a0fd3b39b3d4f0bf7d217dd18130cb64928b12f1e9",
-      "checked_at": "2026-11-07T13:55:04.021Z"
+      "checked_at": "2026-12-07T21:38:31.093Z"
     },
     "42932485d77420afef8d1fc197b0ed897048ab13da8addc2a969711a03160f32": {
       "title": "人力资源社会保障部办公厅关于进一步做好民营企业职称工作的通知",
@@ -2172,7 +2172,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-22T19:20:04.449Z"
+      "checked_at": "2026-12-07T21:38:31.093Z"
     },
     "fb59ef3b9562d72ea7130d891ef5d42a38b1d257d21b9120805d47e6aa46f86c": {
       "title": "旅游强国建设“十五五”规划",
