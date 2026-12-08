@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T07:31:08.256Z",
+  "generated_at": "2026-12-08T20:11:14.280Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1212,7 +1212,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-23T00:42:28.928Z"
+      "checked_at": "2026-12-08T20:11:14.280Z"
     },
     "0ac32586e67b930c5823164162707d4dc2aa3c5d5c3ae2cb8623880700fe315d": {
       "title": "电力并网运行管理规定",
@@ -1822,9 +1822,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "910bbdcc6b6e87bac36adffdcd6406dc8cdd955c8f3b999f08bca1f76ee3eafe",
-      "checked_at": "2026-11-08T16:59:32.877Z"
+      "checked_at": "2026-12-08T20:11:14.280Z"
     },
     "083e18c733e4bc55d9edda45e8c601874e39d9bb8f1c107b5e347b11a37f34de": {
       "title": "工业互联网安全分类分级管理办法",
@@ -2589,6 +2589,38 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-05T07:05:01.666Z"
+    },
+    "105f4b3f682726ecead278776c9a5cd7d9eb7a27d998811aa7ef25190e999875": {
+      "title": "关于组织推荐国家重点研发计划“‘三北’等重点区域森林草原保护修复利用”重点专项2026年度项目申报指南的通知",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "635b0dcbaeb2a7f3ea2f7d33b479d5ca2c6e3699f59d4a2785e928480eda62cb",
+          "version_id": "635b0dcbaeb2a7f3ea2f7d33b479d5ca2c6e3699f59d4a2785e928480eda62cb:51de7d5e7422c164bc94862403da7f44cb9580835a4376476f9ae17cae339bce",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976766.html",
+          "excerpt": "请有关单位严格按照国家林业和草原局《关于组织推荐国家重点研发计划“‘三北’等重点区域森林草原保护修复利用”重点专项2026年度项目申报指南的通知》要求进行项目申报。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-08T20:11:14.280Z"
+    },
+    "6dee6b4d9196582a131d83b33f0da27207087928d3678abb1734db86a01c1920": {
+      "title": "关于发布国家重点研发计划“先进生物治疗技术”重点专项2026年度项目申报指南的通知",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "a2a8a3d0ee56ea87ceb3135f638c882c11ed25c08a4df2fb8181b1072d85368f",
+          "version_id": "a2a8a3d0ee56ea87ceb3135f638c882c11ed25c08a4df2fb8181b1072d85368f:c779aa8e2852aa4ce1ef70b57f1aa18b57e8df939c8578c007ee41c57c02ec3a",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261208_4976768.html",
+          "excerpt": "请有关单位严格按照广东省科学技术厅《关于发布国家重点研发计划“先进生物治疗技术”重点专项2026年度项目申报指南的通知》要求进行项目申报。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-08T20:11:14.280Z"
     }
   }
 }
