@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T05:26:27.029Z",
+  "generated_at": "2026-12-09T20:25:21.143Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -842,9 +842,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.080Z",
+        "captured_at": "2026-12-09T20:25:17.039Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     },
@@ -1845,9 +1845,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.343Z",
+        "captured_at": "2026-12-09T20:25:18.335Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     },
@@ -3177,9 +3177,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.075Z",
+        "captured_at": "2026-12-09T20:25:17.033Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     },
@@ -3421,9 +3421,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.348Z",
+        "captured_at": "2026-12-09T20:25:18.338Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：HTTP 403"
       },
       "reference_links": []
     },
@@ -5383,9 +5383,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.070Z",
+        "captured_at": "2026-12-09T20:25:17.027Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -7149,9 +7149,9 @@
       "latest_captured_at": "2026-10-30T02:32:41.521Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.065Z",
+        "captured_at": "2026-12-09T20:25:16.014Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "HTTP 404"
       },
       "reference_links": []
     },
@@ -10844,12 +10844,12 @@
         }
       ],
       "latest_version_id": "e0628a4c1f545663b4aa17ba8c8ff28076f8f9b75afc46ffba62634720f9e5f2:383d8c74daedf8a13bea1a960b358d48b43820f1e752e822abcb9c2bb096372c",
-      "latest_captured_at": "2026-11-05T18:40:19.197Z",
+      "latest_captured_at": "2026-12-09T20:25:18.331Z",
       "latest_status": "partial",
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.337Z",
-        "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "captured_at": "2026-12-09T20:25:18.331Z",
+        "status": "partial",
+        "message": "正文部分留存；可能含分页、附件或截断"
       },
       "reference_links": []
     },
@@ -11247,12 +11247,12 @@
         }
       ],
       "latest_version_id": "da1e6fa39b6ccd0f76e7de1b9f58fe1fa252386b22a47b940055891343465bc0:8030a34129d539be8aaf28d766bf1ec5a0591f6442b65e55536c24430ec2430c",
-      "latest_captured_at": "2026-11-06T20:47:59.201Z",
+      "latest_captured_at": "2026-12-09T20:25:14.723Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.061Z",
-        "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "captured_at": "2026-12-09T20:25:14.723Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
       },
       "reference_links": []
     },
@@ -17629,9 +17629,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-08T07:31:07.053Z",
+        "captured_at": "2026-12-09T20:25:13.831Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -21113,6 +21113,71 @@
         "captured_at": "2026-12-09T05:26:27.029Z",
         "status": "text",
         "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "9ed62699412caf85644e3efdd0814e25ed98bdaa1459e872793f68d400fba515": {
+      "article_id": "9ed62699412caf85644e3efdd0814e25ed98bdaa1459e872793f68d400fba515",
+      "source_id": "fujian",
+      "source_url": "https://www.fujian.gov.cn/zwgk/flfg/dfxfg/202609/t20260927_7218390.htm",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-09T20:25:20.606Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "a72b7535092e3ecbcf38932a3e69de6954f0e0a20ac6121fcbb04cfea82f9b37": {
+      "article_id": "a72b7535092e3ecbcf38932a3e69de6954f0e0a20ac6121fcbb04cfea82f9b37",
+      "source_id": "fujian",
+      "source_url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202610/t20261009_7222685.htm",
+      "versions": [
+        {
+          "id": "a72b7535092e3ecbcf38932a3e69de6954f0e0a20ac6121fcbb04cfea82f9b37:12be0763d83bcb3d61cd9299ca0e728901f400d0fe0d5907973b4b893c8796d2",
+          "content_hash": "12be0763d83bcb3d61cd9299ca0e728901f400d0fe0d5907973b4b893c8796d2",
+          "captured_at": "2026-12-09T20:25:20.876Z",
+          "status": "partial",
+          "text": "中国（福建）自由贸易试验区福州片区管理委员会（福州保税港区管理委员会）：\n\n经研究决定：\n\n免去张新怿的中国（福建）自由贸易试验区福州片区管理委员会（福州保税港区管理委员会）主任职务。\n\n福建省人民政府\n\n2026年9月15日\n\n（此件主动公开）",
+          "paragraphs": [
+            "中国（福建）自由贸易试验区福州片区管理委员会（福州保税港区管理委员会）：",
+            "经研究决定：",
+            "免去张新怿的中国（福建）自由贸易试验区福州片区管理委员会（福州保税港区管理委员会）主任职务。",
+            "福建省人民政府",
+            "2026年9月15日",
+            "（此件主动公开）"
+          ],
+          "issuer": "福建省人民政府",
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "a72b7535092e3ecbcf38932a3e69de6954f0e0a20ac6121fcbb04cfea82f9b37:12be0763d83bcb3d61cd9299ca0e728901f400d0fe0d5907973b4b893c8796d2",
+      "latest_captured_at": "2026-12-09T20:25:20.876Z",
+      "latest_status": "partial",
+      "last_attempt": {
+        "captured_at": "2026-12-09T20:25:20.876Z",
+        "status": "partial",
+        "message": "正文部分留存；可能含分页、附件或截断"
+      },
+      "reference_links": []
+    },
+    "ac50d743580cbe2d8b2525dfaaac39021c669daace916f92f76580f9f5e6355f": {
+      "article_id": "ac50d743580cbe2d8b2525dfaaac39021c669daace916f92f76580f9f5e6355f",
+      "source_id": "fujian",
+      "source_url": "https://www.fujian.gov.cn/zwgk/zxwj/szfwj/202610/t20261009_7222684.htm",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-09T20:25:21.143Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T05:26:27.315Z",
+  "generated_at": "2026-12-09T20:25:21.573Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1308,7 +1308,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-23T08:49:00.824Z"
+      "checked_at": "2026-12-09T20:25:21.573Z"
     },
     "c477eb9230f17f781b9e9daa88d43c801b8d49db891b31255cdab01ffc815e21": {
       "title": "中国共产党巡视工作条例",
@@ -1466,7 +1466,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-23T00:42:28.928Z"
+      "checked_at": "2026-12-09T20:25:21.573Z"
     },
     "8a52b2a2cb6962aa518a1030c4590ed5d31e67619524f370ae0f43cda6217e24": {
       "title": "“哈亚雪”沿线区域及部门交通护游保畅协作工作方案",
@@ -2010,9 +2010,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "463d763694f4cac9a86c645148349de7b703fcf1af7b3833d6c5646393085c3b",
-      "checked_at": "2026-11-09T09:30:58.606Z"
+      "checked_at": "2026-12-09T20:25:21.573Z"
     },
     "da3cb18c4a18cf1ca7fae23d65850905fa064477a14fa1795a78c7e450477790": {
       "title": "关于开展 2026 年全市网络安全专项检查的通知",
@@ -2685,6 +2685,22 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-09T05:26:27.315Z"
+    },
+    "f354a1e42442a99fadf6a655ddb023704d1982e8e27db5768f0389a9bb3aee35": {
+      "title": "中共中央 国务院关于实施就业优先战略促进高质量充分就业的意见",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "590f7dcac8bfa08fcda0275a468ac267a5f2c075366a280fd88fecf688bb6700",
+          "version_id": "590f7dcac8bfa08fcda0275a468ac267a5f2c075366a280fd88fecf688bb6700:3d5d6f7470171e336ce9cf8a934884d7c63ac019ee6a5427ee2b700d4f942f14",
+          "source_url": "https://www.beijing.gov.cn/hudong/gfxwjzj/qjzjxx/202611/t20261106_4935893.html",
+          "excerpt": "为深入贯彻落实《中共中央 国务院关于实施就业优先战略促进高质量充分就业的意见》《中共北京市委 北京市人民政府关于促进高质量充分就业的实施意见》和《大兴区关于促进高质量充分就业的若干措施》，加快推进高质量充分就业，更好地服务大兴区经济社会高质量发展，结合大兴区实际，大兴区人力资源和社会保障局制定了《大兴区关于促进劳动者高质量充分就业的指导意见及若干实施细则（征求意见稿）》，现"
+        }
+      ],
+      "status": "unresolved",
+      "message": "候选页面不是可用政策文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-09T20:25:21.573Z"
     }
   }
 }
