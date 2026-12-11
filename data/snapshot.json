@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:19:27.466Z",
+  "generated_at": "2026-12-11T03:11:27.898Z",
   "articles": [
     {
       "id": "0001a10cf15d0ee4aa5ddf4e10ffd3900de94e1d0a25bffb49045949e2d81287",
@@ -128,7 +128,7 @@
       "stage": "工作动态",
       "published_at": "2022-06-01",
       "collected_at": "2026-10-29T11:41:45.865Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -414,7 +414,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-13",
       "collected_at": "2026-11-23T08:48:56.635Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -778,7 +778,7 @@
       "stage": "工作动态",
       "published_at": "2026-01-09",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -831,6 +831,19 @@
       "published_at": null,
       "collected_at": "2026-12-05T16:57:50.550Z",
       "last_seen_at": "2026-12-10T09:18:57.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "00cda0aa0e31ad6d3ad274cedd65c8f58b83094f4ef667f3941ece441ef3fae0",
+      "url": "https://www.most.gov.cn/btxw/202612/t20261211_197886.html",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "source_id": "most",
+      "category": "工业与科技",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -2611,7 +2624,7 @@
       "stage": "政策发布",
       "published_at": "2026-02-06",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -3417,7 +3430,7 @@
       "stage": "政策发布",
       "published_at": "2026-05-22",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -3638,7 +3651,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -4054,7 +4067,7 @@
       "stage": "项目采购",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-16T01:44:40.737Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -4938,7 +4951,7 @@
       "stage": "政策解读",
       "published_at": "2026-12-01",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "日 期讲座主题及内容教师及单位12月9日星期三《集成电路布图设计保护条例》修改介绍主要内容：介绍《集成电路布图设计保护条例》修改工作背景、主要过程和主要内容。",
       "document_no": null
     },
@@ -5393,7 +5406,7 @@
       "stage": "工作动态",
       "published_at": "2026-09-29",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -6342,7 +6355,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -6511,7 +6524,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-24T17:22:42.130Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -6745,7 +6758,7 @@
       "stage": "规划部署",
       "published_at": "2026-11-13",
       "collected_at": "2026-11-13T15:15:47.736Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -7096,7 +7109,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -7109,7 +7122,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-02",
       "collected_at": "2026-11-02T01:25:09.189Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -7356,7 +7369,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-09",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -7915,7 +7928,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-01",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -9410,7 +9423,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-23",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -11295,7 +11308,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -13037,7 +13050,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -13401,7 +13414,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-30T07:32:42.501Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "日 期讲座主题及内容教师及单位12月4日（星期五）14:00-15:00 “瓶子、标贴”外观设计专利无效案解读主要内容：通过本案讲解外观设计组合是否成立的判断方法，结合关联的标贴案件，阐述如何在外观设计对比判断中适用“整体观察、综合判断”原则。",
       "document_no": null
     },
@@ -13596,7 +13609,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-01",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -14181,7 +14194,7 @@
       "stage": "政策解读",
       "published_at": null,
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -14221,6 +14234,19 @@
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T07:32:42.501Z",
       "last_seen_at": "2026-11-30T21:03:33.214Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "0ef2258f9f33968e9735df9335ee89e333760caad825b4aa716622d7f1626b88",
+      "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088348.htm",
+      "title": "中央经济工作会议：做好2027年经济工作，要把握好这些重大问题",
+      "source_id": "gov",
+      "category": "综合政策",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -14727,7 +14753,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-04",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -14857,7 +14883,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-23",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -15065,7 +15091,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-24T05:50:01.063Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -15325,7 +15351,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -16430,7 +16456,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T14:53:58.308Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -16547,7 +16573,7 @@
       "stage": "工作动态",
       "published_at": "2026-03-19",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -18419,7 +18445,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-18",
       "collected_at": "2026-11-18T12:52:49.712Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -18887,7 +18913,7 @@
       "stage": "资金申报",
       "published_at": "2026-10-30",
       "collected_at": "2026-10-30T08:25:26.124Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "各省、自治区、直辖市及计划单列市科技厅（委、局），新疆生产建设兵团科技局，各有关单位： 为进一步完善国家科技专家库建设，提升专家参与国家科技管理活动的质量，支撑保障国家重大科技项目组织实施工作，现征集符合条件的优秀专家加入国家科技专家库（简称“专家库”）。现就有关事项通知如下。 一、入库专家基本标准 入库专家原则上不超过70周岁（1956年1月1日及以后出生",
       "document_no": null
     },
@@ -19563,7 +19589,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -19693,7 +19719,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-24T17:22:42.130Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -19875,7 +19901,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-09",
       "collected_at": "2026-11-09T20:35:29.009Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -19914,7 +19940,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-28T01:25:15.605Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -20070,7 +20096,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-20",
       "collected_at": "2026-11-20T19:52:23.313Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -20798,7 +20824,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-12T08:08:08.215Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -22048,6 +22074,19 @@
       "collected_at": "2026-10-27T04:09:29.093Z",
       "last_seen_at": "2026-10-27T05:21:09.693Z",
       "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "173bbfee640dd70d8f8a89ab177e3072913f1664df2bf6d118de0ffcee5e3aa4",
+      "url": "https://www.cnipa.gov.cn/art/2026/12/11/art_55_209657.html",
+      "title": "中国专利申请量连续15年位居全球首位（人民日报）",
+      "source_id": "cnipa",
+      "category": "工业与科技",
+      "stage": "资金申报",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
+      "excerpt": "世界知识产权组织最新报告显示，2025年全球专利申请量创新高数据来源：世界知识产权组织《2026年世界知识产权指标》报告制图：蔡华伟世界知识产权组织近日发布的《2026年世界知识产权指标》报告显示，2025年全球创新者提交了创纪录的390万件专利申请，同比增长6%，为近10年来最快增速，也是继2019年下降3%之后连续第六年增长。其中，来自中国的专利申请量全",
       "document_no": null
     },
     {
@@ -24165,7 +24204,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -24477,7 +24516,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-02",
       "collected_at": "2026-11-02T09:11:12.181Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -24672,7 +24711,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -26180,7 +26219,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "为深入推进依法行政，持续优化知识产权制度供给，按照《国家知识产权局规范性文件制定和管理办法》等规定，对截至2026年10月发布的规范性文件进行了清理，现将清理结果予以公布，保留规范性文件40件，失效规范性文件4件，废止规范性文件4件。附件：1. 继续有效的规范性文件目录 2. 失效的规范性文件目录 3. 废止的规范性文件目录国家知识产权局2026年12月3日",
       "document_no": null
     },
@@ -26219,7 +26258,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -27155,7 +27194,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T18:00:47.844Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -29149,6 +29188,19 @@
       "document_no": null
     },
     {
+      "id": "1ee0faf41a3657e6a816bcabd1e0a0af4080966e4cb83e1511e58d73006101d7",
+      "url": "https://www.nda.gov.cn/sjj/swdt/xwfb/1211/20261211093647292254421_pc.html",
+      "title": "明年经济工作怎么干？一图速览",
+      "source_id": "nda",
+      "category": "数字经济",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "1ee61ac4de7b2a193a00b25c51620ea34921d2abc4ac95fe38cb51a9ec8ce7b7",
       "url": "https://www.mee.gov.cn/xxgk2018/xxgk/xxgk09/202610/t20261016_1183182.html",
       "title": "关于释放田湾核电站7号机组离开25%额定功率（热）控制点的通知",
@@ -29326,7 +29378,7 @@
       "stage": "政策发布",
       "published_at": "2026-09-30",
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -29599,7 +29651,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -30704,7 +30756,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -30743,7 +30795,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -30925,7 +30977,7 @@
       "stage": "政策解读",
       "published_at": "2026-08-03",
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -31250,7 +31302,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -32290,7 +32342,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-30",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -32446,7 +32498,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-21",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "新华社北京10月21日电 中共中央办公厅 国务院办公厅关于推动科技创新和产业创新深度融合的意见 为推动科技创新和产业创新深度融合，经党中央、国务院同意，现提出如下意见。 一、总体要求 坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻党的二十大和二十届历次全会精神，认真落实四中全会部署，深入实施创新驱动发展战略，以发展新质生产力、建设现代化产业体系为目标",
       "document_no": null
     },
@@ -32628,7 +32680,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -32815,6 +32867,19 @@
       "document_no": null
     },
     {
+      "id": "22647a8a330c7f2c0f73f8743ecd797a9f00a25b354dbca49bab2c0b9a0e0c6b",
+      "url": "https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html",
+      "title": "国家能源局综合司关于向社会公开征求《分布式电源接入电网运行控制规范》等128项行业标准废止意见的公告",
+      "source_id": "nea",
+      "category": "能源与环境",
+      "stage": "废止调整",
+      "published_at": "2026-12-08",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "226594d60f127d7244b1f3aa9676017d3182db83c8740497a1be6ac4968a3da6",
       "url": "https://news.gmw.cn/2026-10/29/content_39071903.htm",
       "title": "河北南和：小萌宠撑起百亿大产业",
@@ -32940,7 +33005,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -33915,7 +33980,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-25",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -34058,7 +34123,7 @@
       "stage": "政策解读",
       "published_at": "2026-07-05",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -34318,7 +34383,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-23",
       "collected_at": "2026-11-23T21:05:22.494Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -34357,7 +34422,7 @@
       "stage": "工作动态",
       "published_at": "2026-03-27",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -34397,6 +34462,19 @@
       "published_at": "2026-10-22",
       "collected_at": "2026-10-27T04:09:21.552Z",
       "last_seen_at": "2026-11-03T23:56:23.213Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "23fb19b84b1a336106f07a9af3d619b630d92d21003f4b5893ebc01d8512e2e0",
+      "url": "https://www.news.cn/fortune/20261211/21de23c55b3d45f6a14a6bd812943843/c.html",
+      "title": "商务部：密切关注欧方经贸限制工具推进情况，坚决维护自身正当权益",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -34500,7 +34578,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T17:35:20.352Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -36775,7 +36853,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-12",
       "collected_at": "2026-11-23T08:48:56.635Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -36944,7 +37022,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-11-05T10:38:49.501Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -36957,7 +37035,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T08:31:34.358Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -37477,7 +37555,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -38010,7 +38088,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-15",
       "collected_at": "2026-11-15T09:03:07.774Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -38322,7 +38400,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -39843,7 +39921,7 @@
       "stage": "政策发布",
       "published_at": "2026-08-05",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -40935,7 +41013,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-04",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -41507,7 +41585,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-15",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "财教〔2026〕195 号 各省、自治区、直辖市、计划单列市财政厅（局）、教育厅（教委、教育局），新疆生产建设兵团财政局、教育局： 为规范和加强城乡义务教育补助经费管理，提高资金使用效益，我们对《城乡义务教育补助经费管理办法》进行了修订。现 印发给你们，请遵照执行。 财政部 教育部 2026年9月24日 城乡义务教育补助经费管理办法 第一条 为加强城乡义务教",
       "document_no": null
     },
@@ -41741,7 +41819,7 @@
       "stage": "征求意见",
       "published_at": "2026-07-17",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -41833,6 +41911,19 @@
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T07:32:42.501Z",
       "last_seen_at": "2026-11-30T21:02:49.419Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "2c968ccba637b7302eefa2b7de3c7d2541dd3142d27da652601ad7fcdcd6d3ca",
+      "url": "http://m.mof.gov.cn/czxw/202611/t20261113_4004628.htm",
+      "title": "预算执行常态化监管经验做法专题 | 财政部大连监管局：坚持“四个聚焦” 推动预算执行常态化监督提质增效",
+      "source_id": "mof",
+      "category": "财税与金融",
+      "stage": "资金申报",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -42339,7 +42430,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -42976,7 +43067,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -43600,7 +43691,7 @@
       "stage": "工作动态",
       "published_at": "2026-08-21",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -44341,7 +44432,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -44523,7 +44614,7 @@
       "stage": "政策解读",
       "published_at": null,
       "collected_at": "2026-11-03T18:21:49.253Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -45069,7 +45160,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-30T21:03:45.631Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -45381,7 +45472,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-22",
       "collected_at": "2026-11-22T11:06:44.462Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -45550,7 +45641,7 @@
       "stage": "征求意见",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -45849,7 +45940,7 @@
       "stage": "工作动态",
       "published_at": "2026-09-23",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -46070,7 +46161,7 @@
       "stage": "政策解读",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -46109,7 +46200,7 @@
       "stage": "政策解读",
       "published_at": "2026-02-11",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -46473,7 +46564,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -46668,7 +46759,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-24T17:22:42.130Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -47409,7 +47500,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-05T16:57:50.550Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -47591,7 +47682,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -48267,7 +48358,7 @@
       "stage": "工作动态",
       "published_at": "2026-08-28",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -48371,7 +48462,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T18:45:44.068Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -48410,7 +48501,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "国家知识产权局公告第七〇四号国家知识产权局专利局拉萨代办处专利费用收缴账户变更。变更后信息如下：户 名：国家知识产权局专利局拉萨代办处开户银行：中信银行股份有限公司拉萨高新支行账 号：8116201013400007872启用时间：2026年12月20日。自2026年12月20日起，原账户停止使用。国家知识产权局2026年11月30日",
       "document_no": null
     },
@@ -48475,7 +48566,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -48982,7 +49073,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-07T07:27:30.519Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -49021,7 +49112,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -49489,7 +49580,7 @@
       "stage": "规划部署",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -49620,6 +49711,19 @@
       "published_at": "2026-11-12",
       "collected_at": "2026-11-13T06:02:07.916Z",
       "last_seen_at": "2026-11-16T01:43:38.567Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "355f72661185ff9bcbc4cceff1650418790cf382dbbb501d3d73168e29d7b342",
+      "url": "https://www.nea.gov.cn/20261210/e11a3d84eed34578b4629e425cd240f1/c.html",
+      "title": "《“一带一路”现代能源治理能力提升政策建议》成果解读丨强化能源治理共建 夯实自主发展能力",
+      "source_id": "nea",
+      "category": "能源与环境",
+      "stage": "政策解读",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -50048,7 +50152,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-07T21:38:26.441Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -50321,7 +50425,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T14:53:58.308Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -50776,7 +50880,7 @@
       "stage": "政策解读",
       "published_at": "2025-10-24",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -52037,7 +52141,7 @@
       "stage": "试点清单",
       "published_at": null,
       "collected_at": "2026-11-20T19:52:23.313Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -52531,7 +52635,7 @@
       "stage": "政策发布",
       "published_at": "2026-01-07",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -52609,7 +52713,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -54143,7 +54247,7 @@
       "stage": "资金申报",
       "published_at": "2026-06-10",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -54676,7 +54780,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-31T13:30:21.556Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -55053,7 +55157,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -55885,7 +55989,7 @@
       "stage": "规划部署",
       "published_at": "2026-11-13",
       "collected_at": "2026-11-13T15:15:47.736Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -56431,7 +56535,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -57055,7 +57159,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T18:00:47.844Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -57081,7 +57185,7 @@
       "stage": "工作动态",
       "published_at": "2026-08-27",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -58472,7 +58576,7 @@
       "stage": "资金申报",
       "published_at": "2026-11-06",
       "collected_at": "2026-11-06T14:55:52.311Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "财资环〔2026〕129号 各省、自治区、直辖市财政厅（局）、应急管理厅（局），新疆生产建设兵团财政局、应急管理局： 为进一步加强中央自然灾害救灾资金管理，切实提高救灾资金使用效益，我们修订了《中央自然灾害救灾资金管理办法》。现予印发，请遵照执行。此前已制定的中央自然灾害救灾资金管理的配套制度符合本办法规定的，继续有效。 财政部 应急管理部 2026年10月",
       "document_no": null
     },
@@ -58875,7 +58979,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -59109,7 +59213,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -59967,7 +60071,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -60487,7 +60591,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -60969,6 +61073,19 @@
       "published_at": null,
       "collected_at": "2026-11-04T14:10:41.885Z",
       "last_seen_at": "2026-11-10T12:22:55.116Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "411a626793a7d31a1d95b7e7b073c536fa5d236b4d3897b240cc575f18aacd43",
+      "url": "https://www.news.cn/fortune/20261211/185fb223df844ac2bc7ee844e4ea87a9/c.html",
+      "title": "学习快评丨抓好明年经济工作任务落实",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -62411,7 +62528,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -64595,7 +64712,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T18:45:44.068Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -64920,7 +65037,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -65167,7 +65284,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -67143,7 +67260,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-20",
       "collected_at": "2026-11-20T11:12:44.613Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -68118,7 +68235,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-23T21:05:22.494Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -68898,7 +69015,7 @@
       "stage": "政策解读",
       "published_at": "2025-05-22",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -70471,7 +70588,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -70679,7 +70796,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T21:03:45.631Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -70900,7 +71017,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:02.087Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -72252,7 +72369,7 @@
       "stage": "资金申报",
       "published_at": "2026-09-01",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -72343,7 +72460,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -73643,7 +73760,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -73682,7 +73799,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -74332,7 +74449,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -74358,7 +74475,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -74735,7 +74852,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-13",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "财法〔2026〕2号 各省、自治区、直辖市财政厅（局），新疆生产建设兵团财政局： 为了规范财政部门行使行政处罚裁量权行为，提高财政行政执法水平，推动严格规范公正文明执法，保护公民、法人和其他组织的合法权益，根据《中华人民共和国行政处罚法》、《国务院办公厅关于进一步规范行政裁量权基准制定和管理工作的意见》（国办发〔2022〕27号）等规定，结合财政部门行政执法",
       "document_no": null
     },
@@ -75606,7 +75723,7 @@
       "stage": "政策发布",
       "published_at": "2026-03-02",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -76009,7 +76126,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-06",
       "collected_at": "2026-11-06T14:55:52.311Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -76334,7 +76451,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T08:31:34.358Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -76555,7 +76672,7 @@
       "stage": "资金申报",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-06T06:54:26.882Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "为深入贯彻落实《知识产权保护和运用“十五五”规划》中关于知识产权促进人工智能技术创新的部署要求，国家知识产权局组织编制“人工智能+”战略性新兴产业和未来产业专利申请系列指引。现发布“人工智能+”脑机接口相关专利申请指引，本指引旨在阐释现行专利法律框架下“人工智能+”脑机接口相关审查标准，引导创新主体提升专利申请质量，助推产业创新发展。",
       "document_no": null
     },
@@ -77530,7 +77647,7 @@
       "stage": "试点清单",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -78141,7 +78258,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -78505,7 +78622,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T17:35:20.352Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -78609,7 +78726,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-12-07T07:27:30.519Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -78765,7 +78882,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "为深入推进基础教育高质量发展，加快建设教育强国，经党中央、国务院同意，现提出如下意见。",
       "document_no": null
     },
@@ -79311,7 +79428,7 @@
       "stage": "政策解读",
       "published_at": "2026-03-20",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -79818,7 +79935,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-24T05:50:01.063Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -80741,7 +80858,7 @@
       "stage": "政策解读",
       "published_at": "2026-03-18",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -81456,7 +81573,7 @@
       "stage": "规划部署",
       "published_at": "2026-10-30",
       "collected_at": "2026-10-30T01:47:51.801Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -81508,7 +81625,7 @@
       "stage": "政策发布",
       "published_at": "2026-06-17",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -81820,7 +81937,7 @@
       "stage": "政策解读",
       "published_at": "2026-12-01",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -81885,7 +82002,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-04",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -81898,7 +82015,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-23",
       "collected_at": "2026-11-23T21:05:22.494Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -83263,7 +83380,7 @@
       "stage": "工作动态",
       "published_at": "2026-10-21",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -83407,6 +83524,19 @@
       "published_at": null,
       "collected_at": "2026-10-30T20:38:51.484Z",
       "last_seen_at": "2026-11-02T01:24:57.238Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "588b1d457f02ed4ddb217a34a614ba9b062eded2f3514d9e84b106e0e0de5aa5",
+      "url": "https://www.nea.gov.cn/20261210/448c8069bfea46ccb56c543f9fa07661/c.html",
+      "title": "《绿色金融支持“一带一路”能源转型合作框架》成果解读丨发挥绿色金融效能 激发能源转型活力",
+      "source_id": "nea",
+      "category": "能源与环境",
+      "stage": "政策解读",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -84251,7 +84381,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-07",
       "collected_at": "2026-11-07T06:58:04.086Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -85868,6 +85998,19 @@
       "document_no": null
     },
     {
+      "id": "5b6014ccbf0969c7b0be290c56e88a7a42e15e140be46361143347799ee186d6",
+      "url": "https://www.news.cn/fortune/20261211/d98422ae6191415fa8e64d9b472eb01e/c.html",
+      "title": "政策“开门+铺路” 助推民企参与重大项目",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "5b6c3feae12159497af23d8ed7b50acd3bee1a0f5f9372014b8ef6ab6dc25af7",
       "url": "https://www.shanghai.gov.cn/nw17239/20261208/1e5a75a7621e4078999aa50c997a5c2b.html",
       "title": "全力做好2027届高校毕业生就业工作！教育部通知来了",
@@ -85915,7 +86058,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -86449,6 +86592,19 @@
       "published_at": null,
       "collected_at": "2026-11-09T09:30:51.655Z",
       "last_seen_at": "2026-11-09T20:35:10.832Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "5c0cfc164953ddab840f5e0e8db9ef44454687cc9b3269299716671479ec399d",
+      "url": "https://www.news.cn/politics/20261211/f35ef2a8359d4013b6204f6c5805ebfc/c.html",
+      "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -88177,7 +88333,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T10:03:00.356Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -88450,7 +88606,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T18:45:44.068Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -88840,7 +88996,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T18:45:44.068Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -89165,7 +89321,7 @@
       "stage": "政策解读",
       "published_at": "2026-08-03",
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -89295,7 +89451,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -89503,7 +89659,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T07:32:42.501Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -89906,7 +90062,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-19",
       "collected_at": "2026-11-19T03:03:43.433Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -90049,7 +90205,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-06",
       "collected_at": "2026-11-06T14:55:52.311Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -90621,7 +90777,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -90686,7 +90842,7 @@
       "stage": "征求意见",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -91427,7 +91583,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-12T08:08:08.215Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "根据《地理标志产品保护办法》，生产武川土豆、呼伦贝尔蓝莓野果汁、正蓝旗奶豆腐（正蓝旗浩乳得）、大连海参、九龙川香菇、吉林长白山人参、梅河大米、汤原大米、嘉荷青鱼及其制品、龙泉青瓷、平湖西瓜、绍兴麻鸭、青州敞口山楂、新会陈皮、新会柑、竹山粉葛、八渡笋、百色芒果、北海生蚝、合浦大月饼、横县茉莉花茶、那林鱼、三江茶、十万山牛大力、西山茶、文昌鸡、大田石榴、大竹白茶",
       "document_no": null
     },
@@ -92519,7 +92675,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-18",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -93676,7 +93832,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -93702,7 +93858,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-12T17:30:07.930Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -93845,7 +94001,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -95483,7 +95639,7 @@
       "stage": "政策发布",
       "published_at": "2026-08-11",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -96307,6 +96463,19 @@
       "document_no": null
     },
     {
+      "id": "66ac99c3e2587597fdf2f72e841741876d4401a2231d91d288ef37dcd18ce0d7",
+      "url": "https://www.news.cn/fortune/20261211/7669095182bd448ea51512cdf54e6516/c.html",
+      "title": "AI+城市治理加速推进 开辟产业发展新空间",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "66acd6b903af1a298253a8c7e06ba7382d2ad0c5d249c1a518e432082d1d433f",
       "url": "https://www.qstheory.cn/20261210/af17aab3372b437da337f7b479869b47/c.html",
       "title": "持续深化要素市场化改革",
@@ -96523,7 +96692,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -96588,7 +96757,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T14:53:58.308Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -96783,7 +96952,7 @@
       "stage": "政策发布",
       "published_at": "2026-09-28",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -97043,7 +97212,7 @@
       "stage": "工作动态",
       "published_at": "2026-09-30",
       "collected_at": "2026-10-29T11:41:45.865Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -97420,7 +97589,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -97927,7 +98096,7 @@
       "stage": "政策发布",
       "published_at": "2026-09-30",
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -100124,7 +100293,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-19",
       "collected_at": "2026-11-19T12:44:17.126Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -100254,7 +100423,7 @@
       "stage": "工作动态",
       "published_at": "2026-07-08",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -101346,7 +101515,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-11-13T21:53:17.086Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -101424,7 +101593,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -102126,7 +102295,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-18",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -102464,7 +102633,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T08:31:34.358Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -103465,7 +103634,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-20",
       "collected_at": "2026-11-20T11:12:44.613Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -104466,7 +104635,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-11-11T17:49:44.085Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -104986,7 +105155,20 @@
       "stage": "工作动态",
       "published_at": "2022-05-07",
       "collected_at": "2026-10-29T11:41:45.865Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "6f5fcc34ccb51b61a5af30bd1e98d54c777d33a98c287daefdf2a869ceaa4190",
+      "url": "http://m.mof.gov.cn/tzgg/202612/t20261209_4006207.htm",
+      "title": "关于2026年记账式贴现（八十期）国债发...",
+      "source_id": "mof",
+      "category": "财税与金融",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -105259,7 +105441,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-06",
       "collected_at": "2026-11-06T14:55:52.311Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -106793,7 +106975,7 @@
       "stage": "政策发布",
       "published_at": "2026-02-23",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -106936,7 +107118,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -107235,7 +107417,7 @@
       "stage": "工作动态",
       "published_at": "2026-03-26",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -107352,7 +107534,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -107404,7 +107586,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-03",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -108475,6 +108657,19 @@
       "document_no": null
     },
     {
+      "id": "735b35b1d8a957dca498166893694b398f7b9f36a3e875249ef80d14da6dfcea",
+      "url": "http://m.mof.gov.cn/czxw/202608/t20260804_3994787.htm",
+      "title": "预算执行常态化监管经验做法专题 | 财政部安徽监管局：落实五个加强 持续推进转移支付预算执行常态化监督工作",
+      "source_id": "mof",
+      "category": "财税与金融",
+      "stage": "资金申报",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "735ebede7230d96443fe520eda29400c368ccdfde62a3fc155f75c5d6525f0c9",
       "url": "https://www.ggzy.gov.cn/information/deal/html/a/330000/0201/20261205/d805df85d1a5e8c98d675a69f02b0144.html",
       "title": "华诚工程咨询集团有限公司关于移动警务项目（第二次）中标(...",
@@ -109510,7 +109705,7 @@
       "stage": "资金申报",
       "published_at": "2026-11-25",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -109822,7 +110017,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T14:53:58.308Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -109900,7 +110095,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-15",
       "collected_at": "2026-11-15T16:54:59.826Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "近日，中共中央印发了修订后的《中国共产党地方委员会工作条例》（以下简称《条例》），并发出通知，要求各地区各部门认真遵照执行。",
       "document_no": null
     },
@@ -110732,7 +110927,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-20T11:12:44.613Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -112214,7 +112409,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -113473,9 +113668,9 @@
       "source_id": "nea",
       "category": "能源与环境",
       "stage": "征求意见",
-      "published_at": "2026-12-04",
+      "published_at": "2026-12-09",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -113891,7 +114086,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-19",
       "collected_at": "2026-11-19T03:03:43.433Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -114970,7 +115165,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -117492,7 +117687,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -118740,7 +118935,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -120404,7 +120599,7 @@
       "stage": "规划部署",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -120560,7 +120755,7 @@
       "stage": "政策解读",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -121080,7 +121275,7 @@
       "stage": "政策解读",
       "published_at": "2026-03-21",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122094,7 +122289,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-18",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122108,6 +122303,19 @@
       "published_at": "2026-10-27",
       "collected_at": "2026-11-11T17:49:44.085Z",
       "last_seen_at": "2026-12-10T09:18:43.994Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "82f71458a71b2705ed2f6601abb645f566c493ded344371c8707f9d245e358d2",
+      "url": "https://www.news.cn/fortune/20261211/332a6fe78d29472287d11335da55f1fe/c.html",
+      "title": "中央经济工作会议定调明年经济工作",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122198,7 +122406,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122250,7 +122458,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122627,7 +122835,7 @@
       "stage": "试点清单",
       "published_at": "2026-02-09",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122640,7 +122848,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-22",
       "collected_at": "2026-11-22T11:06:44.462Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122654,6 +122862,19 @@
       "published_at": "2026-02-12",
       "collected_at": "2026-10-27T04:09:06.915Z",
       "last_seen_at": "2026-12-09T20:23:59.354Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "8391640fb21d2f1c343e2e43ae3a09f5193d1aa2780ed1b7ea49d58948dccd0a",
+      "url": "https://www.news.cn/fortune/20261211/01eef432487d4c4e8825f3aa865cb248/c.html",
+      "title": "“数”读中央经济工作会议",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -122718,7 +122939,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T21:03:45.631Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "《跨境赌博防治条例》已经2026年10月23日国务院第100次常务会议通过，现予公布，自2027年1月1日起施行。",
       "document_no": null
     },
@@ -122861,7 +123082,7 @@
       "stage": "规划部署",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T14:53:58.308Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -123524,7 +123745,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-12T17:30:07.930Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -123797,7 +124018,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T07:32:42.501Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -124083,7 +124304,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -125045,7 +125266,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -125279,7 +125500,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-24T17:22:42.130Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -126826,7 +127047,7 @@
       "stage": "政策解读",
       "published_at": null,
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -126943,7 +127164,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -127125,7 +127346,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -127749,7 +127970,7 @@
       "stage": "政策解读",
       "published_at": "2026-02-27",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -128646,7 +128867,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T18:00:47.844Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -128906,7 +129127,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-26",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -129296,7 +129517,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-18",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -129569,7 +129790,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-19",
       "collected_at": "2026-11-19T03:03:43.433Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -129634,7 +129855,7 @@
       "stage": "政策解读",
       "published_at": "2026-10-21",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "近日，中共中央办公厅、国务院办公厅印发《关于推动科技创新和产业创新深度融合的意见》（以下简称《意见》）。科技部有关负责同志就《意见》接受采访，回答记者提问。 问：请介绍一下制定《意见》的背景和意义。 答：党的十八大以来，党中央、国务院高度重视科技创新和产业创新深度融合。习近平总书记作出系列重要论述，指出“科技创新和产业创新，是发展新质生产力的基本路径”，强调",
       "document_no": null
     },
@@ -130609,7 +130830,7 @@
       "stage": "工作动态",
       "published_at": "2026-10-21",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -130921,7 +131142,7 @@
       "stage": "政策发布",
       "published_at": "2026-09-14",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -131012,7 +131233,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-01",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -131532,7 +131753,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-09",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -131649,7 +131870,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -131779,7 +132000,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -132520,7 +132741,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T18:45:44.068Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -132897,7 +133118,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-11T17:49:44.085Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -133144,7 +133365,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -134080,7 +134301,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-10",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -134236,7 +134457,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -134483,7 +134704,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-05",
       "collected_at": "2026-11-05T10:38:49.501Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -135510,7 +135731,7 @@
       "stage": "规划部署",
       "published_at": "2025-11-07",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -136862,7 +137083,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -138323,6 +138544,19 @@
       "document_no": null
     },
     {
+      "id": "94554ad94835523791e228dc294df03f966af88bc8b0a85e787462d43881b5d2",
+      "url": "http://m.mof.gov.cn/czxw/202611/t20261123_4005175.htm",
+      "title": "预算执行常态化监管经验做法专题 | 财政部宁夏监管局：实现“三个转变”提升属地中央部门预算执行常态化监督质效",
+      "source_id": "mof",
+      "category": "财税与金融",
+      "stage": "资金申报",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "94580f6feffffeaa704dfe49f6d0eae64aebb624bd5e85c6357360a243ee49b9",
       "url": "https://www.ccgp.gov.cn/cggg/dfgg/zbgg/202611/t20261106_27634032.htm",
       "title": "四川省自然资源厅2026年四川省政府性投资地质勘查项目（第四批）（绵阳市、阿坝州）中标（成交）结果公告",
@@ -138487,7 +138721,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T21:03:45.631Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -139072,7 +139306,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -139137,7 +139371,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-24T17:22:42.130Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -139293,7 +139527,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-24",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -140112,7 +140346,7 @@
       "stage": "资金申报",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -140983,7 +141217,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-17",
       "collected_at": "2026-11-17T12:59:25.658Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -142504,7 +142738,7 @@
       "stage": "资金申报",
       "published_at": null,
       "collected_at": "2026-11-06T14:55:52.311Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -142751,7 +142985,7 @@
       "stage": "试点清单",
       "published_at": "2026-11-18",
       "collected_at": "2026-11-19T03:03:43.433Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -142907,7 +143141,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-24T05:50:01.063Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -142999,6 +143233,19 @@
       "published_at": "2026-11-04",
       "collected_at": "2026-11-04T14:10:41.885Z",
       "last_seen_at": "2026-11-11T01:08:54.411Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "9939b14984c4a3cafd20d896c361d0626f222ca24525d0acec2b095f30893b46",
+      "url": "https://www.gov.cn/zhengce/202612/content_7088369.htm",
+      "title": "从中央经济工作会议看2027年经济工作如何发力",
+      "source_id": "gov",
+      "category": "综合政策",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -143102,7 +143349,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T18:00:47.844Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -143791,7 +144038,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-07T21:38:26.441Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "国家知识产权局公告第七〇二号依据《特殊标志管理条例》，对中国载人航天工程办公室提交的“神舟二十二号飞行任务标识”等4件特殊标志登记申请予以核准。附件：“神舟二十二号飞行任务标识”等4件特殊标志国家知识产权局2026年11月27日",
       "document_no": null
     },
@@ -145338,7 +145585,7 @@
       "stage": "政策发布",
       "published_at": "2026-01-07",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -145455,7 +145702,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -146105,7 +146352,7 @@
       "stage": "试点清单",
       "published_at": "2026-11-09",
       "collected_at": "2026-11-09T09:30:51.655Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -146521,7 +146768,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T14:53:58.308Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -147288,7 +147535,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-25",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -148068,7 +148315,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-01",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -148081,7 +148328,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "国家知识产权局公告第七〇五号国家知识产权局公告第七〇五号国家知识产权局专利局西宁代办处办公地址变更。变更后信息如下：地址：青海省西宁市城北区柴达木路259号三号院2号楼9楼邮编：810028启用时间：2026年12月10日电话（传真）：0971-6155426银行账号信息不变。国家知识产权局2026年11月30日",
       "document_no": null
     },
@@ -148172,7 +148419,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-13",
       "collected_at": "2026-11-13T15:15:47.736Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -149199,7 +149446,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -150226,7 +150473,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -150317,7 +150564,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -150408,7 +150655,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-15",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -150655,7 +150902,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-07T07:27:30.519Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -153359,7 +153606,7 @@
       "stage": "工作动态",
       "published_at": "2026-09-15",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -155322,7 +155569,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T10:03:00.356Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -156219,7 +156466,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-21",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -156649,6 +156896,19 @@
       "published_at": null,
       "collected_at": "2026-10-27T04:10:45.190Z",
       "last_seen_at": "2026-10-29T08:16:56.938Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "a8332e58c2fbc4befce60fc180a471017c0c301276db7a013959f28da56adf27",
+      "url": "https://www.gov.cn/zhengce/jiedu/tujie/202612/content_7088363.htm",
+      "title": "中央经济工作会议定调明年经济工作",
+      "source_id": "gov",
+      "category": "综合政策",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -158377,7 +158637,7 @@
       "stage": "规划部署",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -159014,7 +159274,7 @@
       "stage": "规划部署",
       "published_at": "2026-09-11",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -159053,7 +159313,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -159547,7 +159807,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -159678,6 +159938,19 @@
       "published_at": null,
       "collected_at": "2026-11-02T20:09:55.667Z",
       "last_seen_at": "2026-11-11T01:09:41.333Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "ab325b6555d99f622c90844440125c75f1fa672b920d4cc55092f3af84849213",
+      "url": "https://www.news.cn/fortune/20261211/d31e6802a35a4d14818615842dc64556/c.html",
+      "title": "中央经济工作会议新部署里的民生“含金量”",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -160579,6 +160852,19 @@
       "document_no": null
     },
     {
+      "id": "ac2cb293ff0ef04e399c6a32e265c1882dc19c5d98c81f8c2ce1565484650efc",
+      "url": "https://www.news.cn/fortune/20261211/13457cfeb0c3483da82b961ba157f635/c.html",
+      "title": "从中央经济工作会议看2027年经济工作如何发力",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "ac3778a768190f0980a82c778188173ab8a3d3b642f10f823c86542376d69404",
       "url": "https://ggzyfw.beijing.gov.cn/jyxxzbhxrgs/20261120/5797231.html",
       "title": "窦店物流基地（一期）土地前期开发项目道路工程二号地、三号地配套道路及市政管线工程中标候选人公示",
@@ -160938,7 +161224,7 @@
       "stage": "规划部署",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-11T09:07:46.231Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "财会〔2026〕13号 各省、自治区、直辖市、计划单列市财政厅（局），新疆生产建设兵团财政局，中直管理局财务资产管理司，国管局财务管理司，中央军委后勤保障部财务局，财政部各地监管局，有关单位： 为提高会计工作水平、提升会计信息质量，促进会计工作更好服务经济社会高质量发展，按照党的二十届四中全会精神和《中华人民共和国国民经济和社会发展第十五个五年规划纲要》、财",
       "document_no": null
     },
@@ -161172,7 +161458,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -161250,7 +161536,7 @@
       "stage": "征求意见",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-07T21:38:26.441Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "为进一步完善科技保密制度，科技部、国家保密局共同研究起草了《科学技术保密规定（修订草案征求意见稿）》。现向社会公开征求意见，欢迎社会各界通过以下途径和方式提出意见： 一、通过电子邮件将意见发送至：changjz@most.cn。 二、通过信函方式将意见寄至：北京市海淀区复兴路乙15号，科学技术部（邮政编码：100862），请在信封注明“科学技术保密规定征求意",
       "document_no": null
     },
@@ -164617,7 +164903,7 @@
       "stage": "资金申报",
       "published_at": null,
       "collected_at": "2026-10-27T05:21:26.813Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -164929,7 +165215,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -165397,7 +165683,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T17:35:20.352Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -165865,7 +166151,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -166099,7 +166385,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -166268,7 +166554,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:02.087Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -166476,7 +166762,7 @@
       "stage": "资金申报",
       "published_at": null,
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -167503,7 +167789,7 @@
       "stage": "工作动态",
       "published_at": "2026-07-08",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -167802,7 +168088,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-19",
       "collected_at": "2026-11-19T03:03:43.433Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -168504,7 +168790,7 @@
       "stage": "工作动态",
       "published_at": "2026-06-25",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -168790,7 +169076,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -168881,7 +169167,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -170025,7 +170311,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -170597,7 +170883,7 @@
       "stage": "工作动态",
       "published_at": "2025-12-25",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -170714,7 +171000,7 @@
       "stage": "工作动态",
       "published_at": "2026-06-30",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -171208,7 +171494,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -171273,7 +171559,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-17",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -173002,7 +173288,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-18T12:52:49.712Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -173458,6 +173744,19 @@
       "published_at": null,
       "collected_at": "2026-11-12T17:30:07.930Z",
       "last_seen_at": "2026-11-12T17:29:21.945Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "b9776c8313035a928b9c8c28fa6d4272946b06f57cfa1cf838a4f210d0bb1d57",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088373.htm",
+      "title": "与会同志谈贯彻落实中央经济工作会议精神",
+      "source_id": "gov",
+      "category": "综合政策",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -174068,7 +174367,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-24T05:50:01.063Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -174133,7 +174432,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-07T21:38:26.441Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "国知办发运字〔2026〕34号各省、自治区、直辖市和新疆生产建设兵团知识产权局，各金融监管局，各政策性银行、大型银行、股份制银行、外资银行：为深入贯彻落实党中央、国务院关于做好科技金融大文章的决策部署，扎实推进“高效办成一件事”改革部署，持续提升知识产权质押登记便利化水平，进一步优化商标专用权质权登记办理事项，降低无形资产融资制度性成本，切实缓解中小微企业轻",
       "document_no": null
     },
@@ -174497,7 +174796,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-07T21:38:26.441Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -176291,7 +176590,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -178072,7 +178371,7 @@
       "stage": "工作动态",
       "published_at": "2026-04-22",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -178488,7 +178787,7 @@
       "stage": "试点清单",
       "published_at": null,
       "collected_at": "2026-11-20T19:52:23.313Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -178709,7 +179008,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -179840,7 +180139,7 @@
       "stage": "工作动态",
       "published_at": "2026-10-16",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -180646,7 +180945,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -182232,7 +182531,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -182427,7 +182726,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -182570,7 +182869,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-26",
       "collected_at": "2026-11-26T04:50:48.933Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -184637,7 +184936,7 @@
       "stage": "工作动态",
       "published_at": "2026-09-04",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -184676,7 +184975,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-20T11:12:44.613Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -185196,7 +185495,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T17:35:20.352Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -185690,7 +185989,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -185781,7 +186080,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-03",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -186561,7 +186860,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -186873,7 +187172,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-30",
       "collected_at": "2026-11-30T07:32:42.501Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -187328,7 +187627,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:10.215Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -188745,7 +189044,7 @@
       "stage": "工作动态",
       "published_at": "2026-10-16",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -189265,7 +189564,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-09T09:30:51.655Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -190539,7 +190838,7 @@
       "stage": "试点清单",
       "published_at": "2026-07-24",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -190851,7 +191150,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -191254,7 +191553,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -191436,7 +191735,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-12T08:08:08.215Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -192073,7 +192372,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-12T17:30:07.930Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -193568,7 +193867,7 @@
       "stage": "工作动态",
       "published_at": "2025-10-20",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -195141,7 +195440,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -195718,6 +196017,19 @@
       "document_no": null
     },
     {
+      "id": "d1324b61c09c4b8337c4295f4a01511f7e3c17a09861b11f67bc24508d03345e",
+      "url": "https://www.gov.cn/yaowen/liebiao/202612/content_7088335.htm",
+      "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
+      "source_id": "gov",
+      "category": "综合政策",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "d133026cf662af1eaf08d061280b0bc40664cbf05c0eb4c930b989e171d17254",
       "url": "https://www.hlj.gov.cn/hlj/c107856/202611/c00_31998181.shtml",
       "title": "引领青年挺膺担当 为黑龙江高质量振兴注入青春力量",
@@ -195765,7 +196077,7 @@
       "stage": "资金申报",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -195778,7 +196090,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T10:03:00.356Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -195804,7 +196116,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-06",
       "collected_at": "2026-12-06T06:54:26.882Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -196459,6 +196771,19 @@
       "document_no": null
     },
     {
+      "id": "d211e69cadc62878895b24dad55fbee6be39ff68c38df08e97c6756ea8ab0b28",
+      "url": "https://www.news.cn/local/20261210/58d5c970e83a441ba932d2da86969ca4/c.html",
+      "title": "北京暖新公寓托起新就业群体适居梦",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-10",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "d219f8b65715f668d8365675194ee0a52fff2fe3f6f7f45b7d5bec0d4fec0b35",
       "url": "https://www.gd.gov.cn/gdywdt/xwdt/content/post_4981545.html",
       "title": "习近平会见秘鲁总统藤森庆子",
@@ -196805,7 +197130,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -197546,7 +197871,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-02",
       "collected_at": "2026-11-02T09:11:12.181Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -198599,7 +198924,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -198885,7 +199210,7 @@
       "stage": "政策解读",
       "published_at": "2026-08-03",
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -199405,7 +199730,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -200081,7 +200406,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -200133,7 +200458,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-27",
       "collected_at": "2026-12-04T16:48:20.201Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -200315,7 +200640,7 @@
       "stage": "工作动态",
       "published_at": "2014-02-18",
       "collected_at": "2026-10-27T04:09:02.087Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -200666,7 +200991,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -201225,7 +201550,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-02T08:38:54.834Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -201485,7 +201810,7 @@
       "stage": "工作动态",
       "published_at": "2026-09-15",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -201732,7 +202057,7 @@
       "stage": "政策发布",
       "published_at": "2026-06-18",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -201992,7 +202317,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -202031,7 +202356,7 @@
       "stage": "政策解读",
       "published_at": "2026-08-03",
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -204085,7 +204410,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:20.002Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
       "excerpt": "",
       "document_no": null
     },
@@ -204176,7 +204501,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-16",
       "collected_at": "2026-11-30T21:03:45.631Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -204974,6 +205299,19 @@
       "document_no": null
     },
     {
+      "id": "dba991760beb411c15d5917d814b4a0b44b939c4544769663f13642c0f0ab76c",
+      "url": "https://www.news.cn/fortune/20261211/25ca2c3ef022458cb90918a0f41a3894/c.html",
+      "title": "“稳”“新”“优”映照开局之年中国经济成色",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "dbb087c6d2ac7fe8fa0a06df2190c3d3dd49aa8d920619afc5001faeda4b86e6",
       "url": "https://www.fmprc.gov.cn/zyxw/202611/t20261125_12066779.shtml",
       "title": "习近平同巴基斯坦总统扎尔达里就中巴航天员执行联合飞行任务互致贺电",
@@ -205359,7 +205697,7 @@
       "stage": "政策发布",
       "published_at": "2026-09-29",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "财金〔2026〕95号 各省、自治区、直辖市、计划单列市财政厅（局），新疆生产建设兵团财政局，中国人民银行上海总部及各省、自治区、直辖市、计划单列市分行，各金融监管局，有关金融机构： 为深入贯彻落实党中央、国务院有关决策部署，通过强化财政金融政策协同，支持城乡居民刚性住房需求，决定在全国范围内实施居民购房贷款贴息政策，减轻新购买首套住房家庭的商业性个人住房贷",
       "document_no": null
     },
@@ -205879,7 +206217,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-31",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -207231,7 +207569,7 @@
       "stage": "政策发布",
       "published_at": "2026-08-28",
       "collected_at": "2026-10-27T04:09:07.905Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -207543,7 +207881,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "国知人函〔2026〕93号各省、自治区、直辖市和新疆生产建设兵团知识产权局，在京中央和国家机关各部委、各人民团体、各中央企业人事（职改）部门：根据人力资源社会保障部《关于深化经济专业人员职称制度改革的指导意见》《关于印发经济专业技术资格规定和经济专业技术资格考试实施办法的通知》《职称评审监管暂行办法》等文件精神，为进一步加强知识产权人才队伍建设，国家知识产权",
       "document_no": null
     },
@@ -208414,7 +208752,7 @@
       "stage": "政策解读",
       "published_at": "2026-11-05",
       "collected_at": "2026-11-05T18:40:15.774Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -208674,7 +209012,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-28",
       "collected_at": "2026-11-28T18:45:44.068Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -209051,7 +209389,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -209246,7 +209584,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-11",
       "collected_at": "2026-11-11T09:07:46.231Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -209714,7 +210052,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-25",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -210546,7 +210884,7 @@
       "stage": "工作动态",
       "published_at": "2025-08-26",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -210585,7 +210923,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-08",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -210910,7 +211248,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-24",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "工信厅联企业〔2026〕40号各省、自治区、直辖市及计划单列市、新疆生产建设兵团中小企业主管部门、互联网信息办公室、税务局、知识产权局：为贯彻落实党中央、国务院有关决策部署，进一步营造良好培育生态，防范不良中介机构影响，持续擦亮专精特新“金字招牌”，现将有关事项通知如下：一、完善认定管理。",
       "document_no": null
     },
@@ -211027,7 +211365,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -211495,7 +211833,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-02",
       "collected_at": "2026-12-03T11:09:48.174Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -213437,6 +213775,19 @@
       "document_no": null
     },
     {
+      "id": "e4574496d53359ea9043223f0b4b9254a1c86171d6f7a95c03d5f6936876de80",
+      "url": "https://www.news.cn/fortune/20261211/4b076c872ec241a2be9d8df9ae9855a4/c.html",
+      "title": "坚定信心凝聚共识 推动经济持续向新向优向好发展——与会同志谈贯彻落实中央经济工作会议精神",
+      "source_id": "xinhua",
+      "category": "中央部署",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "e45747fefbbbe83616f74f64325116a79efc4e081cf0d0868143eb5c8f1305bc",
       "url": "https://www.bjnews.com.cn/detail/1793620970129689.html",
       "title": "8 三部门：股票回购增持再贷款政策由阶段性安排转为长期制度性安排，再贷款利率降至1%",
@@ -213497,7 +213848,7 @@
       "stage": "政策发布",
       "published_at": "2026-12-01",
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -214654,7 +215005,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-11-30T21:03:45.631Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -215071,6 +215422,19 @@
       "published_at": "2026-11-05",
       "collected_at": "2026-11-05T10:38:49.501Z",
       "last_seen_at": "2026-11-25T22:18:23.711Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "e62376fb596fad7a89eaddd2955eba288c8c54444597f47206c9116bf5a443f3",
+      "url": "http://m.mof.gov.cn/czxw/202612/t20261207_4006057.htm",
+      "title": "预算执行常态化监管经验做法专题 | 财政部江苏监管局：以政领财 科技赋能 推动部门预算执行常态化监督走深走实",
+      "source_id": "mof",
+      "category": "财税与金融",
+      "stage": "资金申报",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -216006,7 +216370,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -216383,7 +216747,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -217163,7 +217527,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -217969,7 +218333,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -218190,7 +218554,7 @@
       "stage": "政策发布",
       "published_at": "2026-07-28",
       "collected_at": "2026-11-25T12:27:25.753Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -219269,7 +219633,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T08:31:34.358Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -219815,7 +220179,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -220062,7 +220426,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T17:35:20.352Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -220127,7 +220491,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-12-01T10:34:22.770Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -220270,7 +220634,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -220842,7 +221206,7 @@
       "stage": "资金申报",
       "published_at": "2026-11-10",
       "collected_at": "2026-11-10T12:24:05.381Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "根据《国外地理标志产品保护办法》，国家知识产权局依法受理了泰国童库拉隆亥茉莉香米、巴帕南暹罗红宝石柚子、碧差汶甜罗望子等3个产品的地理标志产品保护申请。经形式审查，现将有关信息予以公示。有关单位或者个人对上述申请如有异议，可自公告之日起2个月内向国家知识产权局书面提出。申请资料存于国家知识产权局知识产权保护司备查。",
       "document_no": null
     },
@@ -223642,6 +224006,19 @@
       "document_no": null
     },
     {
+      "id": "ef191cc6a821c04e91137103b3af7e133ddcfff6eeec2de4c0268abce875ab2f",
+      "url": "https://www.gov.cn/home/toutu/202612/content_7088344.htm",
+      "title": "习近平出席中央经济工作会议并发表重要讲话",
+      "source_id": "gov",
+      "category": "综合政策",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.764Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "ef19a1a53f6719d2c49af4859b5aabaccd27413af1ce868f02b6b1eea8659019",
       "url": "https://www.news.cn/politics/20261207/1bc4d6d884b143a0b51c49f6586869cd/c.html",
       "title": "迎峰度冬 踏寒送暖——今冬能源保供一线见闻",
@@ -223650,7 +224027,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-07",
       "collected_at": "2026-12-08T07:31:02.767Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -223884,7 +224261,7 @@
       "stage": "资金申报",
       "published_at": null,
       "collected_at": "2026-12-10T09:19:27.466Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -224807,7 +225184,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T18:00:47.844Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -226224,7 +226601,7 @@
       "stage": "政策发布",
       "published_at": "2026-11-27",
       "collected_at": "2026-11-27T18:00:47.844Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -226456,9 +226833,9 @@
       "source_id": "nea",
       "category": "能源与环境",
       "stage": "政策发布",
-      "published_at": "2026-11-24",
+      "published_at": "2026-12-09",
       "collected_at": "2026-12-09T20:25:07.468Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -227212,7 +227589,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-29",
       "collected_at": "2026-11-29T17:35:20.352Z",
-      "last_seen_at": "2026-12-10T09:18:20.037Z",
+      "last_seen_at": "2026-12-11T03:10:15.803Z",
       "excerpt": "",
       "document_no": null
     },
@@ -227330,6 +227707,19 @@
       "published_at": "2026-10-29",
       "collected_at": "2026-10-29T01:42:03.974Z",
       "last_seen_at": "2026-10-29T11:40:42.724Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "f31e51efbf146bdb900bafeacdb051e512a44036ee7dfe476c1ed0c43029b939",
+      "url": "http://m.mof.gov.cn/czxw/202612/t20261209_4006207.htm",
+      "title": "财政部发行2026年记账式贴现（八十期）国债",
+      "source_id": "mof",
+      "category": "财税与金融",
+      "stage": "工作动态",
+      "published_at": null,
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -227953,7 +228343,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-09",
       "collected_at": "2026-12-09T05:26:07.505Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -229279,7 +229669,7 @@
       "stage": "试点清单",
       "published_at": "2026-10-24",
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -229799,7 +230189,7 @@
       "stage": "规划部署",
       "published_at": "2026-11-18",
       "collected_at": "2026-11-18T12:52:49.712Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -230423,7 +230813,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-04",
       "collected_at": "2026-12-04T07:41:29.604Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -231373,6 +231763,19 @@
       "published_at": null,
       "collected_at": "2026-11-28T18:45:44.068Z",
       "last_seen_at": "2026-11-29T00:21:19.024Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
+      "id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e",
+      "url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html",
+      "title": "国家能源局综合司关于向社会公开征求《新型储能项目管理规范》意见的公告",
+      "source_id": "nea",
+      "category": "能源与环境",
+      "stage": "政策发布",
+      "published_at": "2026-12-07",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -232399,7 +232802,7 @@
       "stage": "工作动态",
       "published_at": "2026-11-10",
       "collected_at": "2026-11-27T07:47:16.430Z",
-      "last_seen_at": "2026-12-10T09:18:28.059Z",
+      "last_seen_at": "2026-12-11T03:10:29.281Z",
       "excerpt": "",
       "document_no": null
     },
@@ -232573,6 +232976,19 @@
       "document_no": null
     },
     {
+      "id": "f89751efff4d5569fc3061b454d4b83a431613b9e742d1b2b40148066a68c04d",
+      "url": "https://www.cnipa.gov.cn/art/2026/12/11/art_55_209654.html",
+      "title": "一纸蓝图明方向 勇立潮头再出发（知识产权报）",
+      "source_id": "cnipa",
+      "category": "工业与科技",
+      "stage": "工作动态",
+      "published_at": "2026-12-11",
+      "collected_at": "2026-12-11T03:11:27.898Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
+      "excerpt": "",
+      "document_no": null
+    },
+    {
       "id": "f898bf1ec3075324fb49c3ef5bb28865049a9e99a94dbb22ddb672b4d9c86aae",
       "url": "https://www.news.cn/local/20261112/8b0b1923945749d0aeb7298f4427d5b0/c.html",
       "title": "中国经济圆桌会｜黑龙江粮食产量今年有望再创历史新高",
@@ -232633,7 +233049,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:11.063Z",
-      "last_seen_at": "2026-12-10T09:18:27.931Z",
+      "last_seen_at": "2026-12-11T03:10:27.939Z",
       "excerpt": "",
       "document_no": null
     },
@@ -233101,7 +233517,7 @@
       "stage": "工作动态",
       "published_at": "2026-12-08",
       "collected_at": "2026-12-08T20:11:04.836Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -234362,7 +234778,7 @@
       "stage": "规划部署",
       "published_at": null,
       "collected_at": "2026-10-27T04:09:05.769Z",
-      "last_seen_at": "2026-12-10T09:18:21.699Z",
+      "last_seen_at": "2026-12-11T03:10:19.461Z",
       "excerpt": "",
       "document_no": null
     },
@@ -236026,7 +236442,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-10-27T05:21:26.813Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -236208,7 +236624,7 @@
       "stage": "政策解读",
       "published_at": "2025-06-30",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -236897,7 +237313,7 @@
       "stage": "资金申报",
       "published_at": "2026-02-09",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -237014,7 +237430,7 @@
       "stage": "政策发布",
       "published_at": "2026-10-21",
       "collected_at": "2026-10-27T04:09:05.136Z",
-      "last_seen_at": "2026-12-10T09:18:21.578Z",
+      "last_seen_at": "2026-12-11T03:10:19.098Z",
       "excerpt": "",
       "document_no": null
     },
@@ -237807,7 +238223,7 @@
       "stage": "工作动态",
       "published_at": null,
       "collected_at": "2026-10-27T05:21:26.813Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -238860,7 +239276,7 @@
       "stage": "政策发布",
       "published_at": null,
       "collected_at": "2026-11-09T09:30:51.655Z",
-      "last_seen_at": "2026-12-10T09:18:20.042Z",
+      "last_seen_at": "2026-12-11T03:10:15.807Z",
       "excerpt": "",
       "document_no": null
     },
@@ -239315,7 +239731,7 @@
       "stage": "工作动态",
       "published_at": "2026-03-05",
       "collected_at": "2026-10-27T04:09:01.402Z",
-      "last_seen_at": "2026-12-10T09:18:21.382Z",
+      "last_seen_at": "2026-12-11T03:10:18.499Z",
       "excerpt": "",
       "document_no": null
     },
@@ -239700,40 +240116,40 @@
   "health": {
     "gov": {
       "consecutive_failures": 0,
-      "last_good_count": 26,
+      "last_good_count": 28,
       "count_drop": false,
       "source_id": "gov",
-      "checked_at": "2026-12-10T09:18:20.002Z",
+      "checked_at": "2026-12-11T03:10:15.764Z",
       "status": "ok",
-      "count": 26,
-      "message": "已解析 26 条公开索引",
+      "count": 28,
+      "message": "已解析 28 条公开索引",
       "pages": [
         "https://www.gov.cn/zhengce/zuixin/",
         "https://www.gov.cn/"
       ],
-      "last_success_at": "2026-12-10T09:18:20.002Z"
+      "last_success_at": "2026-12-11T03:10:15.764Z"
     },
     "xinhua": {
       "consecutive_failures": 0,
-      "last_good_count": 44,
+      "last_good_count": 48,
       "count_drop": false,
       "source_id": "xinhua",
-      "checked_at": "2026-12-10T09:18:20.037Z",
+      "checked_at": "2026-12-11T03:10:15.803Z",
       "status": "ok",
-      "count": 44,
-      "message": "已解析 44 条公开索引",
+      "count": 48,
+      "message": "已解析 48 条公开索引",
       "pages": [
         "https://www.news.cn/politics/",
         "https://www.news.cn/fortune/index.htm"
       ],
-      "last_success_at": "2026-12-10T09:18:20.037Z"
+      "last_success_at": "2026-12-11T03:10:15.803Z"
     },
     "scio": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "scio",
-      "checked_at": "2026-12-10T09:18:20.038Z",
+      "checked_at": "2026-12-11T03:10:15.804Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239741,11 +240157,11 @@
       "last_success_at": null
     },
     "ndrc": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "ndrc",
-      "checked_at": "2026-12-10T09:18:20.040Z",
+      "checked_at": "2026-12-11T03:10:15.806Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：HTTP 403；无法确认 robots.txt：HTTP 403",
@@ -239757,7 +240173,7 @@
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "mof",
-      "checked_at": "2026-12-10T09:18:20.042Z",
+      "checked_at": "2026-12-11T03:10:15.807Z",
       "status": "ok",
       "count": 70,
       "message": "已解析 70 条公开索引",
@@ -239765,14 +240181,14 @@
         "https://www.mof.gov.cn/zhengwuxinxi/zhengcefabu/",
         "http://m.mof.gov.cn/index.htm"
       ],
-      "last_success_at": "2026-12-10T09:18:20.042Z"
+      "last_success_at": "2026-12-11T03:10:15.807Z"
     },
     "pbc": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "pbc",
-      "checked_at": "2026-12-10T09:18:20.044Z",
+      "checked_at": "2026-12-11T03:10:15.808Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239780,11 +240196,11 @@
       "last_success_at": null
     },
     "miit": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "miit",
-      "checked_at": "2026-12-10T09:18:21.067Z",
+      "checked_at": "2026-12-11T03:10:18.258Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed；无法确认 robots.txt：fetch failed",
@@ -239796,21 +240212,21 @@
       "last_good_count": 52,
       "count_drop": false,
       "source_id": "most",
-      "checked_at": "2026-12-10T09:18:21.382Z",
+      "checked_at": "2026-12-11T03:10:18.499Z",
       "status": "ok",
       "count": 52,
       "message": "已解析 52 条公开索引",
       "pages": [
         "https://www.most.gov.cn/index.html"
       ],
-      "last_success_at": "2026-12-10T09:18:21.382Z"
+      "last_success_at": "2026-12-11T03:10:18.499Z"
     },
     "mofcom": {
-      "consecutive_failures": 54,
+      "consecutive_failures": 55,
       "last_good_count": 44,
       "count_drop": false,
       "source_id": "mofcom",
-      "checked_at": "2026-12-10T09:18:21.509Z",
+      "checked_at": "2026-12-11T03:10:18.584Z",
       "status": "error",
       "count": 0,
       "message": "robots.txt 禁止采集该路径",
@@ -239822,35 +240238,35 @@
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "nea",
-      "checked_at": "2026-12-10T09:18:21.578Z",
+      "checked_at": "2026-12-11T03:10:19.098Z",
       "status": "ok",
       "count": 70,
       "message": "已解析 70 条公开索引",
       "pages": [
         "https://www.nea.gov.cn/"
       ],
-      "last_success_at": "2026-12-10T09:18:21.578Z"
+      "last_success_at": "2026-12-11T03:10:19.098Z"
     },
     "nda": {
       "consecutive_failures": 0,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "nda",
-      "checked_at": "2026-12-10T09:18:21.699Z",
+      "checked_at": "2026-12-11T03:10:19.461Z",
       "status": "ok",
       "count": 70,
       "message": "已解析 70 条公开索引",
       "pages": [
         "https://www.nda.gov.cn/sjj/index_pc.html"
       ],
-      "last_success_at": "2026-12-10T09:18:21.699Z"
+      "last_success_at": "2026-12-11T03:10:19.461Z"
     },
     "npc": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "npc",
-      "checked_at": "2026-12-10T09:18:21.800Z",
+      "checked_at": "2026-12-11T03:10:20.385Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239869,11 +240285,11 @@
       "last_success_at": null
     },
     "moj": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "moj",
-      "checked_at": "2026-12-10T09:18:22.065Z",
+      "checked_at": "2026-12-11T03:10:22.224Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：页面跳转次数过多",
@@ -239881,11 +240297,11 @@
       "last_success_at": null
     },
     "zqyj": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "zqyj",
-      "checked_at": "2026-12-10T09:18:22.578Z",
+      "checked_at": "2026-12-11T03:10:22.405Z",
       "status": "empty",
       "count": 0,
       "message": "网页可访问，但未解析到文章；可能需要动态接口适配",
@@ -239895,11 +240311,11 @@
       "last_success_at": null
     },
     "std": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "std",
-      "checked_at": "2026-12-10T09:18:23.840Z",
+      "checked_at": "2026-12-11T03:10:22.790Z",
       "status": "empty",
       "count": 0,
       "message": "网页可访问，但未解析到文章；可能需要动态接口适配",
@@ -239909,11 +240325,11 @@
       "last_success_at": null
     },
     "ccgp": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "ccgp",
-      "checked_at": "2026-12-10T09:18:25.419Z",
+      "checked_at": "2026-12-11T03:10:24.410Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：HTTP 403",
@@ -239921,11 +240337,11 @@
       "last_success_at": "2026-11-10T03:21:12.422Z"
     },
     "ggzy": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 56,
       "count_drop": false,
       "source_id": "ggzy",
-      "checked_at": "2026-12-10T09:18:25.546Z",
+      "checked_at": "2026-12-11T03:10:24.479Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239933,11 +240349,11 @@
       "last_success_at": "2026-12-09T20:23:59.354Z"
     },
     "bjggzy": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "bjggzy",
-      "checked_at": "2026-12-10T09:18:26.397Z",
+      "checked_at": "2026-12-11T03:10:26.001Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239945,11 +240361,11 @@
       "last_success_at": "2026-12-09T20:24:00.322Z"
     },
     "shca": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 30,
       "count_drop": false,
       "source_id": "shca",
-      "checked_at": "2026-12-10T09:18:26.516Z",
+      "checked_at": "2026-12-11T03:10:26.787Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239957,23 +240373,23 @@
       "last_success_at": "2026-12-09T20:24:00.676Z"
     },
     "hljca": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "hljca",
-      "checked_at": "2026-12-10T09:18:26.536Z",
+      "checked_at": "2026-12-11T03:10:26.823Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "fetch failed",
       "pages": [],
       "last_success_at": "2026-12-09T20:24:00.861Z"
     },
     "hunca": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "hunca",
-      "checked_at": "2026-12-10T09:18:26.636Z",
+      "checked_at": "2026-12-11T03:10:27.260Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239981,11 +240397,11 @@
       "last_success_at": "2026-12-09T20:24:01.531Z"
     },
     "sasac": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "sasac",
-      "checked_at": "2026-12-10T09:18:26.855Z",
+      "checked_at": "2026-12-11T03:10:27.417Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -239993,11 +240409,11 @@
       "last_success_at": null
     },
     "samr": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 68,
       "count_drop": false,
       "source_id": "samr",
-      "checked_at": "2026-12-10T09:18:27.384Z",
+      "checked_at": "2026-12-11T03:10:27.830Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -240009,21 +240425,21 @@
       "last_good_count": 52,
       "count_drop": false,
       "source_id": "cnipa",
-      "checked_at": "2026-12-10T09:18:27.931Z",
+      "checked_at": "2026-12-11T03:10:27.939Z",
       "status": "ok",
       "count": 52,
       "message": "已解析 52 条公开索引",
       "pages": [
         "https://www.cnipa.gov.cn/"
       ],
-      "last_success_at": "2026-12-10T09:18:27.931Z"
+      "last_success_at": "2026-12-11T03:10:27.939Z"
     },
     "nfra": {
       "consecutive_failures": 0,
       "last_good_count": 19,
       "count_drop": false,
       "source_id": "nfra",
-      "checked_at": "2026-12-10T09:18:28.059Z",
+      "checked_at": "2026-12-11T03:10:29.281Z",
       "status": "ok",
       "count": 19,
       "message": "已解析 19 条公开索引",
@@ -240031,28 +240447,26 @@
         "https://www.nfra.gov.cn/cn/static/data/DocInfo/SelectDocByItemUUIdsAndChild/data_itemUUIds=8401%252C8402%252C8403%252C8404%252C8406%252C8409,orderBy=builddate,pageSize=50.json",
         "https://www.nfra.gov.cn/cn/view/pages/index/index.html"
       ],
-      "last_success_at": "2026-12-10T09:18:28.059Z"
+      "last_success_at": "2026-12-11T03:10:29.281Z"
     },
     "csrc": {
-      "consecutive_failures": 0,
-      "last_good_count": 70,
-      "count_drop": false,
-      "source_id": "csrc",
-      "checked_at": "2026-12-10T09:18:29.026Z",
-      "status": "ok",
-      "count": 70,
-      "message": "已解析 70 条公开索引",
-      "pages": [
-        "https://www.csrc.gov.cn/"
-      ],
-      "last_success_at": "2026-12-10T09:18:29.026Z"
-    },
-    "safe": {
       "consecutive_failures": 1,
       "last_good_count": 70,
       "count_drop": false,
+      "source_id": "csrc",
+      "checked_at": "2026-12-11T03:10:29.396Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
+      "last_success_at": "2026-12-10T09:18:29.026Z"
+    },
+    "safe": {
+      "consecutive_failures": 2,
+      "last_good_count": 70,
+      "count_drop": false,
       "source_id": "safe",
-      "checked_at": "2026-12-10T09:18:29.055Z",
+      "checked_at": "2026-12-11T03:10:30.870Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
@@ -240060,35 +240474,35 @@
       "last_success_at": "2026-12-09T20:24:06.142Z"
     },
     "chinatax": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 63,
       "count_drop": false,
       "source_id": "chinatax",
-      "checked_at": "2026-12-10T09:18:29.793Z",
-      "status": "error",
-      "count": 0,
-      "message": "fetch failed",
-      "pages": [],
-      "last_success_at": "2026-12-09T20:24:06.495Z"
-    },
-    "customs": {
-      "consecutive_failures": 68,
-      "last_good_count": null,
-      "count_drop": false,
-      "source_id": "customs",
-      "checked_at": "2026-12-10T09:18:30.406Z",
+      "checked_at": "2026-12-11T03:10:31.764Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：fetch failed",
       "pages": [],
+      "last_success_at": "2026-12-09T20:24:06.495Z"
+    },
+    "customs": {
+      "consecutive_failures": 69,
+      "last_good_count": null,
+      "count_drop": false,
+      "source_id": "customs",
+      "checked_at": "2026-12-11T03:10:32.247Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": null
     },
     "mnr": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "mnr",
-      "checked_at": "2026-12-10T09:18:30.867Z",
+      "checked_at": "2026-12-11T03:10:32.894Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240096,11 +240510,11 @@
       "last_success_at": "2026-10-27T05:21:03.086Z"
     },
     "mohurd": {
-      "consecutive_failures": 61,
+      "consecutive_failures": 62,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "mohurd",
-      "checked_at": "2026-12-10T09:18:31.450Z",
+      "checked_at": "2026-12-11T03:10:33.747Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240108,11 +240522,11 @@
       "last_success_at": "2026-11-16T09:19:27.191Z"
     },
     "mwr": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "mwr",
-      "checked_at": "2026-12-10T09:18:31.557Z",
+      "checked_at": "2026-12-11T03:10:34.242Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240120,11 +240534,11 @@
       "last_success_at": null
     },
     "mee": {
-      "consecutive_failures": 61,
+      "consecutive_failures": 62,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "mee",
-      "checked_at": "2026-12-10T09:18:33.239Z",
+      "checked_at": "2026-12-11T03:10:34.397Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240132,11 +240546,11 @@
       "last_success_at": "2026-11-16T09:19:27.872Z"
     },
     "moa": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "moa",
-      "checked_at": "2026-12-10T09:18:35.868Z",
+      "checked_at": "2026-12-11T03:10:36.427Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240144,11 +240558,11 @@
       "last_success_at": "2026-10-28T21:35:14.579Z"
     },
     "lswz": {
-      "consecutive_failures": 61,
+      "consecutive_failures": 62,
       "last_good_count": 52,
       "count_drop": false,
       "source_id": "lswz",
-      "checked_at": "2026-12-10T09:18:36.450Z",
+      "checked_at": "2026-12-11T03:10:37.248Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240156,11 +240570,11 @@
       "last_success_at": "2026-11-16T09:19:29.252Z"
     },
     "mot": {
-      "consecutive_failures": 60,
+      "consecutive_failures": 61,
       "last_good_count": 39,
       "count_drop": false,
       "source_id": "mot",
-      "checked_at": "2026-12-10T09:18:36.556Z",
+      "checked_at": "2026-12-11T03:10:37.894Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240168,11 +240582,11 @@
       "last_success_at": "2026-11-16T20:11:23.156Z"
     },
     "nhc": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "nhc",
-      "checked_at": "2026-12-10T09:18:36.970Z",
+      "checked_at": "2026-12-11T03:10:38.747Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240180,11 +240594,11 @@
       "last_success_at": null
     },
     "nhsa": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "nhsa",
-      "checked_at": "2026-12-10T09:18:38.239Z",
+      "checked_at": "2026-12-11T03:10:39.242Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240192,23 +240606,23 @@
       "last_success_at": "2026-12-09T05:25:14.749Z"
     },
     "nmpa": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "nmpa",
-      "checked_at": "2026-12-10T09:18:40.869Z",
+      "checked_at": "2026-12-11T03:10:39.396Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": null
     },
     "moe": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_good_count": 59,
       "count_drop": false,
       "source_id": "moe",
-      "checked_at": "2026-12-10T09:18:41.450Z",
+      "checked_at": "2026-12-11T03:10:41.428Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240216,25 +240630,23 @@
       "last_success_at": "2026-12-08T20:10:26.189Z"
     },
     "mohrss": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "mohrss",
-      "checked_at": "2026-12-10T09:18:41.557Z",
-      "status": "empty",
+      "checked_at": "2026-12-11T03:10:42.249Z",
+      "status": "error",
       "count": 0,
-      "message": "网页可访问，但未解析到文章；可能需要动态接口适配",
-      "pages": [
-        "https://www.mohrss.gov.cn/"
-      ],
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": null
     },
     "mca": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "mca",
-      "checked_at": "2026-12-10T09:18:41.970Z",
+      "checked_at": "2026-12-11T03:10:42.895Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240242,81 +240654,71 @@
       "last_success_at": "2026-10-27T05:21:04.211Z"
     },
     "mct": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 62,
       "count_drop": false,
       "source_id": "mct",
-      "checked_at": "2026-12-10T09:18:43.238Z",
-      "status": "ok",
-      "count": 62,
-      "message": "已解析 62 条公开索引",
-      "pages": [
-        "https://www.mct.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:43.748Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:43.238Z"
     },
     "nrta": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 39,
       "count_drop": false,
       "source_id": "nrta",
-      "checked_at": "2026-12-10T09:18:43.994Z",
-      "status": "ok",
-      "count": 39,
-      "message": "已解析 39 条公开索引",
-      "pages": [
-        "https://www.nrta.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:44.243Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:43.994Z"
     },
     "cac": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 7,
       "count_drop": false,
       "source_id": "cac",
-      "checked_at": "2026-12-10T09:18:44.810Z",
-      "status": "ok",
-      "count": 7,
-      "message": "已解析 7 条公开索引",
-      "pages": [
-        "https://www.cac.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:44.397Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:44.810Z"
     },
     "fmprc": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "fmprc",
-      "checked_at": "2026-12-10T09:18:46.451Z",
-      "status": "ok",
-      "count": 70,
-      "message": "已解析 70 条公开索引",
-      "pages": [
-        "https://www.fmprc.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:46.429Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:46.451Z"
     },
     "stats": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 37,
       "count_drop": false,
       "source_id": "stats",
-      "checked_at": "2026-12-10T09:18:46.971Z",
-      "status": "ok",
-      "count": 37,
-      "message": "已解析 37 条公开索引",
-      "pages": [
-        "https://www.stats.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:47.250Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:46.971Z"
     },
     "audit": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "audit",
-      "checked_at": "2026-12-10T09:18:47.771Z",
+      "checked_at": "2026-12-11T03:10:47.895Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240324,77 +240726,71 @@
       "last_success_at": "2026-12-08T20:10:35.868Z"
     },
     "qstheory": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 9,
       "count_drop": false,
       "source_id": "qstheory",
-      "checked_at": "2026-12-10T09:18:50.562Z",
-      "status": "ok",
-      "count": 9,
-      "message": "已解析 9 条公开索引",
-      "pages": [
-        "https://www.qstheory.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:48.749Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:50.562Z"
     },
     "mem": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "mem",
-      "checked_at": "2026-12-10T09:18:56.521Z",
-      "status": "ok",
-      "count": 70,
-      "message": "已解析 70 条公开索引",
-      "pages": [
-        "https://www.mem.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:56.429Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:56.521Z"
     },
     "beijing": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 60,
       "count_drop": false,
       "source_id": "beijing",
-      "checked_at": "2026-12-10T09:18:56.758Z",
-      "status": "ok",
-      "count": 60,
-      "message": "已解析 60 条公开索引",
-      "pages": [
-        "https://www.beijing.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:57.251Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:56.758Z"
     },
     "tianjin": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 50,
       "count_drop": false,
       "source_id": "tianjin",
-      "checked_at": "2026-12-10T09:18:56.915Z",
+      "checked_at": "2026-12-11T03:10:57.897Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-12-09T20:24:39.377Z"
     },
     "hebei": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "hebei",
-      "checked_at": "2026-12-10T09:18:56.924Z",
+      "checked_at": "2026-12-11T03:10:58.751Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:06.423Z"
     },
     "shanxi": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "shanxi",
-      "checked_at": "2026-12-10T09:18:56.951Z",
+      "checked_at": "2026-12-11T03:10:59.245Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240402,89 +240798,83 @@
       "last_success_at": "2026-10-27T05:21:06.716Z"
     },
     "neimenggu": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "neimenggu",
-      "checked_at": "2026-12-10T09:18:57.511Z",
+      "checked_at": "2026-12-11T03:10:59.400Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：HTTP 403",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:06.763Z"
     },
     "liaoning": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "liaoning",
-      "checked_at": "2026-12-10T09:18:57.742Z",
-      "status": "ok",
-      "count": 70,
-      "message": "已解析 70 条公开索引",
-      "pages": [
-        "https://www.ln.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:11:01.429Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:57.742Z"
     },
     "jilin": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 31,
       "count_drop": false,
       "source_id": "jilin",
-      "checked_at": "2026-12-10T09:18:57.803Z",
-      "status": "ok",
-      "count": 31,
-      "message": "已解析 31 条公开索引",
-      "pages": [
-        "https://www.jl.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:11:02.251Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:57.803Z"
     },
     "heilongjiang": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 42,
       "count_drop": false,
       "source_id": "heilongjiang",
-      "checked_at": "2026-12-10T09:18:59.892Z",
+      "checked_at": "2026-12-11T03:11:02.897Z",
       "status": "error",
       "count": 0,
-      "message": "The operation was aborted due to timeout",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-12-09T20:24:43.667Z"
     },
     "shanghai": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 10,
       "count_drop": false,
       "source_id": "shanghai",
-      "checked_at": "2026-12-10T09:19:00.710Z",
-      "status": "ok",
-      "count": 10,
-      "message": "已解析 10 条公开索引",
-      "pages": [
-        "https://www.shanghai.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:11:03.751Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:19:00.710Z"
     },
     "jiangsu": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 52,
       "count_drop": false,
       "source_id": "jiangsu",
-      "checked_at": "2026-12-10T09:19:01.951Z",
+      "checked_at": "2026-12-11T03:11:04.245Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-12-09T20:24:46.804Z"
     },
     "zhejiang": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "zhejiang",
-      "checked_at": "2026-12-10T09:19:03.171Z",
+      "checked_at": "2026-12-11T03:11:04.400Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240492,111 +240882,107 @@
       "last_success_at": "2026-10-27T05:21:08.296Z"
     },
     "anhui": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "anhui",
-      "checked_at": "2026-12-10T09:19:04.110Z",
+      "checked_at": "2026-12-11T03:11:06.429Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：HTTP 403",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:08.323Z"
     },
     "fujian": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "fujian",
-      "checked_at": "2026-12-10T09:19:04.208Z",
-      "status": "ok",
-      "count": 70,
-      "message": "已解析 70 条公开索引",
-      "pages": [
-        "https://www.fujian.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:11:07.251Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:19:04.208Z"
     },
     "jiangxi": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "jiangxi",
-      "checked_at": "2026-12-10T09:19:04.858Z",
+      "checked_at": "2026-12-11T03:11:07.897Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": null
     },
     "shandong": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "shandong",
-      "checked_at": "2026-12-10T09:19:07.037Z",
+      "checked_at": "2026-12-11T03:11:08.752Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": null
     },
     "henan": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "henan",
-      "checked_at": "2026-12-10T09:19:07.250Z",
+      "checked_at": "2026-12-11T03:11:09.246Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：HTTP 403",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:08.828Z"
     },
     "hubei": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "hubei",
-      "checked_at": "2026-12-10T09:19:08.171Z",
+      "checked_at": "2026-12-11T03:11:09.400Z",
       "status": "error",
       "count": 0,
-      "message": "HTTP 412",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": null
     },
     "hunan": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "hunan",
-      "checked_at": "2026-12-10T09:19:09.718Z",
+      "checked_at": "2026-12-11T03:11:11.430Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T03:43:53.972Z"
     },
     "guangdong": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 57,
       "count_drop": false,
       "source_id": "guangdong",
-      "checked_at": "2026-12-10T09:19:09.741Z",
-      "status": "ok",
-      "count": 57,
-      "message": "已解析 57 条公开索引",
-      "pages": [
-        "https://www.gd.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:11:12.251Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:19:09.741Z"
     },
     "guangxi": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "guangxi",
-      "checked_at": "2026-12-10T09:19:10.225Z",
+      "checked_at": "2026-12-11T03:11:12.897Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240604,214 +240990,203 @@
       "last_success_at": null
     },
     "hainan": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "hainan",
-      "checked_at": "2026-12-10T09:19:10.632Z",
+      "checked_at": "2026-12-11T03:11:13.752Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:09.693Z"
     },
     "chongqing": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "chongqing",
-      "checked_at": "2026-12-10T09:19:11.143Z",
+      "checked_at": "2026-12-11T03:11:14.246Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:09.881Z"
     },
     "sichuan": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "sichuan",
-      "checked_at": "2026-12-10T09:19:11.864Z",
+      "checked_at": "2026-12-11T03:11:14.400Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:09.960Z"
     },
     "guizhou": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "guizhou",
-      "checked_at": "2026-12-10T09:19:11.874Z",
+      "checked_at": "2026-12-11T03:11:16.431Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:10.549Z"
     },
     "yunnan": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 41,
       "count_drop": false,
       "source_id": "yunnan",
-      "checked_at": "2026-12-10T09:19:12.207Z",
-      "status": "ok",
-      "count": 41,
-      "message": "已解析 41 条公开索引",
-      "pages": [
-        "https://www.yn.gov.cn/"
-      ],
+      "checked_at": "2026-12-11T03:11:17.252Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:19:12.207Z"
     },
     "xizang": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_good_count": 53,
       "count_drop": false,
       "source_id": "xizang",
-      "checked_at": "2026-12-10T09:19:12.333Z",
+      "checked_at": "2026-12-11T03:11:17.897Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-12-08T20:10:54.792Z"
     },
     "shaanxi": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "shaanxi",
-      "checked_at": "2026-12-10T09:19:13.263Z",
+      "checked_at": "2026-12-11T03:11:18.753Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-10-27T05:21:11.142Z"
     },
     "gansu": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "gansu",
-      "checked_at": "2026-12-10T09:19:14.595Z",
+      "checked_at": "2026-12-11T03:11:19.247Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": null
     },
     "qinghai": {
-      "consecutive_failures": 68,
+      "consecutive_failures": 69,
       "last_good_count": null,
       "count_drop": false,
       "source_id": "qinghai",
-      "checked_at": "2026-12-10T09:19:14.952Z",
+      "checked_at": "2026-12-11T03:11:19.400Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": null
     },
     "ningxia": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_good_count": 70,
       "count_drop": false,
       "source_id": "ningxia",
-      "checked_at": "2026-12-10T09:19:15.225Z",
+      "checked_at": "2026-12-11T03:11:21.431Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-12-08T20:10:56.406Z"
     },
     "xinjiang": {
-      "consecutive_failures": 3,
+      "consecutive_failures": 4,
       "last_good_count": 45,
       "count_drop": false,
       "source_id": "xinjiang",
-      "checked_at": "2026-12-10T09:19:15.242Z",
+      "checked_at": "2026-12-11T03:11:22.253Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-12-08T20:10:57.623Z"
     },
     "xpcc": {
-      "consecutive_failures": 46,
+      "consecutive_failures": 47,
       "last_good_count": 35,
       "count_drop": false,
       "source_id": "xpcc",
-      "checked_at": "2026-12-10T09:19:15.427Z",
+      "checked_at": "2026-12-11T03:11:22.898Z",
       "status": "error",
       "count": 0,
-      "message": "无法确认 robots.txt：fetch failed",
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
       "pages": [],
       "last_success_at": "2026-11-21T09:29:41.228Z"
     },
     "people": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 27,
       "count_drop": false,
       "source_id": "people",
-      "checked_at": "2026-12-10T09:18:51.267Z",
-      "status": "partial",
-      "count": 27,
-      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
-      "pages": [
-        "http://finance.people.com.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:49.244Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout；无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:51.267Z"
     },
     "gmw": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 34,
       "count_drop": false,
       "source_id": "gmw",
-      "checked_at": "2026-12-10T09:18:51.541Z",
-      "status": "ok",
-      "count": 34,
-      "message": "已解析 34 条公开索引",
-      "pages": [
-        "https://politics.gmw.cn/",
-        "https://economy.gmw.cn/"
-      ],
+      "checked_at": "2026-12-11T03:10:49.398Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout；无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:51.541Z"
     },
     "thepaper": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 3,
       "count_drop": false,
       "source_id": "thepaper",
-      "checked_at": "2026-12-10T09:18:51.702Z",
-      "status": "ok",
-      "count": 3,
-      "message": "已解析 3 条公开索引",
-      "pages": [
-        "https://www.thepaper.cn/channel_25950"
-      ],
+      "checked_at": "2026-12-11T03:10:51.428Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:51.702Z"
     },
     "nfzm": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 8,
       "count_drop": false,
       "source_id": "nfzm",
-      "checked_at": "2026-12-10T09:18:52.771Z",
-      "status": "ok",
-      "count": 8,
-      "message": "已解析 8 条公开索引",
-      "pages": [
-        "https://www.infzm.com/"
-      ],
+      "checked_at": "2026-12-11T03:10:52.251Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:52.771Z"
     },
     "bjnews": {
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_good_count": 5,
       "count_drop": false,
       "source_id": "bjnews",
-      "checked_at": "2026-12-10T09:18:55.710Z",
+      "checked_at": "2026-12-11T03:10:52.896Z",
       "status": "error",
       "count": 0,
       "message": "无法确认 robots.txt：The operation was aborted due to timeout",
@@ -240819,21 +241194,31 @@
       "last_success_at": "2026-12-09T20:24:37.257Z"
     },
     "ifeng": {
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "last_good_count": 15,
       "count_drop": false,
       "source_id": "ifeng",
-      "checked_at": "2026-12-10T09:18:56.234Z",
-      "status": "ok",
-      "count": 15,
-      "message": "已解析 15 条公开索引",
-      "pages": [
-        "https://finance.ifeng.com/"
-      ],
+      "checked_at": "2026-12-11T03:10:53.750Z",
+      "status": "error",
+      "count": 0,
+      "message": "无法确认 robots.txt：The operation was aborted due to timeout",
+      "pages": [],
       "last_success_at": "2026-12-10T09:18:56.234Z"
     }
   },
   "runs": [
+    {
+      "id": "5956005f-6b9f-4767-ba04-cc03d2126ef0",
+      "started_at": "2026-12-11T03:10:15.763Z",
+      "finished_at": "2026-12-11T03:11:27.898Z",
+      "status": "complete",
+      "total_sources": 88,
+      "processed": 88,
+      "succeeded": 8,
+      "failed": 80,
+      "new_articles": 32,
+      "note": "GitHub Actions 每小时已启用来源采集"
+    },
     {
       "id": "f3952645-5797-47fc-bbe8-c9d9ef68d5c2",
       "started_at": "2026-12-10T09:18:20.001Z",

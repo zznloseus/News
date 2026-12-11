@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-10T09:19:38.986Z",
+  "generated_at": "2026-12-11T03:11:41.166Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1324,7 +1324,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-23T21:05:32.520Z"
+      "checked_at": "2026-12-11T03:11:41.166Z"
     },
     "ae41f934435eaf27b4eacee19d2bc2954f0332e125258f22c4f925428e983d89": {
       "title": "新型电力系统建设“十五五”规划",
@@ -1482,7 +1482,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-23T21:05:32.520Z"
+      "checked_at": "2026-12-11T03:11:41.166Z"
     },
     "8d5bdee9164e9f8583d0d90c0f5cb2c58c24b143ec367a62146166e143318f8b": {
       "title": "黑龙江省A级旅游景区提升工程三年行动实施方案（2025—2027年）",
@@ -1498,7 +1498,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-23T21:05:32.520Z"
+      "checked_at": "2026-12-11T03:11:41.166Z"
     },
     "9fce878334df319afb2b6f84289fbc3f65a7fffad032ad99035e5874e8068607": {
       "title": "黑龙江省文旅领域消费券补助实施细则（试行）",
@@ -2074,9 +2074,9 @@
         }
       ],
       "status": "resolved",
-      "message": "官方正文标题及引用文号已核验",
+      "message": "上位文件已收录并已留存",
       "resolved_id": "1e8e986ddc7af02b6030799875729f0ddc02e04811d24b2e95d82a1f668ee59d",
-      "checked_at": "2026-11-10T20:24:41.545Z"
+      "checked_at": "2026-12-11T03:11:41.166Z"
     },
     "597e9b806466118d2656b97ec16320091c6b36d7dd4a4a849a3d3f0c43668213": {
       "title": "中医药振兴发展“十五五”规划",
