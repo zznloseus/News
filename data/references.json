@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T10:56:30.743Z",
+  "generated_at": "2026-12-13T02:41:03.472Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -344,7 +344,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-25T02:09:08.806Z"
+      "checked_at": "2026-12-13T02:41:03.472Z"
     },
     "7d7481ff45b351417327e76709bed0417485167acb4494e71ed8d40bc916e1a4": {
       "title": "交通强国建设纲要",
@@ -1578,7 +1578,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-24T17:22:47.151Z"
+      "checked_at": "2026-12-13T02:41:03.472Z"
     },
     "c4802dbd16c13c62b3b8bf010b48473a2e6d005d17911848b668b7c97b129762": {
       "title": "天津市国民经济和社会发展第十五个五年规划纲要",
@@ -2348,7 +2348,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-24T17:22:47.151Z"
+      "checked_at": "2026-12-13T02:41:03.472Z"
     },
     "bc1708230812c20ed32bfd7f8c1c20e5eeb63dca4071de5eccac95649fca0e47": {
       "title": "地理标志保护和运用“十五五”规划",
@@ -2733,6 +2733,22 @@
       "message": "候选不是引用文件的上位层级",
       "resolved_id": null,
       "checked_at": "2026-12-11T20:39:09.735Z"
+    },
+    "f6ccb4e6d7bcf7b7c3422a331ae949ca2a541c61a02f98baf5193739855ff0ea": {
+      "title": "国务院办公厅关于加快场景培育和开放推动新场景大规模应用的实施意见",
+      "document_no": "国办发〔2025〕37号",
+      "citations": [
+        {
+          "article_id": "b724609047323654371f87656801cac4934b7419acd58689a0048a2033008f76",
+          "version_id": "b724609047323654371f87656801cac4934b7419acd58689a0048a2033008f76:117f888b6fb75f2213a3e6b90f1b14e49c84c425fee06ec45913fd6a3f00bd80",
+          "source_url": "https://www.tj.gov.cn/zwgk/szfwj/tjsrmzfbgt/202610/t20261012_7619639.html",
+          "excerpt": "设施、商业模式、制度政策的具体情境，是连接技术和产业、打通研发和市场的桥梁，是推动科技创新和产业创新融合发展的重要载体，对促进新技术新产品规模化商业化应用具有重要牵引作用。为深入挖掘优质场景资源，扩大场景供给和开放，根据《国务院办公厅关于加快场景培育和开放推动新场景大规模应用的实施意见》（国办发〔2025〕37号），结合本市实际，制定本方案。"
+        }
+      ],
+      "status": "resolved",
+      "message": "官方正文标题及引用文号已核验",
+      "resolved_id": "005f5741969dd15b902fa6e840f7896d8f62bce451268e17251c9a4ce7a0f859",
+      "checked_at": "2026-12-13T02:41:03.472Z"
     }
   }
 }
