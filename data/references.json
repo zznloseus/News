@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T04:49:09.005Z",
+  "generated_at": "2026-12-16T00:59:53.094Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -436,7 +436,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-26T04:50:57.862Z"
+      "checked_at": "2026-12-16T00:59:53.094Z"
     },
     "ab9f3aae61a242288670469a8e924e3f64f9c5921178edde70710ef63ea725cf": {
       "title": "碳达峰碳中和综合评价考核办法",
@@ -1706,7 +1706,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-26T04:50:57.862Z"
+      "checked_at": "2026-12-16T00:59:53.094Z"
     },
     "02b1c77695e26b185defc09c8dd98d245686068618c502c926ef606e8593a92d": {
       "title": "中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议",
@@ -1733,12 +1733,18 @@
           "version_id": "1244ddbde2307d6e4d6057c95037b4340d8d8b0c65d8089cb04279c1c78e3707:f8081c4d69422d463f735a124e370b056039929e1478c3eed38e1421e0e1f80b",
           "source_url": "https://www.hlj.gov.cn/hlj/c108376/202611/c00_31992538.shtml",
           "excerpt": "为加快建设教育强省、更好服务支撑教育强国建设，根据国务院《教育发展“十五五”规划》和《中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议》、《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        },
+        {
+          "article_id": "a3e5ae66e6c1c1fbac26046249e607a9cf5449faafe079dbc7442b6a691f6b72",
+          "version_id": "a3e5ae66e6c1c1fbac26046249e607a9cf5449faafe079dbc7442b6a691f6b72:0de929c0cf0c3a3f0975f6ba14e7eafddb85012ff0c773705cf9cbb8e6993c4f",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202609/c00_31977910.shtml",
+          "excerpt": "为扎实做好安全生产、防灾减灾救灾等工作，根据 国务院 《现代化应急体系建设 “ 十五五 ” 规划》 和 《黑龙江省国民经济和社会发展第十五个五年规划纲要》等，制定本规划。"
         }
       ],
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-26T04:50:57.862Z"
+      "checked_at": "2026-12-16T00:59:53.094Z"
     },
     "da7a8a5dc1baaba122fed04c70356fbedf631b7b24303aff1c11baeb4cd45df9": {
       "title": "教育发展“十五五”规划",
@@ -2749,6 +2755,22 @@
       "message": "官方正文标题及引用文号已核验",
       "resolved_id": "005f5741969dd15b902fa6e840f7896d8f62bce451268e17251c9a4ce7a0f859",
       "checked_at": "2026-12-13T02:41:03.472Z"
+    },
+    "d98a3d98a4997be3b592fba107fb9727cc318400fc58e96ea669469101b85c11": {
+      "title": "关于发布国家重点研发计划“科技基础条件自主保障能力提升”重点专项2026年度项目申报指南的通知",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "06b8cf62b5f9e260b714600bf8865be80505f788b301d6b891a7ff3d4f7b9201",
+          "version_id": "06b8cf62b5f9e260b714600bf8865be80505f788b301d6b891a7ff3d4f7b9201:33a69c0441f6333975d764e18f95dfb86455fa9c45edf32f6a8bedc843fecb7b",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261215_4993799.html",
+          "excerpt": "请有关单位严格按照中国科学院《关于发布国家重点研发计划“科技基础条件自主保障能力提升”重点专项2026年度项目申报指南的通知》要求进行项目申报。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-16T00:59:53.094Z"
     }
   }
 }
