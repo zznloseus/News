@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T16:24:17.748Z",
+  "generated_at": "2026-12-17T21:01:49.717Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -484,7 +484,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-27T18:00:54.580Z"
+      "checked_at": "2026-12-17T21:01:49.717Z"
     },
     "c25e88dfe1c73a3a481f69da2af1efed048b8d8cb09157f58f46bff8c6882d9a": {
       "title": "国务院办公厅印发〈关于建立企业信用状况综合评价体系的实施方案〉的通知",
@@ -596,7 +596,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T01:25:19.889Z"
+      "checked_at": "2026-12-17T21:01:49.717Z"
     },
     "3654b8c91ed0afaf161aad3ee774ef1116375ba8a06a14db00f461d5085ef5b1": {
       "title": "国务院关于印发实施〈中华人民共和国促进科技成果转化法〉若干规定的通知",
@@ -1798,7 +1798,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-27T18:00:54.580Z"
+      "checked_at": "2026-12-17T21:01:49.717Z"
     },
     "5e4aa129cbe73f298c77b1fbad6d82c0fb152cd62cada9c106464f5c386a6ec0": {
       "title": "关于施行修订后〈集成电路布图设计保护条例〉相关审查业务处理过渡办法",
@@ -1846,7 +1846,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T01:25:19.889Z"
+      "checked_at": "2026-12-17T21:01:49.717Z"
     },
     "2aa49f437a7510f39f8a18ee96883f51ca6ea234914a216afe6cfb45205f97aa": {
       "title": "工业和信息化部办公厅关于组织开展 2026“ 固源 ” 行动的通知",
