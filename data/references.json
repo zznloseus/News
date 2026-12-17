@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T09:30:51.837Z",
+  "generated_at": "2026-12-17T16:24:17.748Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -452,7 +452,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-27T07:47:29.070Z"
+      "checked_at": "2026-12-17T16:24:17.748Z"
     },
     "abf226a5a1fe5e4b1fa3bd4d5e32c474a93351b4a3ff2379930ac32cd302d893": {
       "title": "国务院关于印发<教育发展“十五五”规划>的通知",
@@ -580,7 +580,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-27T18:00:54.580Z"
+      "checked_at": "2026-12-17T16:24:17.748Z"
     },
     "1e0ad281ec736ea6edfb5841f6dbffd1ed6c139442e7dc05c317a517323d0f55": {
       "title": "商务部等7部门关于提质增效实施2026年消费品以旧换新政策的通知",
@@ -2482,7 +2482,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-27T07:47:29.070Z"
+      "checked_at": "2026-12-17T16:24:17.748Z"
     },
     "1495db3fce99a070594cbe0c5f115def9425bf20cd442e6ba99d68deeadb2ec1": {
       "title": "行政区划管理条例",
@@ -2498,7 +2498,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-27T18:00:54.580Z"
+      "checked_at": "2026-12-17T16:24:17.748Z"
     },
     "13a5109fb1f5d0a17756bddbe48cd67c0e209955393a5254f698c59674e395f9": {
       "title": "关于扎实做好 2026 — 2030 年全国统计法治宣传教育工作的实施意见",
