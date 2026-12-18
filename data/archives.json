@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T19:37:51.284Z",
+  "generated_at": "2026-12-18T23:29:30.848Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -6351,7 +6351,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-17T16:24:14.837Z",
+        "captured_at": "2026-12-18T23:29:27.154Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7218,7 +7218,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-17T21:01:46.529Z",
+        "captured_at": "2026-12-18T23:29:28.074Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -7233,7 +7233,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-17T21:01:46.541Z",
+        "captured_at": "2026-12-18T23:29:28.384Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -7248,7 +7248,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-17T21:01:46.546Z",
+        "captured_at": "2026-12-18T23:29:28.388Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -13477,12 +13477,12 @@
         }
       ],
       "latest_version_id": "65a2da28c7615b996ffd82ba34d34ebfa79dfe823b72b3fc07cc868b1d9a9ae6:24f3a2215958a226e8d2e51bb30f133fbb0e4812493b3ea81c0be0283185b15a",
-      "latest_captured_at": "2026-11-10T20:24:38.938Z",
+      "latest_captured_at": "2026-12-18T23:29:28.070Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-17T21:01:46.521Z",
-        "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "captured_at": "2026-12-18T23:29:28.070Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
       },
       "reference_links": []
     },
@@ -15888,9 +15888,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-17T21:01:46.534Z",
+        "captured_at": "2026-12-18T23:29:28.379Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -23366,6 +23366,174 @@
         "captured_at": "2026-12-18T19:37:51.284Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
+      },
+      "reference_links": []
+    },
+    "4312f0b85a605088f0c83c968efe94d1c5859f6021d5f8c2d46feed38c6e3213": {
+      "article_id": "4312f0b85a605088f0c83c968efe94d1c5859f6021d5f8c2d46feed38c6e3213",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000410.html",
+      "versions": [
+        {
+          "id": "4312f0b85a605088f0c83c968efe94d1c5859f6021d5f8c2d46feed38c6e3213:761c1ea14ca83cd42a4609770deda43c74a62c2463344f6fb01da406a42b3b9c",
+          "content_hash": "761c1ea14ca83cd42a4609770deda43c74a62c2463344f6fb01da406a42b3b9c",
+          "captured_at": "2026-12-18T23:29:26.604Z",
+          "status": "text",
+          "text": "京科资发〔2026〕199号\n\n各有关单位：\n\n根据中国星网《关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知》（第一批、第二批）要求，为做好专项的组织推荐工作，现提出如下要求：\n\n一、申报要求\n\n请有关单位严格按照中国星网《关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知》（第一批、第二批）要求进行项目申报。\n\n二、填报要求\n\n请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。\n\n网上填报申报书的受理时间为：2026年12月16日8:00至2027年1月12日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。\n\n三、联系方式\n\n联系人：李老师；联系电话：010-62341509-6038\n\n北京市科学技术委员会、中关村科技园区管理委员会\n\n2026年12月17日",
+          "paragraphs": [
+            "京科资发〔2026〕199号",
+            "各有关单位：",
+            "根据中国星网《关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知》（第一批、第二批）要求，为做好专项的组织推荐工作，现提出如下要求：",
+            "一、申报要求",
+            "请有关单位严格按照中国星网《关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知》（第一批、第二批）要求进行项目申报。",
+            "二、填报要求",
+            "请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。",
+            "网上填报申报书的受理时间为：2026年12月16日8:00至2027年1月12日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。",
+            "三、联系方式",
+            "联系人：李老师；联系电话：010-62341509-6038",
+            "北京市科学技术委员会、中关村科技园区管理委员会",
+            "2026年12月17日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": "京科资发〔2026〕199号"
+        }
+      ],
+      "latest_version_id": "4312f0b85a605088f0c83c968efe94d1c5859f6021d5f8c2d46feed38c6e3213:761c1ea14ca83cd42a4609770deda43c74a62c2463344f6fb01da406a42b3b9c",
+      "latest_captured_at": "2026-12-18T23:29:26.604Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-18T23:29:26.604Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "8febb61c1ee12a8a2bd5f84e33bd72d82bf1c830623467d2603c30c4221ce7e9": {
+      "article_id": "8febb61c1ee12a8a2bd5f84e33bd72d82bf1c830623467d2603c30c4221ce7e9",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000387.html",
+      "versions": [
+        {
+          "id": "8febb61c1ee12a8a2bd5f84e33bd72d82bf1c830623467d2603c30c4221ce7e9:0870c854b63756eded708feb69c2942aa0f02d6dc7de16cb1f4d028b886baddc",
+          "content_hash": "0870c854b63756eded708feb69c2942aa0f02d6dc7de16cb1f4d028b886baddc",
+          "captured_at": "2026-12-18T23:29:26.882Z",
+          "status": "text",
+          "text": "京科资发〔2026〕200号\n\n各有关单位：\n\n根据“高端医学影像设备创新”专项管理办公室《关于发布国家重点研发计划“高端医学影像设备创新”重点专项2026年度公开项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求：\n\n一、申报要求\n\n请有关单位严格按照“高端医学影像设备创新”专项管理办公室《关于发布国家重点研发计划“高端医学影像设备创新”重点专项2026年度公开项目申报指南的通知》要求进行项目申报。\n\n二、填报要求\n\n请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。\n\n网上填报申报书的受理时间为：2026年12月21日8:00至2027年1月18日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。\n\n三、联系方式\n\n联系人：刘老师、孙老师；联系电话：010-55577794、010-62897908\n\n北京市科学技术委员会、中关村科技园区管理委员会\n\n2026年12月17日",
+          "paragraphs": [
+            "京科资发〔2026〕200号",
+            "各有关单位：",
+            "根据“高端医学影像设备创新”专项管理办公室《关于发布国家重点研发计划“高端医学影像设备创新”重点专项2026年度公开项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求：",
+            "一、申报要求",
+            "请有关单位严格按照“高端医学影像设备创新”专项管理办公室《关于发布国家重点研发计划“高端医学影像设备创新”重点专项2026年度公开项目申报指南的通知》要求进行项目申报。",
+            "二、填报要求",
+            "请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。",
+            "网上填报申报书的受理时间为：2026年12月21日8:00至2027年1月18日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。",
+            "三、联系方式",
+            "联系人：刘老师、孙老师；联系电话：010-55577794、010-62897908",
+            "北京市科学技术委员会、中关村科技园区管理委员会",
+            "2026年12月17日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": "京科资发〔2026〕200号"
+        }
+      ],
+      "latest_version_id": "8febb61c1ee12a8a2bd5f84e33bd72d82bf1c830623467d2603c30c4221ce7e9:0870c854b63756eded708feb69c2942aa0f02d6dc7de16cb1f4d028b886baddc",
+      "latest_captured_at": "2026-12-18T23:29:26.882Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-18T23:29:26.882Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "a1e112fb3e5f18b50534ac795ecb68e4b082f8a805b5bbf52cabce4d66d5a5bb": {
+      "article_id": "a1e112fb3e5f18b50534ac795ecb68e4b082f8a805b5bbf52cabce4d66d5a5bb",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261218_5000399.html",
+      "versions": [
+        {
+          "id": "a1e112fb3e5f18b50534ac795ecb68e4b082f8a805b5bbf52cabce4d66d5a5bb:2182dca4867061614a861c859d56255000121564026ffa205c2ac62ae60d8e7a",
+          "content_hash": "2182dca4867061614a861c859d56255000121564026ffa205c2ac62ae60d8e7a",
+          "captured_at": "2026-12-18T23:29:27.151Z",
+          "status": "text",
+          "text": "京科资发〔2026〕204号\n\n各有关单位：\n\n根据国家能源局《关于发布“十五五”国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求：\n\n一、申报要求\n\n请有关单位严格按照国家能源局《关于发布“十五五”国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知》要求进行项目申报。\n\n二、填报要求\n\n请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。\n\n网上填报申报书的受理时间为：2026年12月17日8:00至2027年1月25日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。\n\n三、联系方式\n\n联系人：徐老师；联系电话：010-66150566-6038\n\n北京市科学技术委员会、中关村科技园区管理委员会\n\n2026年12月17日",
+          "paragraphs": [
+            "京科资发〔2026〕204号",
+            "各有关单位：",
+            "根据国家能源局《关于发布“十五五”国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知》要求，为做好专项的组织推荐工作，现提出如下要求：",
+            "一、申报要求",
+            "请有关单位严格按照国家能源局《关于发布“十五五”国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知》要求进行项目申报。",
+            "二、填报要求",
+            "请各申报单位通过国家科技管理信息系统公共服务平台进行网上填报。申报材料中所需的附件材料，全部要以电子扫描件形式上传。",
+            "网上填报申报书的受理时间为：2026年12月17日8:00至2027年1月25日16:00。各申报团队可参照往年模板提前准备申报材料，最终申报材料模板以国科管系统开放后系统下载模板为准。",
+            "三、联系方式",
+            "联系人：徐老师；联系电话：010-66150566-6038",
+            "北京市科学技术委员会、中关村科技园区管理委员会",
+            "2026年12月17日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": "京科资发〔2026〕204号"
+        }
+      ],
+      "latest_version_id": "a1e112fb3e5f18b50534ac795ecb68e4b082f8a805b5bbf52cabce4d66d5a5bb:2182dca4867061614a861c859d56255000121564026ffa205c2ac62ae60d8e7a",
+      "latest_captured_at": "2026-12-18T23:29:27.151Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-18T23:29:27.151Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "cd4589b91a3e623e846091fe323ab846c2fe3e1652292843608850ec90365980": {
+      "article_id": "cd4589b91a3e623e846091fe323ab846c2fe3e1652292843608850ec90365980",
+      "source_id": "xizang",
+      "source_url": "https://www.xizang.gov.cn/zmhd/yjzj/202310/t20231017_381117.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-18T23:29:29.941Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "d9f7c20f2d4dc1b8408b1696c911b1ebcbb3b15b7b1964b566c5acf28f4d38a7": {
+      "article_id": "d9f7c20f2d4dc1b8408b1696c911b1ebcbb3b15b7b1964b566c5acf28f4d38a7",
+      "source_id": "xizang",
+      "source_url": "https://www.xizang.gov.cn/zwgk/zfxxgk/fdzdgknr/zc/gz/202402/t20240205_402656.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-18T23:29:30.403Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "dd4d6a2449e0a5ddf55e633a57ed32c382f49f0134e528c981d75ae5921eb348": {
+      "article_id": "dd4d6a2449e0a5ddf55e633a57ed32c382f49f0134e528c981d75ae5921eb348",
+      "source_id": "xizang",
+      "source_url": "https://www.xizang.gov.cn/zwgk/zfxxgk/fdzdgknr/zc/gz/202409/t20240927_438401.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-18T23:29:30.848Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     }
