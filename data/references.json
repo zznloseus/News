@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T07:57:28.397Z",
+  "generated_at": "2026-12-18T14:52:43.537Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1878,7 +1878,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T18:46:08.514Z"
+      "checked_at": "2026-12-18T14:52:43.537Z"
     },
     "39388bb554f81d817b8e537d3a1c9dd668765ecc1a8b9eb496c65b12c5fe1b54": {
       "title": "公共互联网网络安全威胁监测与处置办法",
@@ -1894,7 +1894,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T18:46:08.514Z"
+      "checked_at": "2026-12-18T14:52:43.537Z"
     },
     "186a5bd3b71c5d4ee1768e5999e3809de59a25a5aa2a4d58a1fc8f84839abbad": {
       "title": "智能体规范应用与创新发展实施意见",
@@ -2899,6 +2899,38 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-18T01:20:16.790Z"
+    },
+    "719d81832494552eb92050548bfefcabf01ac3f290f3d77215e83b852d494ecd": {
+      "title": "中共中央、国务院关于深化医疗保障制度改革的意见",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "2dad94267507010afbb6d2d740dfd9d52308f70fc47e29458a9fa05a82708363",
+          "version_id": "2dad94267507010afbb6d2d740dfd9d52308f70fc47e29458a9fa05a82708363:d107eef98db4b650bd4cf6e6dc7b25d80d7f8def6a52ec7789e24bc78cce2215",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108381/202612/c00_32006120.shtml",
+          "excerpt": "为进一步深化医疗保障制度改革，提高基本医疗保险（以下简称基本医保）统筹层次，不断增强医保基金抗风险能力和使用效率，依据《中共中央、国务院关于深化医疗保障制度改革的意见》（中发〔 2020 〕 5 号）、《国务院办公厅关于推进基本医疗保险省级统筹的指导意见》（国办发〔 2025 〕 42 号）有关要求，结合我省实际，制定本实施方案。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "候选页面不是可用政策文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-18T14:52:43.537Z"
+    },
+    "a331b78a68e636c65a7d021b0cf755e809555c3060cb7f1bcfa737054d474674": {
+      "title": "国务院办公厅关于推进基本医疗保险省级统筹的指导意见",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "2dad94267507010afbb6d2d740dfd9d52308f70fc47e29458a9fa05a82708363",
+          "version_id": "2dad94267507010afbb6d2d740dfd9d52308f70fc47e29458a9fa05a82708363:d107eef98db4b650bd4cf6e6dc7b25d80d7f8def6a52ec7789e24bc78cce2215",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108381/202612/c00_32006120.shtml",
+          "excerpt": "为进一步深化医疗保障制度改革，提高基本医疗保险（以下简称基本医保）统筹层次，不断增强医保基金抗风险能力和使用效率，依据《中共中央、国务院关于深化医疗保障制度改革的意见》（中发〔 2020 〕 5 号）、《国务院办公厅关于推进基本医疗保险省级统筹的指导意见》（国办发〔 2025 〕 42 号）有关要求，结合我省实际，制定本实施方案。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-18T14:52:43.537Z"
     }
   }
 }
