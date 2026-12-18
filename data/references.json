@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:01:49.717Z",
+  "generated_at": "2026-12-18T01:20:16.790Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -532,7 +532,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T01:25:19.889Z"
+      "checked_at": "2026-12-18T01:20:16.790Z"
     },
     "d56b79640601e9ecc10c698f8972b927e777d7b894ffb0394b9d5e6510829935": {
       "title": "关于2026年度全国通信专业技术人员职业资格考试工作安排及有关考务工作的通知",
@@ -548,7 +548,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T01:25:19.889Z"
+      "checked_at": "2026-12-18T01:20:16.790Z"
     },
     "00b089711f13dec222d12388ed71d0c96de43b479305ff2079e7293f0a05aa2f": {
       "title": "国家发展改革委 财政部 国家能源局关于做好可再生能源绿色电力证书全覆盖工作 促进可再生能源电力消费的通知",
@@ -2867,6 +2867,38 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-17T02:08:44.799Z"
+    },
+    "5c4fd5cd4251987291e2c74db3db32dcf96ea74cb31f017c8afaec3d673da650": {
+      "title": "城市更新 “十五五”规划",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "956286070d9fd2384677658d0b04d0a555166ab810b5c4b6314201c17c5357f4",
+          "version_id": "956286070d9fd2384677658d0b04d0a555166ab810b5c4b6314201c17c5357f4:5371eaaa02357d6e2e9c47141aa681295efefdfcefad66171e40f5017ea5e398",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32004426.shtml",
+          "excerpt": "城市是现代化建设的重要载体、人民幸福生活的重要空间。为贯彻落实党中央、国务院关于高质量推进城市更新的决策部署，根据国务院《城市更新 “十五五”规划》和《中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议》、《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-18T01:20:16.790Z"
+    },
+    "94716f07b31eab0ebece7930a8200e35f7a386670dcda457abde7cf5f4766b50": {
+      "title": "实施就业优先战略 “ 十五五 ” 规划",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "d5398f30f0a66057fc6e62b84d54be2425cfd52e9412bf58af5e98a81cf51c1a",
+          "version_id": "d5398f30f0a66057fc6e62b84d54be2425cfd52e9412bf58af5e98a81cf51c1a:a98ab603a2552bf8e43aafe397ae242e339961a1bf9f1d839c29b4f7d8fb9950",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32004528.shtml",
+          "excerpt": "为深入实施就业优先战略、促进高质量充分就业，根据国务院《实施就业优先战略 “ 十五五 ” 规划》和《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-18T01:20:16.790Z"
     }
   }
 }
