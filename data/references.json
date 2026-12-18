@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T14:52:43.537Z",
+  "generated_at": "2026-12-18T19:37:51.711Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1926,7 +1926,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T18:46:08.514Z"
+      "checked_at": "2026-12-18T19:37:51.711Z"
     },
     "5219d1e5b3b241c7d76ac29edc9c21370a7c2d58a746f1f2aa86e1cb6eae2b9c": {
       "title": "工业和信息化领域数据安全管理办法（试行）",
@@ -1948,7 +1948,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-28T18:46:08.514Z"
+      "checked_at": "2026-12-18T19:37:51.711Z"
     },
     "7e39cb17c296c2371e6ed4eac386e342373f9988de8e9f75c19cccf7d6e57f8c": {
       "title": "非经营性互联网信息服务备案管理办法",
@@ -2514,7 +2514,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-29T00:21:52.029Z"
+      "checked_at": "2026-12-18T19:37:51.711Z"
     },
     "747b136b87f907fab8604e083ac18ce692530a6751ccfca1e672ba2411a6b225": {
       "title": "中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（ 2026 — 2030 年）",
@@ -2530,7 +2530,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-29T00:21:52.029Z"
+      "checked_at": "2026-12-18T19:37:51.711Z"
     },
     "15300cdf62058d45d57c7bdb94e9ec5c393b94f795d7d63d14b325fa4fe545fa": {
       "title": "商事调解组织管理办法",
