@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T23:29:31.157Z",
+  "generated_at": "2026-12-19T04:42:23.674Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1980,7 +1980,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-29T00:21:52.029Z"
+      "checked_at": "2026-12-19T04:42:23.674Z"
     },
     "b1635f19ed3acc6d11ca043b0aaa7536436fcf3d24ed4e19c25d8db95c0f4815": {
       "title": "生成式人工智能服务管理暂行办法",
@@ -1996,7 +1996,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-29T23:54:03.744Z"
+      "checked_at": "2026-12-19T04:42:23.674Z"
     },
     "c9f4524e68c7459bbf4cf37679c7a0a9ce3ea50b1d7196daf90e87460ab1f6e9": {
       "title": "网络数据安全管理条例",
@@ -2034,7 +2034,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-29T23:54:03.744Z"
+      "checked_at": "2026-12-19T04:42:23.674Z"
     },
     "e146d3cd631610d99586619a07e09c6091023525730163bd90368174faa10ce6": {
       "title": "通信网络安全防护管理办法",
@@ -2242,7 +2242,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-11-29T23:54:03.744Z"
+      "checked_at": "2026-12-19T04:42:23.674Z"
     },
     "dab20febd636066e8acef361d58323e77b0b5f425389a257f8924d76c96bcb05": {
       "title": "江苏省湿地保护条例",
