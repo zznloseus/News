@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T19:40:20.873Z",
+  "generated_at": "2026-12-19T22:54:39.108Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -3059,6 +3059,70 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-19T19:40:20.873Z"
+    },
+    "02c9c659ed0f91ba092ea8a4789e259205adf7f47ac1772c31f94413791cddd5": {
+      "title": "“十五五”新型储能实施方案",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e",
+          "version_id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e:9765baf19b8e65e610b12239e5929709f9adeaae0996c1d4c16a050083cf2697",
+          "source_url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html",
+          "excerpt": "为规范新型储能项目管理，促进新型储能高质量发展，支撑构建新型电力系统，根据《中华人民共和国能源法》《企业投资项目核准和备案管理条例》《关于加快推动新型储能发展的指导意见》《“十五五”新型储能实施方案》等法律法规和政策文件有关要求，国家能源局对现行《新型储能项目管理规范（暂行）》（国能发科技规〔2021〕47号）进行了修订，现向社会公开征求意见。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T22:54:39.108Z"
+    },
+    "0ca9486d8a6a8550436792a337d44db70f1cc660731ab5fa8dd47642cc8d3340": {
+      "title": "企业投资项目核准和备案管理条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e",
+          "version_id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e:9765baf19b8e65e610b12239e5929709f9adeaae0996c1d4c16a050083cf2697",
+          "source_url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html",
+          "excerpt": "为规范新型储能项目管理，促进新型储能高质量发展，支撑构建新型电力系统，根据《中华人民共和国能源法》《企业投资项目核准和备案管理条例》《关于加快推动新型储能发展的指导意见》《“十五五”新型储能实施方案》等法律法规和政策文件有关要求，国家能源局对现行《新型储能项目管理规范（暂行）》（国能发科技规〔2021〕47号）进行了修订，现向社会公开征求意见。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T22:54:39.108Z"
+    },
+    "34b269bcdda9a92bc8553444a3a4107190c78c68da9cd3d5a2d73fb0b1076f4e": {
+      "title": "关于加快推动新型储能发展的指导意见",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e",
+          "version_id": "f77848139e0694251402b24cc1409d6d7c9b82b018bb3e2aa6fd4880622d750e:9765baf19b8e65e610b12239e5929709f9adeaae0996c1d4c16a050083cf2697",
+          "source_url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html",
+          "excerpt": "为规范新型储能项目管理，促进新型储能高质量发展，支撑构建新型电力系统，根据《中华人民共和国能源法》《企业投资项目核准和备案管理条例》《关于加快推动新型储能发展的指导意见》《“十五五”新型储能实施方案》等法律法规和政策文件有关要求，国家能源局对现行《新型储能项目管理规范（暂行）》（国能发科技规〔2021〕47号）进行了修订，现向社会公开征求意见。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T22:54:39.108Z"
+    },
+    "42fa0ebf9b483dc5e7d77c8dc5415406acfafff12f67905c28f2f2942c6a25ec": {
+      "title": "能源标准化管理办法",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "22647a8a330c7f2c0f73f8743ecd797a9f00a25b354dbca49bab2c0b9a0e0c6b",
+          "version_id": "22647a8a330c7f2c0f73f8743ecd797a9f00a25b354dbca49bab2c0b9a0e0c6b:2990747c41194d363855046ee978ff3fba37a103e2598701a54d828a2675e4d1",
+          "source_url": "https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html",
+          "excerpt": "根据《行业标准管理办法》《能源标准化管理办法》有关规定，我局组织开展了标准复审，《分布式电源接入电网运行控制规范》NB/T 33010—2014等128项行业标准由于转化为国家标准、标准整合修订、原技术或产品已退出使用等原因，拟按程序废止。现就拟废止的128项行业标准公开征求意见，请于2026年12月18日前参照附件2形式将意见反馈至联系邮箱"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T22:54:39.108Z"
     }
   }
 }
