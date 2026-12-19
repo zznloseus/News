@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T10:34:22.026Z",
+  "generated_at": "2026-12-19T15:46:22.508Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -2979,6 +2979,70 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-18T23:29:31.157Z"
+    },
+    "1697825379bedc824ad9446b167b702baff4c4aef3d5801e3a490c18e2273e66": {
+      "title": "北京市档案局关于印发〈北京市归档文件整理办法〉的通知",
+      "document_no": "京档发〔2026〕7号",
+      "citations": [
+        {
+          "article_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e",
+          "version_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e:3187dffdd305025ad8b90c014736aff10c9843b5bf5ce900473cdf5c1afd76dc",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261112_4943457.html",
+          "excerpt": "第十六条 延包文件材料整理方法可以按照《北京市档案局关于印发〈北京市归档文件整理办法〉的通知》（京档发〔2026〕7号）、《文书档案案卷格式》（GB/T9705）、《科学技术档案案卷构成的一般要求》（GB/T 11822）等要求进行。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T15:46:22.508Z"
+    },
+    "1da1ecc6d9f3005798e29726151fdfb373e0f9064d776cf9d55401c8d7c8e6fa": {
+      "title": "北京市电子档案管理办法",
+      "document_no": "京档发〔2025〕5号",
+      "citations": [
+        {
+          "article_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e",
+          "version_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e:3187dffdd305025ad8b90c014736aff10c9843b5bf5ce900473cdf5c1afd76dc",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261112_4943457.html",
+          "excerpt": "第十八条 延包电子档案按照《北京市电子档案管理办法》（京档发〔2025〕5号）等标准要求进行整理。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T15:46:22.508Z"
+    },
+    "7a3a739e0089d5685395b6302c289c083b9dfe49b16deb3a5f21c5d920828693": {
+      "title": "农业农村部 国家档案局关于印发<第二轮土地承包到期后再延长30年试点工作档案管理办法>的通知",
+      "document_no": "农政改发〔2025〕1号",
+      "citations": [
+        {
+          "article_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e",
+          "version_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e:3187dffdd305025ad8b90c014736aff10c9843b5bf5ce900473cdf5c1afd76dc",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261112_4943457.html",
+          "excerpt": "为规范北京市第二轮土地承包到期后再延长30年试点工作档案管理，按照《农业农村部 国家档案局关于印发<第二轮土地承包到期后再延长30年试点工作档案管理办法>的通知》（农政改发〔2025〕1号）要求，北京市农业农村局、北京市档案局制定了《北京市第二轮土地承包到期后再延长30年试点工作档案管理实施细则》，现印发给你们，请结合本地区实际，遵照执行。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T15:46:22.508Z"
+    },
+    "d442f6dddc2ae099d2edc8cadb488195df2786c93e84666c1e315fd61c8f931c": {
+      "title": "北京市第二轮土地承包到期后再延长30年试点工作档案管理实施细则",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e",
+          "version_id": "23a9310e9099d4827698f3d3d54c2d111668acb9a7d74c5765a9afbc0f9cba9e:3187dffdd305025ad8b90c014736aff10c9843b5bf5ce900473cdf5c1afd76dc",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202611/t20261112_4943457.html",
+          "excerpt": "第二轮土地承包到期后再延长30年试点工作档案管理，按照《农业农村部 国家档案局关于印发<第二轮土地承包到期后再延长30年试点工作档案管理办法>的通知》（农政改发〔2025〕1号）要求，北京市农业农村局、北京市档案局制定了《北京市第二轮土地承包到期后再延长30年试点工作档案管理实施细则》，现印发给你们，请结合本地区实际，遵照执行。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-19T15:46:22.508Z"
     }
   }
 }
