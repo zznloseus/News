@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T22:54:39.108Z",
+  "generated_at": "2026-12-20T01:46:23.054Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -3123,6 +3123,70 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-19T22:54:39.108Z"
+    },
+    "7c2afb240ae351ead5a518ca0e20b29ba999ce71fc000446afef59255f66d379": {
+      "title": "行业标准管理办法",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "22647a8a330c7f2c0f73f8743ecd797a9f00a25b354dbca49bab2c0b9a0e0c6b",
+          "version_id": "22647a8a330c7f2c0f73f8743ecd797a9f00a25b354dbca49bab2c0b9a0e0c6b:2990747c41194d363855046ee978ff3fba37a103e2598701a54d828a2675e4d1",
+          "source_url": "https://www.nea.gov.cn/20261211/f81022857be1425281f4e49bfb286d86/c.html",
+          "excerpt": "根据《行业标准管理办法》《能源标准化管理办法》有关规定，我局组织开展了标准复审，《分布式电源接入电网运行控制规范》NB/T 33010—2014等128项行业标准由于转化为国家标准、标准整合修订、原技术或产品已退出使用等原因，拟按程序废止。现就拟废止的128项行业标准公开征求意见，请于2026年12月18日前参照附件2形"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-20T01:46:23.054Z"
+    },
+    "a51d3dfc719965f81acffa5a008f4d5005affbc85f6751b06f4d91af2eb3a23c": {
+      "title": "自然灾害调查评估暂行办法",
+      "document_no": "国办发〔2025〕28号",
+      "citations": [
+        {
+          "article_id": "0c221c0f9e5a838355ba858abd01cbf3b9ff5acdaa5a0cb22d135881a99c2ac4",
+          "version_id": "0c221c0f9e5a838355ba858abd01cbf3b9ff5acdaa5a0cb22d135881a99c2ac4:a70f85b6065f56dd2dfeec7c0b6d4534c2fcd4c22af5e6f63b0f2f029781a527",
+          "source_url": "https://www.fujian.gov.cn/zwgk/zxwj/szfbgtwj/202612/t20261218_7268971.htm",
+          "excerpt": "第一条 为规范我省自然灾害调查评估工作，总结自然灾害防范应对活动经验教训，完善制度，补齐短板，提升防灾减灾救灾能力，切实维护人民群众生命财产安全和社会稳定，根据《中华人民共和国突发事件应对法》《自然灾害调查评估暂行办法》（国办发〔2025〕28号）以及《福建省突发事件总体应急预案》等规定，制定本办法。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-20T01:46:23.054Z"
+    },
+    "b2e15653f368f1bf8e964941ecf81e055b35f883dbe88a5ecbfa60bee7a4e311": {
+      "title": "中华人民共和国增值税法实施条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "f67ddf2bdc92e610759ce989a3681a4b082c22ef9c386ba1f1cdc8df532cac3a",
+          "version_id": "f67ddf2bdc92e610759ce989a3681a4b082c22ef9c386ba1f1cdc8df532cac3a:066e87fa1f85c0ee73940f4df3fa0351be38728d8fcde9edfcfb946e6c61afee",
+          "source_url": "http://m.mof.gov.cn/zcfb/202608/t20260828_3996295.htm",
+          "excerpt": "根据《中华人民共和国增值税法》（以下简称增值税法）和《中华人民共和国增值税法实施条例》（以下简称增值税法实施条例）有关规定，现将非应税交易等增值税有关事项公告如下："
+        }
+      ],
+      "status": "resolved",
+      "message": "官方正文标题及引用文号已核验",
+      "resolved_id": "4c4c6d41a1ceeef7d1f0c658f98e2cd71741bb329809918da946ac1835ad0107",
+      "checked_at": "2026-12-20T01:46:23.054Z"
+    },
+    "b40762ec7b7f116f6c0d24c715775b36ae680558b244fabd13308f3705d891c4": {
+      "title": "优化营商环境条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "8967a980fc87bec2963dacb1f43dfe814f4289738ed7385eac25ea2cdf49a36b",
+          "version_id": "8967a980fc87bec2963dacb1f43dfe814f4289738ed7385eac25ea2cdf49a36b:c3f4aa175ac2b947afa4794b5e8344f4bce3afded2f2e7fac297910dbbe0afdc",
+          "source_url": "https://www.chinatax.gov.cn/chinatax/n810219/n810724/c5254366/content.html",
+          "excerpt": "《征求意见稿》是落实《优化营商环境条例》关于对新业态实行包容审慎监管有关要求的具体举措，旨在通过规范互联网财税软件企业涉税服务信息报送，进一步加强合规管理，防范其设置违规功能扰乱税收秩序等风险，促进市场公平竞争，维护国家税收安全，保障纳税人合法权益。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "候选正文标题或文号未通过核验",
+      "resolved_id": null,
+      "checked_at": "2026-12-20T01:46:23.054Z"
     }
   }
 }
