@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T19:11:34.186Z",
+  "generated_at": "2026-12-20T23:16:17.500Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -880,7 +880,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-03T11:09:51.999Z"
+      "checked_at": "2026-12-20T23:16:17.500Z"
     },
     "c48dd194dc8224beb22694b571c6adf977577c1d91b7faeaa462a351b98dd000": {
       "title": "中共中央办公厅国务院办公厅关于加快建立长期护理保险制度的意见",
@@ -2306,7 +2306,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-03T11:09:51.999Z"
+      "checked_at": "2026-12-20T23:16:17.500Z"
     },
     "02c1fae3a59adf8ad39d3793a3168c9ecdddfd891bb9362b2762c41999a0df9f": {
       "title": "现代综合交通运输体系发展“十五五”规划",
@@ -2546,7 +2546,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-04T07:41:37.282Z"
+      "checked_at": "2026-12-20T23:16:17.500Z"
     },
     "281f2a3af6ef668ec9347b6d8b2b743dd1b35948eff1b3c6898219f68fd0c274": {
       "title": "关于发布国家重点研发计划“工程科学与复杂系统”重点专项2026年度项目申报指南的通知",
@@ -3203,6 +3203,22 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-20T07:50:16.153Z"
+    },
+    "32d996699d8778d2b2c94f423f40e1393c534d983592b14ef381c411bb5c5241": {
+      "title": "电力安全事故应急处置和调查处理条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "3f7a5b3476437b7d016dca1240d806c741dfd4fd94ca935c484bcc2467057423",
+          "version_id": "3f7a5b3476437b7d016dca1240d806c741dfd4fd94ca935c484bcc2467057423:1c2e0dd455e97ed6b40e9074d3228f7efe534453b37d08a31d18029d0f9a1179",
+          "source_url": "https://www.nea.gov.cn/20261027/565eb351c4f042a7aadcb2a49b36e13e/c.html",
+          "excerpt": "下一步,甘肃能源监管办将统筹监管任务,督促有关电力企业认真落实《电力安全事故应急处置和调查处理条例》等法规要求,以扎实有力的工作举措保障甘肃电力系统安全稳定运行。"
+        }
+      ],
+      "status": "resolved",
+      "message": "官方正文标题及引用文号已核验",
+      "resolved_id": "5a05ed71d6c8a0eaa5aab93bc0d0e346c9e0b0ed9baca8e3b4e359979f4989c2",
+      "checked_at": "2026-12-20T23:16:17.500Z"
     }
   }
 }
