@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T23:16:17.500Z",
+  "generated_at": "2026-12-21T04:57:41.075Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -896,7 +896,7 @@
       "status": "unresolved",
       "message": "候选页面不是可用政策文件",
       "resolved_id": null,
-      "checked_at": "2026-12-04T07:41:37.282Z"
+      "checked_at": "2026-12-21T04:57:41.075Z"
     },
     "cc88dc03212eb77912df2f658fc059d9a37d0a4c74a1ab8b45af5e9a14e402d7": {
       "title": "国务院关于修改和废止部分行政法规的决定",
@@ -2562,7 +2562,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-04T07:41:37.282Z"
+      "checked_at": "2026-12-21T04:57:41.075Z"
     },
     "6fcab6c3539c2d8fe1044113852b185186bafea6d2fcb2923d3d0bddfb3076c7": {
       "title": "北京市商事调解组织管理实施细则（试行）（征求意见稿）",
@@ -2578,7 +2578,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-04T07:41:37.282Z"
+      "checked_at": "2026-12-21T04:57:41.075Z"
     },
     "3ea93605f1dc3979d939e0dd8984a72264dd54f3313053ab665215c16a039097": {
       "title": "关于发布新一代人工智能国家科技重大专项2027年度第一批公开项目申报指南的通知",
@@ -3219,6 +3219,22 @@
       "message": "官方正文标题及引用文号已核验",
       "resolved_id": "5a05ed71d6c8a0eaa5aab93bc0d0e346c9e0b0ed9baca8e3b4e359979f4989c2",
       "checked_at": "2026-12-20T23:16:17.500Z"
+    },
+    "b8105ac1f707af84591fe232f0b1fa3ee59ba61495b201d2b3a98a006ec67712": {
+      "title": "黑龙江省知识产权保护条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "2b95a71ec2adfc2ef9ea8ebb48c88733a1064d2d5708f6518ef3a4b25083cc48",
+          "version_id": "2b95a71ec2adfc2ef9ea8ebb48c88733a1064d2d5708f6518ef3a4b25083cc48:ecd68d61663d7a8e9334109e38aa5c8c1265c5e36351adc6c1c221b2fc16620f",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32006505.shtml",
+          "excerpt": "深入贯彻落实党中央、国务院关于加强知识产权保护和运用的决策部署，在制定全省经济贸易、科技创新、文化创意等法规政策中强化知识产权保护和运用 。 高标准实施《黑龙江省知识产权保护条例》，推进修改完善专利、反不正当竞争等领域地方性法规。完善省、市、县三级政策体系，加强政策协同，释放叠加效应。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-21T04:57:41.075Z"
     }
   }
 }
