@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T04:57:40.763Z",
+  "generated_at": "2026-12-21T12:52:01.465Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -3475,9 +3475,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.863Z",
+        "captured_at": "2026-12-21T12:52:00.416Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：HTTP 403"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -6422,7 +6422,7 @@
       "latest_captured_at": "2026-10-30T02:01:35.289Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.868Z",
+        "captured_at": "2026-12-21T12:52:00.426Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7263,9 +7263,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.873Z",
+        "captured_at": "2026-12-21T12:52:00.432Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -7278,9 +7278,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.879Z",
+        "captured_at": "2026-12-21T12:52:00.438Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -7293,7 +7293,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.884Z",
+        "captured_at": "2026-12-21T12:52:00.444Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7308,7 +7308,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.893Z",
+        "captured_at": "2026-12-21T12:52:00.449Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7323,9 +7323,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:14.044Z",
+        "captured_at": "2026-12-21T12:52:00.454Z",
         "status": "unavailable",
-        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -18077,9 +18077,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:15.704Z",
+        "captured_at": "2026-12-21T12:52:00.459Z",
         "status": "unavailable",
-        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -22287,9 +22287,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-20T07:50:11.852Z",
+        "captured_at": "2026-12-21T12:52:00.404Z",
         "status": "unavailable",
-        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -25348,6 +25348,69 @@
         "captured_at": "2026-12-21T04:57:40.763Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "ae4409a3c2e85770da868e88126a74fbeaf3172982f9aca53c8bb55eb3cedbf3": {
+      "article_id": "ae4409a3c2e85770da868e88126a74fbeaf3172982f9aca53c8bb55eb3cedbf3",
+      "source_id": "cnipa",
+      "source_url": "https://www.cnipa.gov.cn/art/2026/10/28/art_57_208796.html",
+      "versions": [
+        {
+          "id": "ae4409a3c2e85770da868e88126a74fbeaf3172982f9aca53c8bb55eb3cedbf3:87c3102b64fb9aab50b06423eaf68e1fab329fa37012b1752420a9ef75d741d6",
+          "content_hash": "87c3102b64fb9aab50b06423eaf68e1fab329fa37012b1752420a9ef75d741d6",
+          "captured_at": "2026-12-21T12:52:01.456Z",
+          "status": "text",
+          "text": "近日，广西壮族自治区市场监督管理局（知识产权局）印发《广西知识产权公共服务事项清单（第五版）》。\n\n此次修订立足广西产业发展与经营主体创新需求，系统梳理近年来全区知识产权公共服务效能提升的改革成果，对原有服务事项进行梳理整合、增补完善，旨在进一步统一服务标准、规范办理流程、明晰权责边界。新版清单全面覆盖专利、商标、地理标志、维权援助、政策咨询等高频公共服务内容，通过逐项细化办事指南、大幅压缩办理时限、最大限度简化申报材料，从制度层面破解企业和群众办事多头跑、流程碎片化、区域标准不统一等痛点问题，让创新主体办理知识产权相关业务的体验得到实质性提升。\n\n依托清单落地，广西正持续深化知识产权“高效办成一件事”改革，推动服务事项实现集成化、线上化办理，真正打通知识产权公共服务便民惠企“最后一公里”。与此同时，广西还以清单标准化管理为抓手，进一步规范各级知识产权服务窗口的履职行为和服务流程，逐步构建起全域统一、便捷高效、规范透明的知识产权公共服务体系。\n\n下一步，广西将全力推动新版清单内容落地，持续深化跨部门协同服务，不断拓展知识产权公共服务的覆盖范围和服务场景，提升供给深度，以服务效能的持续升级打通创新要素流转的关键堵点，从清单迭代到服务落地，精准赋能企业创新发展，为构建一流创新生态、加快知识产权强区建设、推动经济社会高质量发展筑牢坚实服务底座。（国家知识产权局政务微信）",
+          "paragraphs": [
+            "近日，广西壮族自治区市场监督管理局（知识产权局）印发《广西知识产权公共服务事项清单（第五版）》。",
+            "此次修订立足广西产业发展与经营主体创新需求，系统梳理近年来全区知识产权公共服务效能提升的改革成果，对原有服务事项进行梳理整合、增补完善，旨在进一步统一服务标准、规范办理流程、明晰权责边界。新版清单全面覆盖专利、商标、地理标志、维权援助、政策咨询等高频公共服务内容，通过逐项细化办事指南、大幅压缩办理时限、最大限度简化申报材料，从制度层面破解企业和群众办事多头跑、流程碎片化、区域标准不统一等痛点问题，让创新主体办理知识产权相关业务的体验得到实质性提升。",
+            "依托清单落地，广西正持续深化知识产权“高效办成一件事”改革，推动服务事项实现集成化、线上化办理，真正打通知识产权公共服务便民惠企“最后一公里”。与此同时，广西还以清单标准化管理为抓手，进一步规范各级知识产权服务窗口的履职行为和服务流程，逐步构建起全域统一、便捷高效、规范透明的知识产权公共服务体系。",
+            "下一步，广西将全力推动新版清单内容落地，持续深化跨部门协同服务，不断拓展知识产权公共服务的覆盖范围和服务场景，提升供给深度，以服务效能的持续升级打通创新要素流转的关键堵点，从清单迭代到服务落地，精准赋能企业创新发展，为构建一流创新生态、加快知识产权强区建设、推动经济社会高质量发展筑牢坚实服务底座。（国家知识产权局政务微信）"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "ae4409a3c2e85770da868e88126a74fbeaf3172982f9aca53c8bb55eb3cedbf3:87c3102b64fb9aab50b06423eaf68e1fab329fa37012b1752420a9ef75d741d6",
+      "latest_captured_at": "2026-12-21T12:52:01.456Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-21T12:52:01.456Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "d61e471a963d24cba6e6f0a6dbc0a935f60c1d51bb9b59b15940fac40b77cf97": {
+      "article_id": "d61e471a963d24cba6e6f0a6dbc0a935f60c1d51bb9b59b15940fac40b77cf97",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202610/t20261028_4921630.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-21T12:52:01.461Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "e46ee30247deb5752a4e0c6fbc46e309b11760f139159b77d63576c30e753e58": {
+      "article_id": "e46ee30247deb5752a4e0c6fbc46e309b11760f139159b77d63576c30e753e58",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202610/t20261028_4921393.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-21T12:52:01.465Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     }
