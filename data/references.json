@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T19:01:09.469Z",
+  "generated_at": "2026-12-22T23:48:28.026Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -102,7 +102,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T06:54:33.580Z"
+      "checked_at": "2026-12-22T23:48:28.026Z"
     },
     "47b8520694857e27777cb885b842d3dd17c408b8bf6d8d1a34353baa90937054": {
       "title": "2027年度消耗臭氧层物质配额总量设定与分配方案",
@@ -118,7 +118,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T06:54:33.580Z"
+      "checked_at": "2026-12-22T23:48:28.026Z"
     },
     "4fba9e9faf214a6ce2c9f36879a65e3bf1cbc24e02ff417d1be89307296c8562": {
       "title": "国家知识产权局关于组织开展2026年国家地理标志保护示范区创建申报推荐工作的通知",
@@ -1120,7 +1120,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T06:54:33.580Z"
+      "checked_at": "2026-12-22T23:48:28.026Z"
     },
     "32c9d9dc7179de7d79432c76d83ff4cf3e94349c739a89638b5b7d75bc8a1933": {
       "title": "公共企事业单位信息公开规定制定办法",
@@ -1142,7 +1142,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T06:54:33.580Z"
+      "checked_at": "2026-12-22T23:48:28.026Z"
     },
     "5e946b5c6772689db1df07b6a13eeb88133311446bea6d8add23faaf1ad5ee14": {
       "title": "供电企业信息公开实施办法",
