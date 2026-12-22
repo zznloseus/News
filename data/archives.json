@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T11:15:56.099Z",
+  "generated_at": "2026-12-22T19:01:09.103Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -3475,9 +3475,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T12:52:00.416Z",
+        "captured_at": "2026-12-22T19:01:06.021Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：HTTP 403"
       },
       "reference_links": []
     },
@@ -6422,7 +6422,7 @@
       "latest_captured_at": "2026-10-30T02:01:35.289Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-21T12:52:00.426Z",
+        "captured_at": "2026-12-22T19:01:07.093Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7218,7 +7218,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T04:57:33.175Z",
+        "captured_at": "2026-12-22T19:01:06.030Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -7233,7 +7233,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T04:57:33.686Z",
+        "captured_at": "2026-12-22T19:01:07.088Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -7248,7 +7248,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T04:57:33.689Z",
+        "captured_at": "2026-12-22T19:01:07.090Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -7263,9 +7263,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T12:52:00.432Z",
+        "captured_at": "2026-12-22T19:01:07.096Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     },
@@ -7278,9 +7278,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T12:52:00.438Z",
+        "captured_at": "2026-12-22T19:01:07.099Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     },
@@ -15954,9 +15954,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T04:57:33.683Z",
+        "captured_at": "2026-12-22T19:01:07.084Z",
         "status": "unavailable",
-        "message": "fetch failed"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -22287,9 +22287,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-21T12:52:00.404Z",
+        "captured_at": "2026-12-22T19:01:06.002Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -25581,6 +25581,68 @@
         "captured_at": "2026-12-22T11:15:56.099Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "21afa5f0f80ac9f246ae711219b12de2e0da1dadf7ec6b3f6fd3e76d00591a5f": {
+      "article_id": "21afa5f0f80ac9f246ae711219b12de2e0da1dadf7ec6b3f6fd3e76d00591a5f",
+      "source_id": "gov",
+      "source_url": "https://www.gov.cn/lianbo/202610/content_7084397.htm",
+      "versions": [
+        {
+          "id": "21afa5f0f80ac9f246ae711219b12de2e0da1dadf7ec6b3f6fd3e76d00591a5f:175d49a50b0f651574a1f4a9b398cb454d785df8837e31861bb6486ad478cf2c",
+          "content_hash": "175d49a50b0f651574a1f4a9b398cb454d785df8837e31861bb6486ad478cf2c",
+          "captured_at": "2026-12-22T19:01:09.096Z",
+          "status": "text",
+          "text": "新华社北京10月28日电（记者 古一平）农业农村部近期印发《全国农产品品质提升“十五五”规划》，规划部署加强高质量标准引领、推进绿色生产转型、增加优质农产品供给、严格质量安全监管、强化科技赋能、强化国际合作与交流等重点任务，让人民群众吃得安全放心、营养健康。\n\n规划提出，到2030年，我国农业高质量发展标准体系更加健全，农产品标准化、绿色化生产能力明显提高，以市场需求为导向的品质评价和质量分级制度基本建立，全链条质量管理体系和监管机制更加完善，绿色优质农产品供给水平显著提升。全国农产品质量安全例行监测合格率稳定在98%以上，绿色、有机、名特优新和地理标志农产品总数达到13万个。\n\n围绕上述目标，规划明确一系列具体措施，包括实施农业标准化提升计划，强化标准引领作用；推进受污染耕地安全利用与严格管控；构建绿色优质农产品多元化供给体系，持续扩大绿色、有机、名特优新和地理标志农产品生产规模，加快发展绿色优质畜禽、水产品和精深加工农产品；健全国家农产品质量安全风险评估体系等。",
+          "paragraphs": [
+            "新华社北京10月28日电（记者 古一平）农业农村部近期印发《全国农产品品质提升“十五五”规划》，规划部署加强高质量标准引领、推进绿色生产转型、增加优质农产品供给、严格质量安全监管、强化科技赋能、强化国际合作与交流等重点任务，让人民群众吃得安全放心、营养健康。",
+            "规划提出，到2030年，我国农业高质量发展标准体系更加健全，农产品标准化、绿色化生产能力明显提高，以市场需求为导向的品质评价和质量分级制度基本建立，全链条质量管理体系和监管机制更加完善，绿色优质农产品供给水平显著提升。全国农产品质量安全例行监测合格率稳定在98%以上，绿色、有机、名特优新和地理标志农产品总数达到13万个。",
+            "围绕上述目标，规划明确一系列具体措施，包括实施农业标准化提升计划，强化标准引领作用；推进受污染耕地安全利用与严格管控；构建绿色优质农产品多元化供给体系，持续扩大绿色、有机、名特优新和地理标志农产品生产规模，加快发展绿色优质畜禽、水产品和精深加工农产品；健全国家农产品质量安全风险评估体系等。"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "21afa5f0f80ac9f246ae711219b12de2e0da1dadf7ec6b3f6fd3e76d00591a5f:175d49a50b0f651574a1f4a9b398cb454d785df8837e31861bb6486ad478cf2c",
+      "latest_captured_at": "2026-12-22T19:01:09.096Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-22T19:01:09.096Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "81622ad17434c71e54d7623a35039ca33fdb98ffce69af08753191838f78c19d": {
+      "article_id": "81622ad17434c71e54d7623a35039ca33fdb98ffce69af08753191838f78c19d",
+      "source_id": "mofcom",
+      "source_url": "https://www.mofcom.gov.cn/xwfb/rcxwfb/art/2026/art_3474b02cab214c10b4a4fe49892b89da.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-22T19:01:09.100Z",
+        "status": "unavailable",
+        "message": "robots.txt 禁止采集该路径"
+      },
+      "reference_links": []
+    },
+    "db148ce61883c71ae0996e8045932704178097d081f38f1a0727aa7100b59a87": {
+      "article_id": "db148ce61883c71ae0996e8045932704178097d081f38f1a0727aa7100b59a87",
+      "source_id": "mofcom",
+      "source_url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_1396cc6581da478ebc9f3ee08b72a96b.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-22T19:01:09.103Z",
+        "status": "unavailable",
+        "message": "robots.txt 禁止采集该路径"
       },
       "reference_links": []
     }
