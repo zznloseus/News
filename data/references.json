@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:29:27.777Z",
+  "generated_at": "2026-12-23T19:52:57.667Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -200,7 +200,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-07T07:27:42.015Z"
+      "checked_at": "2026-12-23T19:52:57.667Z"
     },
     "65fe25e5ea55b5aa795dcf9bfc427a17691863fc9a48a063b081443f4379554e": {
       "title": "关于开展 202 6 年湖南省通信专业技术人员初级和中级职业水平考试的通知",
@@ -264,7 +264,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-07T07:27:42.015Z"
+      "checked_at": "2026-12-23T19:52:57.667Z"
     },
     "668c2a3cff3a424a15860b869f17144427ef346c2e9dd4c3d15e37706d9b8035": {
       "title": "省政府关于印发江苏省深化零基预算改革方案的通知",
@@ -1228,7 +1228,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-07T07:27:42.015Z"
+      "checked_at": "2026-12-23T19:52:57.667Z"
     },
     "21815b957faad18f39284cf10fa8000e671376503aef8bc056be1efc42f0c65d": {
       "title": "电网调度管理条例",
@@ -2168,7 +2168,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-07T07:27:42.015Z"
+      "checked_at": "2026-12-23T19:52:57.667Z"
     },
     "0df48d56180ab9ce30e36a2dc5598876606a5d101a3c3e58b86e328c91659b45": {
       "title": "文化和旅游发展“十五五”规划",
