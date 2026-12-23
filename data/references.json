@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T05:36:44.780Z",
+  "generated_at": "2026-12-23T13:29:27.777Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -248,7 +248,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T23:10:05.057Z"
+      "checked_at": "2026-12-23T13:29:27.777Z"
     },
     "664c047564878f828daa5ddda20811d29c8f61e7f6e66f7233ac97568f48379b": {
       "title": "内蒙古自治区党委 自治区人民政府关于贯彻落实<教育强国建设规划纲要(2024—2035年)>加快建设教育强区的意见",
@@ -1164,7 +1164,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T23:10:05.057Z"
+      "checked_at": "2026-12-23T13:29:27.777Z"
     },
     "5194ee24ed6aa0f14bf94a9f6e6a2dddf450d687f691a872c29c4ed73d9eb64f": {
       "title": "人力资源社会保障部办公厅关于做好2025年中央企业工资分配情况备案和信息披露工作的通知",
@@ -1180,7 +1180,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T23:10:05.057Z"
+      "checked_at": "2026-12-23T13:29:27.777Z"
     },
     "a3c58475713cacf36acef792577260089869b95ec9d0c896556ea32c0778a313": {
       "title": "油气管网设施公平开放信息公开与报送办法",
@@ -1425,6 +1425,12 @@
           "excerpt": "根据《云南省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
         },
         {
+          "article_id": "cdcc8d893bdcc371e1dab50b58a6d10476a88dfda882755e6770dce88f75c319",
+          "version_id": "cdcc8d893bdcc371e1dab50b58a6d10476a88dfda882755e6770dce88f75c319:75a3134321d3b584b4d1f7c60a8543fc3db1363046837fda12af7f9e8ae8740a",
+          "source_url": "https://www.yn.gov.cn/zwgk/zcwj/zxwj/202612/t20261210_4397902.html",
+          "excerpt": "按照国家关于发展养老服务、健全基本养老服务体系有关部署要求，依据《民政事业发展“十五五”规划》和《云南省国民经济和社会发展第十五个五年规划纲要》，编制本规划。"
+        },
+        {
           "article_id": "e4bc807e23ee956a7003cf408dba0322d9432576dee187bc9ee88a14b6224c8c",
           "version_id": "e4bc807e23ee956a7003cf408dba0322d9432576dee187bc9ee88a14b6224c8c:9849cf237844acd5e6e631bdbadb4a812fc5a01558a81c03406d11e6411e003c",
           "source_url": "https://www.yn.gov.cn/zwgk/zcwj/zxwj/202611/t20261103_4380365.html",
@@ -1434,7 +1440,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-06T23:10:05.057Z"
+      "checked_at": "2026-12-23T13:29:27.777Z"
     },
     "4bad4623d7297990bb48f4ceeb7871c3a51a449f5e840ea4c2f73e5136b6a907": {
       "title": "“健康云南2030”规划纲要",
