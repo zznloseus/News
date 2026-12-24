@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T07:14:49.332Z",
+  "generated_at": "2026-12-24T15:36:03.172Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1212,7 +1212,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-08T20:11:14.280Z"
+      "checked_at": "2026-12-24T15:36:03.172Z"
     },
     "0ac32586e67b930c5823164162707d4dc2aa3c5d5c3ae2cb8623880700fe315d": {
       "title": "电力并网运行管理规定",
@@ -2632,7 +2632,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-08T20:11:14.280Z"
+      "checked_at": "2026-12-24T15:36:03.172Z"
     },
     "124a4b85e7e4992a55b8c8a46cb006a11e8290c4ec32ff1874c5b477fc8e5240": {
       "title": "中共北京市委 北京市人民政府关于促进高质量充分就业的实施意见",
@@ -3241,6 +3241,38 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-21T04:57:41.075Z"
+    },
+    "3d715ecedff30da61d2f92effca4a1425772df1ad96e337b2553ab820e10f50a": {
+      "title": "会计人才体系建设实施方案（2026—2030年）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "794143a813ee5aa0be52ed3b1e6c164728b5b65055e444a27b8978602d63aa5b",
+          "version_id": "794143a813ee5aa0be52ed3b1e6c164728b5b65055e444a27b8978602d63aa5b:ede51c975a97b57877d6a4838095157365f827455f5491a7b5b0f71c9ee67c0d",
+          "source_url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm",
+          "excerpt": "为深入实施新时代人才强国战略，落实《会计改革与发展“十五五”规划》（财会〔2026〕13号），推进建设中国特色、国际领先的会计体系，财政部制定了《会计人才体系建设实施方案（2026—2030年）》，现印发给你们，请认真执行。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-24T15:36:03.172Z"
+    },
+    "aa080325997e56ab261c9abf5c566c021c42a9f5d8d5356b89f05e4461ba7cd5": {
+      "title": "会计改革与发展“十五五”规划",
+      "document_no": "财会〔2026〕13号",
+      "citations": [
+        {
+          "article_id": "794143a813ee5aa0be52ed3b1e6c164728b5b65055e444a27b8978602d63aa5b",
+          "version_id": "794143a813ee5aa0be52ed3b1e6c164728b5b65055e444a27b8978602d63aa5b:ede51c975a97b57877d6a4838095157365f827455f5491a7b5b0f71c9ee67c0d",
+          "source_url": "http://kjs.mof.gov.cn/zhengcefabu/202612/t20261223_4007189.htm",
+          "excerpt": "为深入实施新时代人才强国战略，落实《会计改革与发展“十五五”规划》（财会〔2026〕13号），推进建设中国特色、国际领先的会计体系，财政部制定了《会计人才体系建设实施方案（2026—2030年）》，现印发给你们，请认真执行。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-24T15:36:03.172Z"
     }
   }
 }
