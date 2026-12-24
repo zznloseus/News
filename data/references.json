@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T00:06:57.022Z",
+  "generated_at": "2026-12-24T07:14:49.332Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1196,7 +1196,7 @@
       "status": "unresolved",
       "message": "同名官方候选不唯一，版本待核实",
       "resolved_id": null,
-      "checked_at": "2026-12-08T07:31:08.256Z"
+      "checked_at": "2026-12-24T07:14:49.332Z"
     },
     "a9b9203aca30fd9234eff0bd736b3b6585222af3eaaca06e86bcffa9a577cad6": {
       "title": "油气管网设施公平开放监管办法",
@@ -1456,7 +1456,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-08T07:31:08.256Z"
+      "checked_at": "2026-12-24T07:14:49.332Z"
     },
     "ba0ec8e79fac099b703d6134d7ab1f15f85da55ece5c1297722bae3704daed72": {
       "title": "国民健康“十五五”规划",
@@ -2200,7 +2200,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-08T07:31:08.256Z"
+      "checked_at": "2026-12-24T07:14:49.332Z"
     },
     "dfbf42fc5d43fef85ed3fbfaea6821c7e409a42743e94f99638b9f26316d8eb0": {
       "title": "工业固体废物资源综合利用评价管理暂行办法",
@@ -2616,7 +2616,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-08T20:11:14.280Z"
+      "checked_at": "2026-12-24T07:14:49.332Z"
     },
     "6dee6b4d9196582a131d83b33f0da27207087928d3678abb1734db86a01c1920": {
       "title": "关于发布国家重点研发计划“先进生物治疗技术”重点专项2026年度项目申报指南的通知",
