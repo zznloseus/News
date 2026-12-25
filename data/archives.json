@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T17:34:27.531Z",
+  "generated_at": "2026-12-25T22:40:25.828Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -3475,7 +3475,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T21:12:43.610Z",
+        "captured_at": "2026-12-25T22:40:19.401Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
@@ -6422,7 +6422,7 @@
       "latest_captured_at": "2026-10-30T02:01:35.289Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-24T07:14:48.529Z",
+        "captured_at": "2026-12-25T22:40:19.404Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7263,9 +7263,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T07:14:48.532Z",
+        "captured_at": "2026-12-25T22:40:19.407Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "无法确认 robots.txt：fetch failed"
       },
       "reference_links": []
     },
@@ -7278,7 +7278,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T15:35:52.787Z",
+        "captured_at": "2026-12-25T22:40:20.953Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -7293,7 +7293,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T15:35:55.575Z",
+        "captured_at": "2026-12-25T22:40:22.102Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -7308,7 +7308,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T15:35:55.580Z",
+        "captured_at": "2026-12-25T22:40:22.107Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7323,7 +7323,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T15:35:57.465Z",
+        "captured_at": "2026-12-25T22:40:22.941Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -18077,7 +18077,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T15:35:58.447Z",
+        "captured_at": "2026-12-25T22:40:23.752Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -22287,7 +22287,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-24T21:12:43.599Z",
+        "captured_at": "2026-12-25T22:40:19.393Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -26537,6 +26537,51 @@
       "latest_status": null,
       "last_attempt": {
         "captured_at": "2026-12-25T17:34:27.531Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "b2fce9749fff47c82d4b1dbea5edd33641101f7cbc8c90c3b1d59ce2fe54ffdf": {
+      "article_id": "b2fce9749fff47c82d4b1dbea5edd33641101f7cbc8c90c3b1d59ce2fe54ffdf",
+      "source_id": "audit",
+      "source_url": "https://www.audit.gov.cn/n4/n18/c10826941/content.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-25T22:40:23.757Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "bbc82ae5d9e2241a0e84fc90e34810beb9c3d807cea39c57286ade2be3ba6d63": {
+      "article_id": "bbc82ae5d9e2241a0e84fc90e34810beb9c3d807cea39c57286ade2be3ba6d63",
+      "source_id": "beijing",
+      "source_url": "https://www.beijing.gov.cn/zhengce/dfxfg/202411/t20241130_3953369.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-25T22:40:24.192Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "c210e14e2a4ed2dfd0b4ce90967bc633df1f7b87be3fc99a6ddda9381b59a961": {
+      "article_id": "c210e14e2a4ed2dfd0b4ce90967bc633df1f7b87be3fc99a6ddda9381b59a961",
+      "source_id": "mct",
+      "source_url": "https://zwgk.mct.gov.cn/zfxxgkml/zcfg/bmgz/202608/t20260827_966974.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-25T22:40:25.828Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
