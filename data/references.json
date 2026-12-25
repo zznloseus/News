@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T21:12:48.211Z",
+  "generated_at": "2026-12-25T02:19:14.482Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -296,7 +296,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-10T09:19:38.986Z"
+      "checked_at": "2026-12-25T02:19:14.482Z"
     },
     "6c2d9176cba59455f654289c0006045fe3359049692e07841d398232c5b26394": {
       "title": "消耗臭氧层物质管理条例",
@@ -1308,7 +1308,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-09T20:25:21.573Z"
+      "checked_at": "2026-12-25T02:19:14.482Z"
     },
     "c477eb9230f17f781b9e9daa88d43c801b8d49db891b31255cdab01ffc815e21": {
       "title": "中国共产党巡视工作条例",
@@ -1472,7 +1472,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-09T20:25:21.573Z"
+      "checked_at": "2026-12-25T02:19:14.482Z"
     },
     "8a52b2a2cb6962aa518a1030c4590ed5d31e67619524f370ae0f43cda6217e24": {
       "title": "“哈亚雪”沿线区域及部门交通护游保畅协作工作方案",
@@ -2712,7 +2712,7 @@
       "status": "unresolved",
       "message": "候选页面不是可用政策文件",
       "resolved_id": null,
-      "checked_at": "2026-12-09T20:25:21.573Z"
+      "checked_at": "2026-12-25T02:19:14.482Z"
     },
     "7744b198d2fc96bb8fbfdb43cfe1b7453e2e069743e3db3ae028c16b37d87870": {
       "title": "关于组织推荐国家重点研发计划“放射性同位素及药物体系性攻关”重点专项2026年度项目申报指南的通知",
