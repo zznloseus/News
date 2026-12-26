@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T16:09:47.381Z",
+  "generated_at": "2026-12-26T20:44:06.611Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1340,7 +1340,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-14T07:35:45.379Z"
+      "checked_at": "2026-12-26T20:44:06.611Z"
     },
     "53403bf916c07e32121b4a238c0706aebafb5bd350571a15d9d69a3477e4c298": {
       "title": "辽宁省国民经济和社会发展第十五个五年规划纲要",
@@ -1648,7 +1648,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-14T07:35:45.379Z"
+      "checked_at": "2026-12-26T20:44:06.611Z"
     },
     "6696b4b5dc662f02d58715a67432a0f0ffe565f365d7cf9f730d8ad8fa4e9a79": {
       "title": "关于做好全省事业单位高级职称年度评审职数申报与管理的通知",
@@ -1664,7 +1664,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-14T07:35:45.379Z"
+      "checked_at": "2026-12-26T20:44:06.611Z"
     },
     "922a16a37acbfe2ef281fd91b5847ab7070ce22d289d4ecc1f050d9cd7eb9a88": {
       "title": "关于党纪政务处分决定执行工作的实施办法 （试行）",
@@ -2238,7 +2238,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-15T04:49:09.005Z"
+      "checked_at": "2026-12-26T20:44:06.611Z"
     },
     "7f8b40bd94a1cbdbd5850b59a6262691afcbfb9e19cf0166e48765d1552f5174": {
       "title": "江苏省地方志工作条例",
