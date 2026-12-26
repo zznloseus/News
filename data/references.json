@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T02:51:40.900Z",
+  "generated_at": "2026-12-26T09:38:56.245Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -344,7 +344,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T02:41:03.472Z"
+      "checked_at": "2026-12-26T09:38:56.245Z"
     },
     "7d7481ff45b351417327e76709bed0417485167acb4494e71ed8d40bc916e1a4": {
       "title": "交通强国建设纲要",
@@ -1584,7 +1584,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T02:41:03.472Z"
+      "checked_at": "2026-12-26T09:38:56.245Z"
     },
     "c4802dbd16c13c62b3b8bf010b48473a2e6d005d17911848b668b7c97b129762": {
       "title": "天津市国民经济和社会发展第十五个五年规划纲要",
@@ -1632,7 +1632,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T17:17:43.952Z"
+      "checked_at": "2026-12-26T09:38:56.245Z"
     },
     "6201a7b9efc6645335911e60e98519dcae58a571623d8395349ec54d237ae2a6": {
       "title": "中共中央办公厅 国务院办公厅 印发〈关于深化职称制度改革的意见〉的通知",
@@ -2360,7 +2360,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T02:41:03.472Z"
+      "checked_at": "2026-12-26T09:38:56.245Z"
     },
     "bc1708230812c20ed32bfd7f8c1c20e5eeb63dca4071de5eccac95649fca0e47": {
       "title": "地理标志保护和运用“十五五”规划",
