@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T09:38:56.245Z",
+  "generated_at": "2026-12-26T16:09:47.381Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -360,7 +360,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T17:17:43.952Z"
+      "checked_at": "2026-12-26T16:09:47.381Z"
     },
     "8f49c1ac1d5341e644e5c3a04649dcc4c401982ca57aabf33641cb40ca49eb4b": {
       "title": "全国统一电力市场信用评价指引（征求意见稿）",
@@ -376,7 +376,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T17:17:43.952Z"
+      "checked_at": "2026-12-26T16:09:47.381Z"
     },
     "9d4063e58264d65c18c5a95e1c920c0c72c34d4dca5a4292ecd959ddbd5b587a": {
       "title": "地理标志产品保护办法",
@@ -1600,7 +1600,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-13T17:17:43.952Z"
+      "checked_at": "2026-12-26T16:09:47.381Z"
     },
     "010f2d040f5226248f54618dfa49c714569d4f05677b1750ee67330e2fabbdba": {
       "title": "关于印发 湖南省 通信工程专业高级工程师 职称申报评价办法（ 试行 ） > 的通知",
@@ -1723,12 +1723,18 @@
           "version_id": "1244ddbde2307d6e4d6057c95037b4340d8d8b0c65d8089cb04279c1c78e3707:f8081c4d69422d463f735a124e370b056039929e1478c3eed38e1421e0e1f80b",
           "source_url": "https://www.hlj.gov.cn/hlj/c108376/202611/c00_31992538.shtml",
           "excerpt": "为加快建设教育强省、更好服务支撑教育强国建设，根据国务院《教育发展“十五五”规划》和《中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议》、《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        },
+        {
+          "article_id": "956286070d9fd2384677658d0b04d0a555166ab810b5c4b6314201c17c5357f4",
+          "version_id": "956286070d9fd2384677658d0b04d0a555166ab810b5c4b6314201c17c5357f4:5371eaaa02357d6e2e9c47141aa681295efefdfcefad66171e40f5017ea5e398",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32004426.shtml",
+          "excerpt": "城市是现代化建设的重要载体、人民幸福生活的重要空间。为贯彻落实党中央、国务院关于高质量推进城市更新的决策部署，根据国务院《城市更新 “十五五”规划》和《中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议》、《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
         }
       ],
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-14T07:35:45.379Z"
+      "checked_at": "2026-12-26T16:09:47.381Z"
     },
     "a5cc0131428f12e0ed364be23b8912ba7d19870529e300036d50f78ea4bd5198": {
       "title": "黑龙江省国民经济和社会发展第十五个五年规划纲要",
