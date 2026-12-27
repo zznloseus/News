@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T00:29:39.815Z",
+  "generated_at": "2026-12-27T06:58:47.129Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -436,7 +436,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-16T00:59:53.094Z"
+      "checked_at": "2026-12-27T06:58:47.129Z"
     },
     "ab9f3aae61a242288670469a8e924e3f64f9c5921178edde70710ef63ea725cf": {
       "title": "碳达峰碳中和综合评价考核办法",
@@ -1696,7 +1696,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-15T04:49:09.005Z"
+      "checked_at": "2026-12-27T06:58:47.129Z"
     },
     "fefca32625290f5f1c89ccc11430411df6028b3048c87394fe1bfde87ff972bb": {
       "title": "湖南省职称评审监管实施办法",
@@ -1747,16 +1747,34 @@
           "excerpt": "为加快建设教育强省、更好服务支撑教育强国建设，根据国务院《教育发展“十五五”规划》和《中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议》、《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
         },
         {
+          "article_id": "2b95a71ec2adfc2ef9ea8ebb48c88733a1064d2d5708f6518ef3a4b25083cc48",
+          "version_id": "2b95a71ec2adfc2ef9ea8ebb48c88733a1064d2d5708f6518ef3a4b25083cc48:ecd68d61663d7a8e9334109e38aa5c8c1265c5e36351adc6c1c221b2fc16620f",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32006505.shtml",
+          "excerpt": "为深入贯彻落实党中央、国务院关于知识产权工作的决策部 署，推动知识产权事业高质量发展，持续加强知识产权保护和运 用，加快建设知识产权强省，根据国务院《知识产权保护和运用 “十五五”规划》和《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        },
+        {
+          "article_id": "956286070d9fd2384677658d0b04d0a555166ab810b5c4b6314201c17c5357f4",
+          "version_id": "956286070d9fd2384677658d0b04d0a555166ab810b5c4b6314201c17c5357f4:5371eaaa02357d6e2e9c47141aa681295efefdfcefad66171e40f5017ea5e398",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32004426.shtml",
+          "excerpt": "城市是现代化建设的重要载体、人民幸福生活的重要空间。为贯彻落实党中央、国务院关于高质量推进城市更新的决策部署，根据国务院《城市更新 “十五五”规划》和《中共黑龙江省委关于制定国民经济和社会发展第十五个五年规划的建议》、《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        },
+        {
           "article_id": "a3e5ae66e6c1c1fbac26046249e607a9cf5449faafe079dbc7442b6a691f6b72",
           "version_id": "a3e5ae66e6c1c1fbac26046249e607a9cf5449faafe079dbc7442b6a691f6b72:0de929c0cf0c3a3f0975f6ba14e7eafddb85012ff0c773705cf9cbb8e6993c4f",
           "source_url": "https://www.hlj.gov.cn/hlj/c108376/202609/c00_31977910.shtml",
           "excerpt": "为扎实做好安全生产、防灾减灾救灾等工作，根据 国务院 《现代化应急体系建设 “ 十五五 ” 规划》 和 《黑龙江省国民经济和社会发展第十五个五年规划纲要》等，制定本规划。"
+        },
+        {
+          "article_id": "d5398f30f0a66057fc6e62b84d54be2425cfd52e9412bf58af5e98a81cf51c1a",
+          "version_id": "d5398f30f0a66057fc6e62b84d54be2425cfd52e9412bf58af5e98a81cf51c1a:a98ab603a2552bf8e43aafe397ae242e339961a1bf9f1d839c29b4f7d8fb9950",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32004528.shtml",
+          "excerpt": "为深入实施就业优先战略、促进高质量充分就业，根据国务院《实施就业优先战略 “ 十五五 ” 规划》和《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
         }
       ],
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-16T00:59:53.094Z"
+      "checked_at": "2026-12-27T06:58:47.129Z"
     },
     "da7a8a5dc1baaba122fed04c70356fbedf631b7b24303aff1c11baeb4cd45df9": {
       "title": "教育发展“十五五”规划",
@@ -2782,7 +2800,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-16T00:59:53.094Z"
+      "checked_at": "2026-12-27T06:58:47.129Z"
     },
     "24d536957ecfe9a8f8fd9c03e613ca627f90ebbc1b9e215fd5a513eef173b254": {
       "title": "关于发布国家重点研发计划“资源循环利用”重点专项2026年度公开竞争项目申报指南的通知",
