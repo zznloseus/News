@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-26T20:44:06.132Z",
+  "generated_at": "2026-12-27T00:29:39.481Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -3475,7 +3475,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-25T22:40:19.401Z",
+        "captured_at": "2026-12-27T00:29:36.782Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
@@ -6422,7 +6422,7 @@
       "latest_captured_at": "2026-10-30T02:01:35.289Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-25T22:40:19.404Z",
+        "captured_at": "2026-12-27T00:29:37.708Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7248,7 +7248,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-25T17:34:26.613Z",
+        "captured_at": "2026-12-27T00:29:37.704Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -7263,7 +7263,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-25T22:40:19.407Z",
+        "captured_at": "2026-12-27T00:29:37.711Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：fetch failed"
       },
@@ -18349,10 +18349,10 @@
         }
       ],
       "latest_version_id": "62c9a56af16fb9b8ba95da0970893970359d49d738ff4534d39d099dc3bb1cee:250f0724769a6ac1c1a50f1836c8354c40b047cb467387c12dc08afe1140fc0e",
-      "latest_captured_at": "2026-11-26T23:39:27.085Z",
+      "latest_captured_at": "2026-12-27T00:29:35.747Z",
       "latest_status": "partial",
       "last_attempt": {
-        "captured_at": "2026-11-26T23:39:27.085Z",
+        "captured_at": "2026-12-27T00:29:35.747Z",
         "status": "partial",
         "message": "正文部分留存；可能含分页、附件或截断"
       },
@@ -18387,10 +18387,10 @@
         }
       ],
       "latest_version_id": "ae4418574eeccdb0c31a5e4e4936862cb6c002f487db9e942f2ef7ba8b760996:250f0724769a6ac1c1a50f1836c8354c40b047cb467387c12dc08afe1140fc0e",
-      "latest_captured_at": "2026-11-26T23:39:28.391Z",
+      "latest_captured_at": "2026-12-27T00:29:36.777Z",
       "latest_status": "partial",
       "last_attempt": {
-        "captured_at": "2026-11-26T23:39:28.391Z",
+        "captured_at": "2026-12-27T00:29:36.777Z",
         "status": "partial",
         "message": "正文部分留存；可能含分页、附件或截断"
       },
@@ -18429,10 +18429,10 @@
         }
       ],
       "latest_version_id": "96e2b6eb1170760932be9be8994443e0d246f2711d89d616a44b7fc2440cec20:573ea2c5b8c87b850f35c5c606eee696103275e8e708a51c2e53e07b5ace59c8",
-      "latest_captured_at": "2026-11-26T23:39:29.355Z",
+      "latest_captured_at": "2026-12-27T00:29:37.435Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-11-26T23:39:29.355Z",
+        "captured_at": "2026-12-27T00:29:37.435Z",
         "status": "text",
         "message": "已提取正文文字；不含图片和附件"
       },
@@ -18513,10 +18513,10 @@
         }
       ],
       "latest_version_id": "e3ca4d93056824b44d4198031e36761c8c9c9586c047877c1fc08ac121cfe39b:7c344f07d5866dc1e2b55203471ba9b3a71af05b38ef93e56c9e57e468a67e44",
-      "latest_captured_at": "2026-11-26T23:39:29.642Z",
+      "latest_captured_at": "2026-12-27T00:29:37.700Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-11-26T23:39:29.642Z",
+        "captured_at": "2026-12-27T00:29:37.700Z",
         "status": "text",
         "message": "已提取正文文字；不含图片和附件"
       },
@@ -22287,7 +22287,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-25T22:40:19.393Z",
+        "captured_at": "2026-12-27T00:29:34.869Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -26889,6 +26889,79 @@
         "captured_at": "2026-12-26T20:44:06.132Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "9fb2967d441cec1c5e6abf0799150d7fd99af5a55afbafc3ceb4f9faa50c9536": {
+      "article_id": "9fb2967d441cec1c5e6abf0799150d7fd99af5a55afbafc3ceb4f9faa50c9536",
+      "source_id": "heilongjiang",
+      "source_url": "https://www.hlj.gov.cn/hlj/c111110/202611/c00_31990275.shtml",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-27T00:29:38.740Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "314daa4f4961fd03733bf33a2e8cb9890c32e0dcbacc4573a956c352e18a8d71": {
+      "article_id": "314daa4f4961fd03733bf33a2e8cb9890c32e0dcbacc4573a956c352e18a8d71",
+      "source_id": "guangdong",
+      "source_url": "https://www.gd.gov.cn/gdywdt/ttxw/content/post_4973612.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-27T00:29:38.746Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：fetch failed"
+      },
+      "reference_links": []
+    },
+    "3e98b37ef8d2d5f398a1f081a943018f5b3bf3517df3a45720304576489d61bc": {
+      "article_id": "3e98b37ef8d2d5f398a1f081a943018f5b3bf3517df3a45720304576489d61bc",
+      "source_id": "nea",
+      "source_url": "https://www.nea.gov.cn/20260810/78279aaa5a884a5fbdcf771fccbdf417/c.html",
+      "versions": [
+        {
+          "id": "3e98b37ef8d2d5f398a1f081a943018f5b3bf3517df3a45720304576489d61bc:fcfe6f5b76a6c52383e046a865326f003b5526b521abbe2a2660c962f729b415",
+          "content_hash": "fcfe6f5b76a6c52383e046a865326f003b5526b521abbe2a2660c962f729b415",
+          "captured_at": "2026-12-27T00:29:39.481Z",
+          "status": "text",
+          "text": "目录项的基本信息\n\n公开事项名称: 国家发展改革委 国家能源局关于印发《煤炭工业发展“十五五”规划》的通知\n\n索引号: 000019705/2026-000133 主办单位: 国家发展改革委\n\n制发日期: 2026-07-06\n\n国家发展改革委 国家能源局关于印发\n\n《煤炭工业发展“十五五”规划》的通知\n\n发改能源〔2026〕979号\n\n各省、自治区、直辖市、新疆生产建设兵团发展改革委、能源局、煤炭行业管理部门，有关中央企业：\n\n为深入贯彻党的二十届四中全会精神，充分发挥煤炭在能源供应体系中的基础保障和系统调节作用，加快推进煤炭高质量发展，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》和《新型能源体系建设“十五五”规划》，我们研究制定了《煤炭工业发展“十五五”规划》，现印发给你们，请认真贯彻执行。\n\n国家发展改革委\n\n国 家 能 源 局\n\n2026年7月6日\n\n（本文有删减）\n\n附： 国家发展改革委 国家能源局有关负责同志就《煤炭工业发展“十五五”规划》答记者问",
+          "paragraphs": [
+            "目录项的基本信息",
+            "公开事项名称: 国家发展改革委 国家能源局关于印发《煤炭工业发展“十五五”规划》的通知",
+            "索引号: 000019705/2026-000133 主办单位: 国家发展改革委",
+            "制发日期: 2026-07-06",
+            "国家发展改革委 国家能源局关于印发",
+            "《煤炭工业发展“十五五”规划》的通知",
+            "发改能源〔2026〕979号",
+            "各省、自治区、直辖市、新疆生产建设兵团发展改革委、能源局、煤炭行业管理部门，有关中央企业：",
+            "为深入贯彻党的二十届四中全会精神，充分发挥煤炭在能源供应体系中的基础保障和系统调节作用，加快推进煤炭高质量发展，根据《中华人民共和国国民经济和社会发展第十五个五年规划纲要》和《新型能源体系建设“十五五”规划》，我们研究制定了《煤炭工业发展“十五五”规划》，现印发给你们，请认真贯彻执行。",
+            "国家发展改革委",
+            "国 家 能 源 局",
+            "2026年7月6日",
+            "（本文有删减）",
+            "附： 国家发展改革委 国家能源局有关负责同志就《煤炭工业发展“十五五”规划》答记者问"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "3e98b37ef8d2d5f398a1f081a943018f5b3bf3517df3a45720304576489d61bc:fcfe6f5b76a6c52383e046a865326f003b5526b521abbe2a2660c962f729b415",
+      "latest_captured_at": "2026-12-27T00:29:39.481Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-27T00:29:39.481Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
       },
       "reference_links": []
     }
