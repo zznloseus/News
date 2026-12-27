@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T14:25:45.527Z",
+  "generated_at": "2026-12-27T19:32:52.569Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1796,7 +1796,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-16T12:15:46.742Z"
+      "checked_at": "2026-12-27T19:32:52.569Z"
     },
     "648165d497b08396a8acaa067bcd9612e5fd7f54e07f17a1c393e8934489137f": {
       "title": "商标审查审理指南（征求意见稿）",
@@ -2816,7 +2816,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-16T21:37:37.989Z"
+      "checked_at": "2026-12-27T19:32:52.569Z"
     },
     "3b4c6efbe809ca3032cb9a79c14334f6276abb3959d20d55183ba7a81fcc3624": {
       "title": "关于发布“高可信区块链网络”重点专项2026年度项目申报指南的通知",
@@ -2832,7 +2832,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-16T21:37:37.989Z"
+      "checked_at": "2026-12-27T19:32:52.569Z"
     },
     "55462bff73cd650e0382a58981322fa687032d0bd289e3899bb8de9521fb33c5": {
       "title": "北京市改革完善耕地占补平衡管理实施细则",
@@ -3361,6 +3361,22 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-27T00:29:39.815Z"
+    },
+    "ffcee5d9d187e18250747ffef6afa50ffd179d95bed6356ee228d37fda060b3d": {
+      "title": "抵税财物拍卖、变卖办法（征求意见稿）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "dd2ccab914f62711a539d4a6c8762ca90cc0cc987f84a335981fada29a99711e",
+          "version_id": "dd2ccab914f62711a539d4a6c8762ca90cc0cc987f84a335981fada29a99711e:aeb73f6f57f0a10230efb576abe9f7d5bab1fb7bc987e797c7bdac82da296ed0",
+          "source_url": "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5253240/content.html",
+          "excerpt": "为保障国家税收利益、保护纳税人等行政相对人合法权益，进一步规范税收强制执行中抵税财物的拍卖、变卖行为，税务总局在深入调研、广泛听取意见建议基础上，研究形成《抵税财物拍卖、变卖办法（征求意见稿）》，现向社会公开征求意见。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-27T19:32:52.569Z"
     }
   }
 }
