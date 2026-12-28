@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T05:43:42.895Z",
+  "generated_at": "2026-12-28T16:02:48.006Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -3393,6 +3393,70 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-28T05:43:42.895Z"
+    },
+    "693954a0a55ab5a74a617dd598e6082e633fdc2e9c795a203837e83724d2887b": {
+      "title": "辽宁省 “人工智能+” 信息通信业高质量发展实施方案（2026—2028年）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "b259462780977096cb1ae1ae5c7d38e0f55025e47ecd3f08c9dada5cbcf38eea",
+          "version_id": "b259462780977096cb1ae1ae5c7d38e0f55025e47ecd3f08c9dada5cbcf38eea:fd9c9a33b838764298f29f5627032f90027dae3cffd4d94ca7d5e86843437ce5",
+          "source_url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_e22483b253ea4d4bb483eddc940c45ec.html",
+          "excerpt": "近日，为落实工业和信息化部《“人工智能+信息通信”创新发展实施意见（2026—2028年）》部署要求，辽宁省通信管理局印发《辽宁省 “人工智能+” 信息通信业高质量发展实施方案（2026—2028年）》（以下简称《方案》），推动人工智能与信息通信深度融合，服务数字辽宁、智造强省建设。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-28T16:02:48.006Z"
+    },
+    "78af2fdbeae24cdee4a9b9917a76c7085eba666d5c8b5b7809d2838a58223b83": {
+      "title": "干部教育培训工作条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "a1f512fa407347c72cd4e1c43a0b030595a5142ec77992efb86ef663223e9906",
+          "version_id": "a1f512fa407347c72cd4e1c43a0b030595a5142ec77992efb86ef663223e9906:07773da6ee8464d9a42f53c8fa0ced92dbb3403cd4a3d0bb8bf819214d886eea",
+          "source_url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+          "excerpt": "加大科学素质教育培训力度。 落实《干部教育培训工作条例》、《公务员培训规定》等，围绕科教兴国战略、人才强国战略、创新驱动发展战略等加强履职能力培训。开发前沿科技、新兴技术、新质生产力等相关课程，开展分级分类培训。引导领导干部和公务员强化前沿科技知识和全球科技发展趋势学习，提升对新兴产业和未来产业的认知水平，增强风险防范应对能力。大力开展面向基层领导干部"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-28T16:02:48.006Z"
+    },
+    "8512db4e5a0abe714c4bffc63b7200bbf8cbc220a17d0f1309ffb6c9cc4ae5aa": {
+      "title": "“人工智能+信息通信”创新发展实施意见（2026—2028年）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "b259462780977096cb1ae1ae5c7d38e0f55025e47ecd3f08c9dada5cbcf38eea",
+          "version_id": "b259462780977096cb1ae1ae5c7d38e0f55025e47ecd3f08c9dada5cbcf38eea:fd9c9a33b838764298f29f5627032f90027dae3cffd4d94ca7d5e86843437ce5",
+          "source_url": "https://www.miit.gov.cn/xwfb/gxdt/dfdt/art/2026/art_e22483b253ea4d4bb483eddc940c45ec.html",
+          "excerpt": "近日，为落实工业和信息化部《“人工智能+信息通信”创新发展实施意见（2026—2028年）》部署要求，辽宁省通信管理局印发《辽宁省 “人工智能+” 信息通信业高质量发展实施方案（2026—2028年）》（以下简称《方案》），推动人工智能与信息通信深度融合，服务数字辽宁、智造强省建设。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-28T16:02:48.006Z"
+    },
+    "ac5c8e1d6fb8c54bfa336fb2ca5ac8abad080967004908ff7032feae2c255488": {
+      "title": "全民科学素质行动规划纲要（2021—2035年）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "a1f512fa407347c72cd4e1c43a0b030595a5142ec77992efb86ef663223e9906",
+          "version_id": "a1f512fa407347c72cd4e1c43a0b030595a5142ec77992efb86ef663223e9906:07773da6ee8464d9a42f53c8fa0ced92dbb3403cd4a3d0bb8bf819214d886eea",
+          "source_url": "https://www.gov.cn/zhengce/content/202612/content_7089830.htm",
+          "excerpt": "为实现2030年全民科学素质工作目标，明确“十五五”时期全民科学素质工作重点任务，根据《全民科学素质行动规划纲要（2021—2035年）》，制定本实施方案。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-28T16:02:48.006Z"
     }
   }
 }
