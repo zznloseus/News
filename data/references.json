@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T16:28:07.102Z",
+  "generated_at": "2026-12-29T22:39:55.712Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -468,7 +468,7 @@
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "21736526f5fc17ef0220848936f00cb9d761728f32b8ce4f2e703a98379908f0",
-      "checked_at": "2026-11-29T17:35:34.146Z"
+      "checked_at": "2026-12-29T22:39:55.712Z"
     },
     "bde6d58f87b0c97ac16c4a16038103270869795b8573a5a257a724b2c9f37c1e": {
       "title": "关于增强消费品供需适配性进一步促进消费的实施方案",
@@ -500,7 +500,7 @@
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "95fbcbd584b93f1e73b8ec2a77e44cce4a9b2e2713971d610acaa71fa6673b03",
-      "checked_at": "2026-11-29T17:35:34.146Z"
+      "checked_at": "2026-12-29T22:39:55.712Z"
     },
     "cee4c2e6298fb5a6d5fa2d75d3fc6a1347ec44f95b2e2d67633d58c6707a8824": {
       "title": "中华人民共和国预算法实施条例",
@@ -644,7 +644,7 @@
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "b410951ca418a111408f7c50f3db96b3d24494fb48f664b92d0bd2ebeab7eb1d",
-      "checked_at": "2026-11-29T17:35:34.146Z"
+      "checked_at": "2026-12-29T22:39:55.712Z"
     },
     "5845f9d21f446d6d304acce96d528d694fcf23763163e03203b1c365c5791cb5": {
       "title": "国务院关于修改〈消耗臭氧层物质管理条例〉的决定",
@@ -3489,6 +3489,22 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-29T08:00:25.960Z"
+    },
+    "537327c91a66318f0114f9842bd6ee1532aaaddc14fe8c02a56161da493616ef": {
+      "title": "云南省人民代表大会常务委员会任免地方国家机关工作人员办法",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "3413882fd76802a666eede3467574171c2ccac8818affbe43a08f8be71a0e3ea",
+          "version_id": "3413882fd76802a666eede3467574171c2ccac8818affbe43a08f8be71a0e3ea:4f74c5df024ec90c73e00ef3c52889c98b771c1ee6200e6f2e1fd27ace36e087",
+          "source_url": "https://www.yn.gov.cn/ywdt/ynyw/202611/t20261102_4379139.html",
+          "excerpt": "因工作调整，王予波同志申请辞去省人民政府省长职务。依据《中华人民共和国地方各级人民代表大会和地方各级人民政府组织法》《云南省人民代表大会常务委员会任免地方国家机关工作人员办法》的有关规定，省人大常委会决定接受王予波辞去省人民政府省长职务，报省人民代表大会备案。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-29T22:39:55.712Z"
     }
   }
 }
