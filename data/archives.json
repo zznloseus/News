@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:54:34.762Z",
+  "generated_at": "2026-12-29T08:00:25.569Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -3475,9 +3475,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-28T05:43:34.163Z",
+        "captured_at": "2026-12-29T08:00:22.174Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：HTTP 403"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -3800,9 +3800,9 @@
       "latest_captured_at": "2026-11-28T18:45:49.680Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-11-28T18:45:49.680Z",
-        "status": "text",
-        "message": "已提取正文文字；不含图片和附件"
+        "captured_at": "2026-12-29T08:00:22.184Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -6238,9 +6238,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-27T06:58:40.210Z",
+        "captured_at": "2026-12-29T08:00:22.189Z",
         "status": "unavailable",
-        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -7263,9 +7263,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-27T00:29:37.711Z",
+        "captured_at": "2026-12-29T08:00:22.194Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -7278,9 +7278,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-27T06:58:41.889Z",
+        "captured_at": "2026-12-29T08:00:22.200Z",
         "status": "unavailable",
-        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -7293,7 +7293,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-27T14:25:31.670Z",
+        "captured_at": "2026-12-29T08:00:22.214Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -7308,7 +7308,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-27T14:25:31.675Z",
+        "captured_at": "2026-12-29T08:00:22.218Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -18806,9 +18806,9 @@
       "latest_captured_at": "2026-11-27T07:47:25.576Z",
       "latest_status": "text",
       "last_attempt": {
-        "captured_at": "2026-12-27T14:25:31.663Z",
+        "captured_at": "2026-12-29T08:00:22.208Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -22287,9 +22287,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-28T05:43:34.153Z",
+        "captured_at": "2026-12-29T08:00:22.164Z",
         "status": "unavailable",
-        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
       "reference_links": []
     },
@@ -28256,6 +28256,109 @@
         "captured_at": "2026-12-29T00:54:34.762Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "462d413be60b25ec48477bc4dde05f007a83d4af98d4ab8bc0842ccd922b71e8": {
+      "article_id": "462d413be60b25ec48477bc4dde05f007a83d4af98d4ab8bc0842ccd922b71e8",
+      "source_id": "mofcom",
+      "source_url": "https://aqygzj.mofcom.gov.cn/zhxx/art/2026/art_426eb88f2a27400694987f4d8e078473.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-29T08:00:23.070Z",
+        "status": "unavailable",
+        "message": "无法确认 robots.txt：fetch failed"
+      },
+      "reference_links": []
+    },
+    "4b6fd5a7d8834f3e9fa3bb1f420fb7a01c178c0671ab3434fb6ee8dee6b9d7df": {
+      "article_id": "4b6fd5a7d8834f3e9fa3bb1f420fb7a01c178c0671ab3434fb6ee8dee6b9d7df",
+      "source_id": "mofcom",
+      "source_url": "https://ozs.mofcom.gov.cn/tzgg/art/2026/art_ec7de2dabfb645719509ec5525c6d3df.html",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2026-12-29T08:00:24.839Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93": {
+      "article_id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93",
+      "source_id": "hljca",
+      "source_url": "https://hljca.miit.gov.cn/bsfw/gsgg/art/2026/art_07424d96bfd541ecb8472c4edabf7cb3.html",
+      "versions": [
+        {
+          "id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93:ecd085ebb7758300d49bb7679797f33b94f41a85bbc3e25ef066f0421f1ba345",
+          "content_hash": "ecd085ebb7758300d49bb7679797f33b94f41a85bbc3e25ef066f0421f1ba345",
+          "captured_at": "2026-12-29T08:00:25.569Z",
+          "status": "text",
+          "text": "各通信工程施工企业及相关单位:\n\n根据工信部《通信工程施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产考核管理规定》（工信部通信〔2016〕255号，以下简称《规定》）要求，为做好我省通信施工企业主要负责人、项目负责人和专职安全生产管理人员（以下简称“安管人员”）的安全生产管理工作，我局决定组织开展安全生产知识和继续教育考核工作，现将有关事项通知如下：\n\n一、申报事项\n\n（一）以企业为单位统一申报，暂不接受个人申报。\n\n（二）申报时间：2026年11月5日至11月20日。\n\n（三）申请人应当具备下列基本条件：\n\n1．具有完全民事行为能力，年龄在60岁以内（企业主要负责人除外），身体健康。\n\n2．与企业有正式劳动关系。\n\n3．申请人的学历、职称和工作经历应分别满足以下要求：\n\n(1)企业主要负责人：应具有大专及以上学历或中级及以上技术职称，且具有3年及以上从事通信工程建设的工作经历（企业法定代表人除外）；\n\n(2)项目负责人：应具有大专及以上学历或中级及以上技术职称，且具有3年及以上从事通信工程建设的工作经历；\n\n(3)专职安全生产管理人员：应具有中专（含高中、中技、职高）及以上学历或初级及以上技术职称，且具有2年及以上从事通信工程建设的工作经历；\n\n(4)掌握相应的安全生产知识和具备相应的管理能力，并经企业年度安全生产教育培训合格；\n\n(5)在申请考核之日前1年内，申请人没有在一般及以上等级安全责任事故中负有责任的记录。\n\n（四）申报人员的类别必须严格按照《规定》第三条要求进行申报。\n\n二、考核事项\n\n（一）考试时间：2026年11月27日，具体时间另行通知。\n\n（二）考试内容：包括安全生产法律法规、安全管理和安全技术等内容。\n\n（三）考试方式：均为60分合格制，满分100分，考试时长为安全生产知识考核（闭卷，线下）120分钟，继续教育考核（开卷、线上）90分钟。\n\n（四）注意事项：\n\n1.安全生产知识考核：需准备近期免冠彩色一寸照片1张，考试当日粘贴于本人准考证上（准考证模板附件五），进入考场时须持有准考证、身份证，各考生需自备黑色碳素笔、2B铅笔和橡皮。\n\n2.继续教育考核：采取线上方式，必须具备以下要求：\n\n（1）电脑1台；\n\n（2）电脑必须配备可使用的摄像头；\n\n（3）不可使用苹果（IOS系统）电脑；\n\n（4）必须使用谷歌或火狐浏览器；\n\n（5）其他操作方法及相关事项，详见《通信施工企业安全生产“三类人员”线上考核考生账号使用指南》（附件3）。\n\n3.对违反考核管理规定和考场纪律，影响考核公平、公正的考生，我局将严格按照《关于发布 通信施工企业安全生产“三类人员”考核违规认定及处理办法>的通知》（附件4）严肃处理。\n\n4.本次报名及考试不收取任何费用。\n\n三、材料报送\n\n（一）参加考核人员从事通信建设工程的工作经历由报名企业进行初步审核，企业应对报名人员递交材料的真实性负责。\n\n（二）企业统一填写《“安管人员”安全生产知识考核报名表》（附件1）及《“安管人员”继续教育考核报名表》（附件2），并提供报考人员学历证明。\n\n（三）上述材料请以 “安全员考试+企业名称”为标题，于2026年11月20日17:00前发送至电子邮箱guohuannan122@163.com（截止时间后不再接受报名）。\n\n四、联系方式及考核地点\n\n考试报名及咨询电话：13206561073\n\n联系人：郭老师\n\n考核地点：考试地点另行通知\n\n附件1：“安管人员”安全生产知识考核报名表.xlsx &#xa0;\n\n附件2：“安管人员”继续教育考核报名表.xls &#xa0;\n\n附件3：通信施工企业安全生产“三类人员”线上考核考生账号使用指南V2.0.pdf &#xa0;\n\n附件4：关于发布《通信施工企业安全生产“三类人员”考核违规认定及处理办法》的通知.pdf &#xa0;\n\n附件5：安全员考试准考证.pdf &#xa0;\n\n黑龙江省通信管理局&#xa0;\n\n2026年11月3日",
+          "paragraphs": [
+            "各通信工程施工企业及相关单位:",
+            "根据工信部《通信工程施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产考核管理规定》（工信部通信〔2016〕255号，以下简称《规定》）要求，为做好我省通信施工企业主要负责人、项目负责人和专职安全生产管理人员（以下简称“安管人员”）的安全生产管理工作，我局决定组织开展安全生产知识和继续教育考核工作，现将有关事项通知如下：",
+            "一、申报事项",
+            "（一）以企业为单位统一申报，暂不接受个人申报。",
+            "（二）申报时间：2026年11月5日至11月20日。",
+            "（三）申请人应当具备下列基本条件：",
+            "1．具有完全民事行为能力，年龄在60岁以内（企业主要负责人除外），身体健康。",
+            "2．与企业有正式劳动关系。",
+            "3．申请人的学历、职称和工作经历应分别满足以下要求：",
+            "(1)企业主要负责人：应具有大专及以上学历或中级及以上技术职称，且具有3年及以上从事通信工程建设的工作经历（企业法定代表人除外）；",
+            "(2)项目负责人：应具有大专及以上学历或中级及以上技术职称，且具有3年及以上从事通信工程建设的工作经历；",
+            "(3)专职安全生产管理人员：应具有中专（含高中、中技、职高）及以上学历或初级及以上技术职称，且具有2年及以上从事通信工程建设的工作经历；",
+            "(4)掌握相应的安全生产知识和具备相应的管理能力，并经企业年度安全生产教育培训合格；",
+            "(5)在申请考核之日前1年内，申请人没有在一般及以上等级安全责任事故中负有责任的记录。",
+            "（四）申报人员的类别必须严格按照《规定》第三条要求进行申报。",
+            "二、考核事项",
+            "（一）考试时间：2026年11月27日，具体时间另行通知。",
+            "（二）考试内容：包括安全生产法律法规、安全管理和安全技术等内容。",
+            "（三）考试方式：均为60分合格制，满分100分，考试时长为安全生产知识考核（闭卷，线下）120分钟，继续教育考核（开卷、线上）90分钟。",
+            "（四）注意事项：",
+            "1.安全生产知识考核：需准备近期免冠彩色一寸照片1张，考试当日粘贴于本人准考证上（准考证模板附件五），进入考场时须持有准考证、身份证，各考生需自备黑色碳素笔、2B铅笔和橡皮。",
+            "2.继续教育考核：采取线上方式，必须具备以下要求：",
+            "（1）电脑1台；",
+            "（2）电脑必须配备可使用的摄像头；",
+            "（3）不可使用苹果（IOS系统）电脑；",
+            "（4）必须使用谷歌或火狐浏览器；",
+            "（5）其他操作方法及相关事项，详见《通信施工企业安全生产“三类人员”线上考核考生账号使用指南》（附件3）。",
+            "3.对违反考核管理规定和考场纪律，影响考核公平、公正的考生，我局将严格按照《关于发布 通信施工企业安全生产“三类人员”考核违规认定及处理办法>的通知》（附件4）严肃处理。",
+            "4.本次报名及考试不收取任何费用。",
+            "三、材料报送",
+            "（一）参加考核人员从事通信建设工程的工作经历由报名企业进行初步审核，企业应对报名人员递交材料的真实性负责。",
+            "（二）企业统一填写《“安管人员”安全生产知识考核报名表》（附件1）及《“安管人员”继续教育考核报名表》（附件2），并提供报考人员学历证明。",
+            "（三）上述材料请以 “安全员考试+企业名称”为标题，于2026年11月20日17:00前发送至电子邮箱guohuannan122@163.com（截止时间后不再接受报名）。",
+            "四、联系方式及考核地点",
+            "考试报名及咨询电话：13206561073",
+            "联系人：郭老师",
+            "考核地点：考试地点另行通知",
+            "附件1：“安管人员”安全生产知识考核报名表.xlsx &#xa0;",
+            "附件2：“安管人员”继续教育考核报名表.xls &#xa0;",
+            "附件3：通信施工企业安全生产“三类人员”线上考核考生账号使用指南V2.0.pdf &#xa0;",
+            "附件4：关于发布《通信施工企业安全生产“三类人员”考核违规认定及处理办法》的通知.pdf &#xa0;",
+            "附件5：安全员考试准考证.pdf &#xa0;",
+            "黑龙江省通信管理局&#xa0;",
+            "2026年11月3日"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93:ecd085ebb7758300d49bb7679797f33b94f41a85bbc3e25ef066f0421f1ba345",
+      "latest_captured_at": "2026-12-29T08:00:25.569Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2026-12-29T08:00:25.569Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
       },
       "reference_links": []
     }

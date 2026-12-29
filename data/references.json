@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T00:54:35.105Z",
+  "generated_at": "2026-12-29T08:00:25.960Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -452,7 +452,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-17T16:24:17.748Z"
+      "checked_at": "2026-12-29T08:00:25.960Z"
     },
     "abf226a5a1fe5e4b1fa3bd4d5e32c474a93351b4a3ff2379930ac32cd302d893": {
       "title": "国务院关于印发<教育发展“十五五”规划>的通知",
@@ -580,7 +580,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-17T16:24:17.748Z"
+      "checked_at": "2026-12-29T08:00:25.960Z"
     },
     "1e0ad281ec736ea6edfb5841f6dbffd1ed6c139442e7dc05c317a517323d0f55": {
       "title": "商务部等7部门关于提质增效实施2026年消费品以旧换新政策的通知",
@@ -3457,6 +3457,38 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-28T16:02:48.006Z"
+    },
+    "6d5a60314eca7431e38b161d1e8c554a6010ea4ef2a16a93a9c5c07ab280c195": {
+      "title": "关于发布 通信施工企业安全生产“三类人员”考核违规认定及处理办法>的通知",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93",
+          "version_id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93:ecd085ebb7758300d49bb7679797f33b94f41a85bbc3e25ef066f0421f1ba345",
+          "source_url": "https://hljca.miit.gov.cn/bsfw/gsgg/art/2026/art_07424d96bfd541ecb8472c4edabf7cb3.html",
+          "excerpt": "3.对违反考核管理规定和考场纪律，影响考核公平、公正的考生，我局将严格按照《关于发布 通信施工企业安全生产“三类人员”考核违规认定及处理办法>的通知》（附件4）严肃处理。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-29T08:00:25.960Z"
+    },
+    "802ff60ec267975dfeffe8c13406607f62060403737e56923f041ff125827f39": {
+      "title": "通信工程施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产考核管理规定",
+      "document_no": "工信部通信〔2016〕255号",
+      "citations": [
+        {
+          "article_id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93",
+          "version_id": "a8ac3628518d7320d3674280d5dc50d1c34506cc38529c446f261db284c7ff93:ecd085ebb7758300d49bb7679797f33b94f41a85bbc3e25ef066f0421f1ba345",
+          "source_url": "https://hljca.miit.gov.cn/bsfw/gsgg/art/2026/art_07424d96bfd541ecb8472c4edabf7cb3.html",
+          "excerpt": "根据工信部《通信工程施工企业主要负责人、项目负责人和专职安全生产管理人员安全生产考核管理规定》（工信部通信〔2016〕255号，以下简称《规定》）要求，为做好我省通信施工企业主要负责人、项目负责人和专职安全生产管理人员（以下简称“安管人员”）的安全生产管理工作，我局决定组织开展安全生产知识和继续教育考核工作，现将有关事项通知如下："
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-29T08:00:25.960Z"
     }
   }
 }
