@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T22:39:55.712Z",
+  "generated_at": "2026-12-30T03:23:00.958Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -516,7 +516,7 @@
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "b01589b2f751bde009da9cf5dbea9fd57aa9102b1732c8d46aa352ccb2b4ec80",
-      "checked_at": "2026-11-29T17:35:34.146Z"
+      "checked_at": "2026-12-30T03:23:00.958Z"
     },
     "d2a13b5c374c94bf04442f014eafc39493f3c85bdfe9867330833e86f4b4d14f": {
       "title": "国家地理标志产品保护示范区建设管理办法（试行）",
@@ -666,7 +666,7 @@
       "status": "resolved",
       "message": "上位文件已收录并已留存",
       "resolved_id": "af1ccef85d8dfca08058c3c232593fe7ccb34648d67df81c8c2a0a3f8137307c",
-      "checked_at": "2026-11-29T23:54:03.744Z"
+      "checked_at": "2026-12-30T03:23:00.958Z"
     },
     "905336cde0b3b8c1b305fc424b9e739de1ef10408ac390bee5bae15b5fc93458": {
       "title": "中华人民共和国国民经济和社会发展第十五个五年规划纲要",
@@ -1876,7 +1876,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-17T21:01:49.717Z"
+      "checked_at": "2026-12-30T03:23:00.958Z"
     },
     "2aa49f437a7510f39f8a18ee96883f51ca6ea234914a216afe6cfb45205f97aa": {
       "title": "工业和信息化部办公厅关于组织开展 2026“ 固源 ” 行动的通知",
@@ -2512,7 +2512,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-17T16:24:17.748Z"
+      "checked_at": "2026-12-30T03:23:00.958Z"
     },
     "1495db3fce99a070594cbe0c5f115def9425bf20cd442e6ba99d68deeadb2ec1": {
       "title": "行政区划管理条例",
