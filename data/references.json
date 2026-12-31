@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T19:18:11.967Z",
+  "generated_at": "2026-12-31T00:57:56.815Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -612,7 +612,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T07:57:28.397Z"
+      "checked_at": "2026-12-31T00:57:56.815Z"
     },
     "4b05d5e441c1c7e948a67167cf7644255c5b862c744c2fb152fcf4c166d57b1b": {
       "title": "教育强国建设规划纲要（2024—2035年）",
@@ -1844,7 +1844,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T07:57:28.397Z"
+      "checked_at": "2026-12-31T00:57:56.815Z"
     },
     "f45aa609223a69ababd3bad6d221d7e23d56339a310729403c6e133c82526253": {
       "title": "集成电路布图设计保护条例",
@@ -1892,7 +1892,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T07:57:28.397Z"
+      "checked_at": "2026-12-31T00:57:56.815Z"
     },
     "35752bd41d66f301dd081373b52590b3ae99bc5f2af2b6b244d91ed988cf9246": {
       "title": "关于开展 2026 年个人信息保护系列专项行动的公告",
@@ -1908,7 +1908,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T14:52:43.537Z"
+      "checked_at": "2026-12-31T00:57:56.815Z"
     },
     "39388bb554f81d817b8e537d3a1c9dd668765ecc1a8b9eb496c65b12c5fe1b54": {
       "title": "公共互联网网络安全威胁监测与处置办法",
