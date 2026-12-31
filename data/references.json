@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T07:52:45.524Z",
+  "generated_at": "2026-12-31T16:12:28.968Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -3553,6 +3553,70 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-31T07:52:45.524Z"
+    },
+    "53e64ee029b6802c98ed4bad08c3c8880a5f23c3a73d6aeb17b3634e1820c86b": {
+      "title": "关于促进综合保税区扩能提质的若干措施",
+      "document_no": "国办函〔2026〕40号",
+      "citations": [
+        {
+          "article_id": "c5a4fca8af42017f319b0044ebbc5009140e1ce2614ed37f6aaa5cfb5d714d47",
+          "version_id": "c5a4fca8af42017f319b0044ebbc5009140e1ce2614ed37f6aaa5cfb5d714d47:6abfeaaf8ca51678359b2dbfadb435d95890cfa07ff0b297bf09918cf38f6c2b",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261231_5031518.html",
+          "excerpt": "为贯彻落实《关于促进综合保税区扩能提质的若干措施》（国办函〔2026〕40号）精神，充分发挥综合保税区的政策优势和经济价值，促进本市综合保税区高质量发展，市商务局、北京海关、市药监局联合制定了《北京市关于促进综合保税区扩能提质的实施方案》，已经市政府同意，现予以印发，请结合实际，认真贯彻落实。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-31T16:12:28.968Z"
+    },
+    "549eba2ff961541719d79100922e43373724cc3975845832279a70e8fc9470a5": {
+      "title": "关于促进综合保税区扩能提质的若干措施",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "c5a4fca8af42017f319b0044ebbc5009140e1ce2614ed37f6aaa5cfb5d714d47",
+          "version_id": "c5a4fca8af42017f319b0044ebbc5009140e1ce2614ed37f6aaa5cfb5d714d47:6abfeaaf8ca51678359b2dbfadb435d95890cfa07ff0b297bf09918cf38f6c2b",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261231_5031518.html",
+          "excerpt": "为深入贯彻《关于促进综合保税区扩能提质的若干措施》精神，充分发挥综合保税区的政策优势和经济价值，推动本市综合保税区更好服务国内国际双循环，深化对外开放和制度创新，促进高质量发展，制定本实施方案。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-31T16:12:28.968Z"
+    },
+    "90e19fe2665d0a86a0b88061dc5bceef89f37c0eb0b0da205ad58f6d97fa2bbc": {
+      "title": "国务院办公厅印发〈关于加快建设分级诊疗体系的若干措施〉的通知",
+      "document_no": "国办发〔2026〕11号",
+      "citations": [
+        {
+          "article_id": "c0656237d97840424d6bc854e77a3a04cc6a1af2d0b8a9f80572ea846b3c37d2",
+          "version_id": "c0656237d97840424d6bc854e77a3a04cc6a1af2d0b8a9f80572ea846b3c37d2:98a78f2c571491bbb4028a19d04966ced431fbd8aa9338aa68014ef6848d8110",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261231_5031071.html",
+          "excerpt": "为全面贯彻党中央、国务院关于深化医药卫生体制改革的决策部署，深入落实《国务院办公厅印发〈关于加快建设分级诊疗体系的若干措施〉的通知》（国办发〔2026〕11号），立足首都资源禀赋，以首善标准加快建设符合北京城市战略定位、契合超大城市特点的分级诊疗体系，让人民群众享有更加公平可及、系统连续、优质高效的卫生健康服务，制定本实施方案。"
+        }
+      ],
+      "status": "resolved",
+      "message": "官方正文标题及引用文号已核验",
+      "resolved_id": "110df29b9084c43c99b6edb1ae332cec8c6c386c30337ade8c340fb790ffe716",
+      "checked_at": "2026-12-31T16:12:28.968Z"
+    },
+    "a0fae3d2f4ec62450905f63a603591d051a5d5048d90287a0ddb0be91a530649": {
+      "title": "北京市关于促进综合保税区扩能提质的实施方案",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "c5a4fca8af42017f319b0044ebbc5009140e1ce2614ed37f6aaa5cfb5d714d47",
+          "version_id": "c5a4fca8af42017f319b0044ebbc5009140e1ce2614ed37f6aaa5cfb5d714d47:6abfeaaf8ca51678359b2dbfadb435d95890cfa07ff0b297bf09918cf38f6c2b",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261231_5031518.html",
+          "excerpt": "为贯彻落实《关于促进综合保税区扩能提质的若干措施》（国办函〔2026〕40号）精神，充分发挥综合保税区的政策优势和经济价值，促进本市综合保税区高质量发展，市商务局、北京海关、市药监局联合制定了《北京市关于促进综合保税区扩能提质的实施方案》，已经市政府同意，现予以印发，请结合实际，认真贯彻落实。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-31T16:12:28.968Z"
     }
   }
 }
