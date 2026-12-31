@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T00:57:56.815Z",
+  "generated_at": "2026-12-31T07:52:45.524Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1924,7 +1924,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T14:52:43.537Z"
+      "checked_at": "2026-12-31T07:52:45.524Z"
     },
     "186a5bd3b71c5d4ee1768e5999e3809de59a25a5aa2a4d58a1fc8f84839abbad": {
       "title": "智能体规范应用与创新发展实施意见",
@@ -3505,6 +3505,54 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-29T22:39:55.712Z"
+    },
+    "86bf3eb854793879cd153a1acb52420eceabd2235b37d8e37f7c9fcf95fe7587": {
+      "title": "电力产品增值税征收管理办法",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "19848f65f53b81d7efba8412da4a5521d5012d68f747d7d51bd356d73c90d5a7",
+          "version_id": "19848f65f53b81d7efba8412da4a5521d5012d68f747d7d51bd356d73c90d5a7:d390c12b7895189ed2d0ddb0cbea24325b0af4f27f1a6833c91d0fbdf89658a2",
+          "source_url": "https://www.chinatax.gov.cn/chinatax/n810356/n810961/c5253288/content.html",
+          "excerpt": "为做好《中华人民共和国增值税法》及《中华人民共和国增值税法实施条例》施行后政策衔接工作，进一步提升电力领域增值税征收管理水平，税务总局对《电力产品增值税征收管理办法》（国家税务总局令第10号公布，第44号修改）进行了修改。现向社会公开征求意见，公众可在2026年12月2日前，通过以下途径和方式提出意见："
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-31T07:52:45.524Z"
+    },
+    "cef001593e95c9d0756c0808bfd1e43b2211811a172af25ecbdee85e24453f65": {
+      "title": "京津冀美丽中国先行区建设行动方案",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "7d772061c41fc3f97a824183fbc39585cf9dbc2c96f7133afdbd425d20806cc8",
+          "version_id": "7d772061c41fc3f97a824183fbc39585cf9dbc2c96f7133afdbd425d20806cc8:330617b67c52ca76a9edd331403af0b520fdd7768f0b7132dba85d4e9d070907",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261231_5031559.html",
+          "excerpt": "落实《京津冀美丽中国先行区建设行动方案》，推动应对气候变化领域区域合作。联合河北雄安新区做好CCER交易服务。协同开展京津冀区域碳足迹核算方法及标准研究。将本市碳普惠应用场景、优秀气候项目等向京津冀区域推广应用。加强区域气候变化监测预警、风险评估、防灾减灾能力建设，落实区域极端气候事件联合预警与应急调度机制，提升京津冀城市群适应气候变化"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-31T07:52:45.524Z"
+    },
+    "f2d1d3cf87cc9c50d4756aec79e3d8e281701b90010c022bed4f6508180c55c9": {
+      "title": "北京市应对气候变化行动方案（2026—2030年）",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "7d772061c41fc3f97a824183fbc39585cf9dbc2c96f7133afdbd425d20806cc8",
+          "version_id": "7d772061c41fc3f97a824183fbc39585cf9dbc2c96f7133afdbd425d20806cc8:330617b67c52ca76a9edd331403af0b520fdd7768f0b7132dba85d4e9d070907",
+          "source_url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/202612/t20261231_5031559.html",
+          "excerpt": "为落实国家积极应对气候变化和碳达峰碳中和战略部署，全面推进美丽北京建设，促进经济社会发展绿色低碳转型，市生态环境局等11部门联合编制了《北京市应对气候变化行动方案（2026—2030年）》，现印发给你们，请认真贯彻落实。"
+        }
+      ],
+      "status": "unresolved",
+      "message": "未找到可验证的官方上位文件",
+      "resolved_id": null,
+      "checked_at": "2026-12-31T07:52:45.524Z"
     }
   }
 }
