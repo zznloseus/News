@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T16:12:28.968Z",
+  "generated_at": "2026-12-31T22:34:32.543Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1956,7 +1956,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T19:37:51.711Z"
+      "checked_at": "2026-12-31T22:34:32.543Z"
     },
     "5219d1e5b3b241c7d76ac29edc9c21370a7c2d58a746f1f2aa86e1cb6eae2b9c": {
       "title": "工业和信息化领域数据安全管理办法（试行）",
@@ -2544,7 +2544,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T19:37:51.711Z"
+      "checked_at": "2026-12-31T22:34:32.543Z"
     },
     "747b136b87f907fab8604e083ac18ce692530a6751ccfca1e672ba2411a6b225": {
       "title": "中央宣传部、司法部关于开展法治宣传教育的第九个五年规划（ 2026 — 2030 年）",
@@ -2944,7 +2944,7 @@
       "status": "unresolved",
       "message": "候选页面不是可用政策文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T14:52:43.537Z"
+      "checked_at": "2026-12-31T22:34:32.543Z"
     },
     "a331b78a68e636c65a7d021b0cf755e809555c3060cb7f1bcfa737054d474674": {
       "title": "国务院办公厅关于推进基本医疗保险省级统筹的指导意见",
@@ -2960,7 +2960,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T14:52:43.537Z"
+      "checked_at": "2026-12-31T22:34:32.543Z"
     },
     "1d606746842926bffd03585339ca115c0645b46d5bfeca69a938f07d8cd7d6bb": {
       "title": "关于发布“十五五”国家重点研发计划“可再生能源”重点专项2026年度项目申报指南的通知",
