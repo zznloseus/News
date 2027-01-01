@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T22:34:32.543Z",
+  "generated_at": "2027-01-01T03:41:10.467Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -1978,7 +1978,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T19:37:51.711Z"
+      "checked_at": "2027-01-01T03:41:10.467Z"
     },
     "7e39cb17c296c2371e6ed4eac386e342373f9988de8e9f75c19cccf7d6e57f8c": {
       "title": "非经营性互联网信息服务备案管理办法",
@@ -2560,7 +2560,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T19:37:51.711Z"
+      "checked_at": "2027-01-01T03:41:10.467Z"
     },
     "15300cdf62058d45d57c7bdb94e9ec5c393b94f795d7d63d14b325fa4fe545fa": {
       "title": "商事调解组织管理办法",
@@ -2976,7 +2976,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-18T23:29:31.157Z"
+      "checked_at": "2027-01-01T03:41:10.467Z"
     },
     "3bb65a4520ee6da4aa72b4f3f7f9e9b0ae90583169b807b07cb103e21a962040": {
       "title": "关于发布国家重点研发计划“前沿卫星互联网”重点专项2026年度公开竞争、定向择优项目申报指南的通知",
@@ -3617,6 +3617,22 @@
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
       "checked_at": "2026-12-31T16:12:28.968Z"
+    },
+    "3839615796270f654c83e95524916d200b3afb5b9f1dfd7b2b41d7f3a52d83c1": {
+      "title": "生态保护补偿条例",
+      "document_no": null,
+      "citations": [
+        {
+          "article_id": "7d61a3ca8a6eb5d83b54e509ac11d1806f271baa58812d5393a0387bdaffb21f",
+          "version_id": "7d61a3ca8a6eb5d83b54e509ac11d1806f271baa58812d5393a0387bdaffb21f:29c66f2fbe1d617b79e1ee1d5081e26c5b1c8f2401657d54cb5e33a55819395b",
+          "source_url": "https://www.fujian.gov.cn/zwgk/zxwj/szfbgtwj/202701/t20270101_7281244.htm",
+          "excerpt": "为深入贯彻落实《生态保护补偿条例》，进一步完善与生态保护贡献相匹配的财政转移支付补偿机制，促进实施区域生态环境质量持续改善，制定如下实施方案。"
+        }
+      ],
+      "status": "resolved",
+      "message": "官方正文标题及引用文号已核验",
+      "resolved_id": "0befd6e445165ff106b5b77c25171ad0853b1183a3c530e6f44643fe8938f5f3",
+      "checked_at": "2027-01-01T03:41:10.467Z"
     }
   }
 }
