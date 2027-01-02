@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-02T08:57:43.365Z",
+  "generated_at": "2027-01-02T16:07:44.062Z",
   "records": {
     "0b7b582dff94629bfc4eebc4ce4265aee021f68db297cefba2302534c208b5b6": {
       "title": "放射性同位素与射线装置安全和防护条例",
@@ -763,6 +763,12 @@
           "excerpt": "为深入贯彻落实党中央、国务院决策部署，健全知识产权公共服务体系，提升公共服务水平，更好支持科技创新和产业升级，根据《知识产权强国建设纲要（2021—2035年）》《知识产权保护和运用“十五五”规划》，提出如下意见。"
         },
         {
+          "article_id": "2b95a71ec2adfc2ef9ea8ebb48c88733a1064d2d5708f6518ef3a4b25083cc48",
+          "version_id": "2b95a71ec2adfc2ef9ea8ebb48c88733a1064d2d5708f6518ef3a4b25083cc48:ecd68d61663d7a8e9334109e38aa5c8c1265c5e36351adc6c1c221b2fc16620f",
+          "source_url": "https://www.hlj.gov.cn/hlj/c108376/202612/c00_32006505.shtml",
+          "excerpt": "为深入贯彻落实党中央、国务院关于知识产权工作的决策部 署，推动知识产权事业高质量发展，持续加强知识产权保护和运 用，加快建设知识产权强省，根据国务院《知识产权保护和运用 “十五五”规划》和《黑龙江省国民经济和社会发展第十五个五年规划纲要》，制定本规划。"
+        },
+        {
           "article_id": "4ad44fa2392e1e0942fd9e226fcd84c699392a885d318e08164ec3fcd2658b14",
           "version_id": "4ad44fa2392e1e0942fd9e226fcd84c699392a885d318e08164ec3fcd2658b14:a69b88b2e5c831dcb66a583b9daec8f92bfc6a3ab152122d9ff388af566b8ee1",
           "source_url": "https://www.cnipa.gov.cn/art/2026/10/14/art_75_208567.html",
@@ -778,7 +784,7 @@
       "status": "unresolved",
       "message": "候选正文标题或文号未通过核验",
       "resolved_id": null,
-      "checked_at": "2026-12-19T19:40:20.873Z"
+      "checked_at": "2027-01-02T16:07:44.062Z"
     },
     "81037d356f8b7623e22d2faafaa637157b3af22cbe4fc1e1db91cc040e4e94e6": {
       "title": "黑龙江省通信管理局 黑龙江省财政厅关于印发〈黑龙江省支持信息通信业加快发展若干措施〉的通知",
@@ -1356,7 +1362,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-19T19:40:20.873Z"
+      "checked_at": "2027-01-02T16:07:44.062Z"
     },
     "a09fe4ccff6f6b70f305825b936f1db25ebbaf2decfa3f4bff5eb1b404f92d9e": {
       "title": "信息通信行业发展“十五五”规划",
@@ -3088,7 +3094,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-19T19:40:20.873Z"
+      "checked_at": "2027-01-02T16:07:44.062Z"
     },
     "02c9c659ed0f91ba092ea8a4789e259205adf7f47ac1772c31f94413791cddd5": {
       "title": "“十五五”新型储能实施方案",
@@ -3104,7 +3110,7 @@
       "status": "unresolved",
       "message": "未找到可验证的官方上位文件",
       "resolved_id": null,
-      "checked_at": "2026-12-19T22:54:39.108Z"
+      "checked_at": "2027-01-02T16:07:44.062Z"
     },
     "0ca9486d8a6a8550436792a337d44db70f1cc660731ab5fa8dd47642cc8d3340": {
       "title": "企业投资项目核准和备案管理条例",
