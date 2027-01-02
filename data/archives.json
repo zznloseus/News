@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T20:45:51.219Z",
+  "generated_at": "2027-01-02T01:53:51.442Z",
   "records": {
     "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99": {
       "article_id": "0076e93e36f3574e56f0a1bbae42d602e300170c3c34e2b1d58b533673485e99",
@@ -2586,7 +2586,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T22:34:29.282Z",
+        "captured_at": "2027-01-02T01:53:46.111Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -6026,7 +6026,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T22:34:31.274Z",
+        "captured_at": "2027-01-02T01:53:46.952Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6041,7 +6041,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T22:34:31.280Z",
+        "captured_at": "2027-01-02T01:53:46.956Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：HTTP 403"
       },
@@ -6056,9 +6056,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T22:34:31.285Z",
+        "captured_at": "2027-01-02T01:53:47.540Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：fetch failed"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -6071,7 +6071,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T22:34:32.038Z",
+        "captured_at": "2027-01-02T01:53:48.271Z",
         "status": "unavailable",
         "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
@@ -6351,7 +6351,7 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T00:57:56.475Z",
+        "captured_at": "2027-01-02T01:53:49.291Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
       },
@@ -13873,9 +13873,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T00:57:56.471Z",
+        "captured_at": "2027-01-02T01:53:49.285Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "HTTP 404"
       },
       "reference_links": []
     },
@@ -20282,9 +20282,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T00:57:56.467Z",
+        "captured_at": "2027-01-02T01:53:49.035Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -21748,9 +21748,9 @@
       "latest_captured_at": null,
       "latest_status": null,
       "last_attempt": {
-        "captured_at": "2026-12-31T22:34:29.268Z",
+        "captured_at": "2027-01-02T01:53:46.101Z",
         "status": "unavailable",
-        "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     },
@@ -29947,6 +29947,69 @@
         "captured_at": "2027-01-01T20:45:51.219Z",
         "status": "unavailable",
         "message": "无法确认 robots.txt：The operation was aborted due to timeout"
+      },
+      "reference_links": []
+    },
+    "cd12fa5a9a27fae6de196fc9e0d82f92b8553e23c420a690decaa17ab66cf946": {
+      "article_id": "cd12fa5a9a27fae6de196fc9e0d82f92b8553e23c420a690decaa17ab66cf946",
+      "source_id": "csrc",
+      "source_url": "https://www.csrc.gov.cn/jiangsu/c103894/c7668650/content.shtml",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2027-01-02T01:53:50.041Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
+      },
+      "reference_links": []
+    },
+    "d7404e823cbacda69d6fdd775ed5e96b8057e9744e4421bdb2e55944456353d2": {
+      "article_id": "d7404e823cbacda69d6fdd775ed5e96b8057e9744e4421bdb2e55944456353d2",
+      "source_id": "gov",
+      "source_url": "https://www.gov.cn/lianbo/202611/content_7084775.htm",
+      "versions": [
+        {
+          "id": "d7404e823cbacda69d6fdd775ed5e96b8057e9744e4421bdb2e55944456353d2:1427ae1d6ed80e797506b7566713bb6bf130224e111593ff672308f492aafbdc",
+          "content_hash": "1427ae1d6ed80e797506b7566713bb6bf130224e111593ff672308f492aafbdc",
+          "captured_at": "2027-01-02T01:53:51.083Z",
+          "status": "text",
+          "text": "新华社北京11月2日电（记者 王立彬）我国将采取正面清单方式，从选址、规模、备案、登记、监管等方面完善设施农业用地管理，促进农民群众增产增收，助力农业现代化发展和乡村振兴。\n\n自然资源部、农业农村部、国家林业和草原局印发的关于完善设施农用地管理的通知11月2日对外公布。通知推出设施农业使用土地正面清单，规定未对耕作层造成破坏的设施农业以及面积较小的农田水利、水肥一体化等设施，按原土地用途管理，无需办理用地手续；对耕作层造成破坏、直接为农业生产服务的生产和附属设施等，按设施农用地管理；未纳入设施农业使用土地正面清单的设施，办理建设用地审批手续。\n\n通知提出，依托国土空间规划“一张图”，明确设施农用地通则式选址要求，引导设施农业特别是规模化养殖业合理布局。设施农用地选址鼓励使用戈壁、荒漠、盐碱地等未利用地、存量建设用地和各类空闲土地，允许占用永久基本农田以外的耕地。为鼓励设施农用地更多直接用于农业生产，对生产设施规模不作限制，对不同类型的附属设施实行用地比例和规模上限控制。\n\n通知强调，规范设施农用地备案并强化监管，由县级自然资源主管部门会同县级农业农村主管部门在国土空间规划“一张图”平台进行备案，对存在纳入设施农业使用土地负面清单情形的，注销设施农用地备案并依法依规严肃处置。省级自然资源主管部门要依托国土空间规划“一张图”，建立设施农用地管理模块，实施全链条、全生命周期监管。",
+          "paragraphs": [
+            "新华社北京11月2日电（记者 王立彬）我国将采取正面清单方式，从选址、规模、备案、登记、监管等方面完善设施农业用地管理，促进农民群众增产增收，助力农业现代化发展和乡村振兴。",
+            "自然资源部、农业农村部、国家林业和草原局印发的关于完善设施农用地管理的通知11月2日对外公布。通知推出设施农业使用土地正面清单，规定未对耕作层造成破坏的设施农业以及面积较小的农田水利、水肥一体化等设施，按原土地用途管理，无需办理用地手续；对耕作层造成破坏、直接为农业生产服务的生产和附属设施等，按设施农用地管理；未纳入设施农业使用土地正面清单的设施，办理建设用地审批手续。",
+            "通知提出，依托国土空间规划“一张图”，明确设施农用地通则式选址要求，引导设施农业特别是规模化养殖业合理布局。设施农用地选址鼓励使用戈壁、荒漠、盐碱地等未利用地、存量建设用地和各类空闲土地，允许占用永久基本农田以外的耕地。为鼓励设施农用地更多直接用于农业生产，对生产设施规模不作限制，对不同类型的附属设施实行用地比例和规模上限控制。",
+            "通知强调，规范设施农用地备案并强化监管，由县级自然资源主管部门会同县级农业农村主管部门在国土空间规划“一张图”平台进行备案，对存在纳入设施农业使用土地负面清单情形的，注销设施农用地备案并依法依规严肃处置。省级自然资源主管部门要依托国土空间规划“一张图”，建立设施农用地管理模块，实施全链条、全生命周期监管。"
+          ],
+          "issuer": null,
+          "region": null,
+          "title": null,
+          "document_no": null
+        }
+      ],
+      "latest_version_id": "d7404e823cbacda69d6fdd775ed5e96b8057e9744e4421bdb2e55944456353d2:1427ae1d6ed80e797506b7566713bb6bf130224e111593ff672308f492aafbdc",
+      "latest_captured_at": "2027-01-02T01:53:51.083Z",
+      "latest_status": "text",
+      "last_attempt": {
+        "captured_at": "2027-01-02T01:53:51.083Z",
+        "status": "text",
+        "message": "已提取正文文字；不含图片和附件"
+      },
+      "reference_links": []
+    },
+    "fc5edc6d8fd148962b34f75d37abbc214f1538eba890441a7ebf1c3f897d5610": {
+      "article_id": "fc5edc6d8fd148962b34f75d37abbc214f1538eba890441a7ebf1c3f897d5610",
+      "source_id": "csrc",
+      "source_url": "https://www.csrc.gov.cn/zhejiang/c103952/c7668605/content.shtml",
+      "versions": [],
+      "latest_version_id": null,
+      "latest_captured_at": null,
+      "latest_status": null,
+      "last_attempt": {
+        "captured_at": "2027-01-02T01:53:51.442Z",
+        "status": "unavailable",
+        "message": "未找到可靠的正文区域；仅有简介或动态页面"
       },
       "reference_links": []
     }
